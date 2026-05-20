@@ -1,0 +1,598 @@
+{
+  "slug": "undergraduate-algebraic-geometry",
+  "courseDir": "Undergraduate-Algebraic-Geometry",
+  "title": "Undergraduate Algebraic Geometry",
+  "description": "This is a standalone visualization-first notebook course based on the local PDF only for source orientation. The teaching prose, diagrams, computations, and artifacts are original.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course based on the local PDF only for source orientation. The teaching prose, diagrams, computations, and artifacts are original.",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "algebraic_geometry",
+  "runtimeTitle": "Algebraic Geometry",
+  "runtimeDescription": "Symbolic and computational algebraic geometry notebooks.",
+  "runtimeRequirements": "requirements/algebraic-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "algebraic-geometry"
+  ],
+  "notebookCount": 23,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Undergraduate Algebraic Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Part I: Playing with plane curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Plane conics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb"
+    },
+    {
+      "title": "01 plane conics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb"
+    },
+    {
+      "title": "Chapter 2: Cubics and the group law",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb"
+    },
+    {
+      "title": "02 cubics and the group law",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb"
+    },
+    {
+      "title": "Part II: The category of affine varieties",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Affine varieties and the Nullstellensatz",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb"
+    },
+    {
+      "title": "03 affine varieties and the nullstellensatz",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb"
+    },
+    {
+      "title": "Chapter 4: Functions on varieties",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb"
+    },
+    {
+      "title": "04 functions on varieties",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb"
+    },
+    {
+      "title": "Part III: Applications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Projective and birational geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Projective and birational geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 6: Tangent space and nonsingularity, dimension",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Tangent Space, Nonsingularity, and Dimension",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb"
+    },
+    {
+      "title": "Chapter 7: The 27 lines on a cubic surface",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: The 27 lines on a cubic surface",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb"
+    },
+    {
+      "title": "Chapter 8: Final comments",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb"
+    },
+    {
+      "title": "08 final comments",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb"
+    },
+    {
+      "title": "Prologue: Prologue",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 0: Woffle",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb"
+    },
+    {
+      "title": "00 woffle",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Undergraduate Algebraic Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Part I: Playing with plane curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Plane conics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Cubics and the group law",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/00-index.ipynb"
+        },
+        {
+          "title": "Part II: The category of affine varieties",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Affine varieties and the Nullstellensatz",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Functions on varieties",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/00-index.ipynb"
+        },
+        {
+          "title": "Part III: Applications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Projective and birational geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Tangent space and nonsingularity, dimension",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: The 27 lines on a cubic surface",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Final comments",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/00-index.ipynb"
+        },
+        {
+          "title": "Prologue: Prologue",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/prologue/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 0: Woffle",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "01 plane conics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-01-plane-conics/01-plane-conics.ipynb"
+        },
+        {
+          "title": "02 cubics and the group law",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-i-playing-with-plane-curves/chapter-02-cubics-and-the-group-law/02-cubics-and-the-group-law.ipynb"
+        },
+        {
+          "title": "03 affine varieties and the nullstellensatz",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-03-affine-varieties-and-the-nullstellensatz/03-affine-varieties-and-the-nullstellensatz.ipynb"
+        },
+        {
+          "title": "04 functions on varieties",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-ii-the-category-of-affine-varieties/chapter-04-functions-on-varieties/04-functions-on-varieties.ipynb"
+        },
+        {
+          "title": "Chapter 5: Projective and birational geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-05-projective-and-birational-geometry/05-projective-and-birational-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 6: Tangent Space, Nonsingularity, and Dimension",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-06-tangent-space-nonsingularity-dimension/06-tangent-space-nonsingularity-dimension.ipynb"
+        },
+        {
+          "title": "Chapter 7: The 27 lines on a cubic surface",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-07-the-27-lines-on-a-cubic-surface/07-the-27-lines-on-a-cubic-surface.ipynb"
+        },
+        {
+          "title": "08 final comments",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/part-iii-applications/chapter-08-final-comments/08-final-comments.ipynb"
+        },
+        {
+          "title": "00 woffle",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Undergraduate-Algebraic-Geometry/prologue/chapter-00-woffle/00-woffle.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "convex-analysis",
+      "courseDir": "Convex-Analysis",
+      "title": "Convex Analysis",
+      "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-symplectic-geometry",
+      "courseDir": "Lectures-on-Symplectic-Geometry",
+      "title": "Lectures on Symplectic Geometry",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "moment-maps",
+        "symplectic-geometry"
+      ],
+      "notebookCount": 72,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "hodge-theory-and-complex-algebraic-geometry",
+      "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry",
+        "complex-geometry",
+        "hodge-theory"
+      ],
+      "notebookCount": 62,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

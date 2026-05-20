@@ -1,0 +1,493 @@
+{
+  "slug": "methods-of-information-geometry",
+  "courseDir": "Methods-of-Information-Geometry",
+  "title": "Methods of Information Geometry",
+  "description": "This is a standalone visualization-first course built from the local DjVu source text layer. The lessons use original prose, computational experiments, and generated artifacts rather than copied page images or textbook passages.",
+  "descriptionPreview": "This is a standalone visualization-first course built from the local DjVu source text layer. The lessons use original prose, computational experiments, and generated artifacts rather than copied page images or textbook...",
+  "track": "geometry-data-statistics-ml",
+  "trackTitle": "Geometry for data, statistics, and machine learning",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "ml_geometry",
+  "runtimeTitle": "ML Geometry",
+  "runtimeDescription": "Geometry for data, statistics, optimal transport, and machine learning.",
+  "runtimeRequirements": "requirements/ml-geometry.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 17,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Methods-of-Information-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Methods of Information Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Methods-of-Information-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Elementary differential geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Elementary Differential Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 02: The geometric structure of statistical models",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: The Geometric Structure of Statistical Models",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb"
+    },
+    {
+      "title": "Chapter 03: Dual connections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Dual Connections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb"
+    },
+    {
+      "title": "Chapter 04: Statistical inference and differential geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Statistical Inference and Differential Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 05: The geometry of time series and linear systems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: The Geometry of Time Series and Linear Systems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb"
+    },
+    {
+      "title": "Chapter 06: Multiterminal information theory and statistical inference",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Multiterminal Information Theory and Statistical Inference",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb"
+    },
+    {
+      "title": "Chapter 07: Information geometry for quantum systems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Information Geometry for Quantum Systems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb"
+    },
+    {
+      "title": "Chapter 08: Miscellaneous topics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Miscellaneous Topics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Methods of Information Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Methods-of-Information-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Elementary differential geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: The geometric structure of statistical models",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Dual connections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-03-dual-connections/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Statistical inference and differential geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: The geometry of time series and linear systems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Multiterminal information theory and statistical inference",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Information geometry for quantum systems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Miscellaneous topics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Elementary Differential Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-01-elementary-differential-geometry/01-elementary-differential-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 02: The Geometric Structure of Statistical Models",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-02-geometric-structure-of-statistical-models/02-geometric-structure-of-statistical-models.ipynb"
+        },
+        {
+          "title": "Chapter 03: Dual Connections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-03-dual-connections/03-dual-connections.ipynb"
+        },
+        {
+          "title": "Chapter 04: Statistical Inference and Differential Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-04-statistical-inference-and-differential-geometry/04-statistical-inference-and-differential-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 05: The Geometry of Time Series and Linear Systems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-05-geometry-of-time-series-and-linear-systems/05-geometry-of-time-series-and-linear-systems.ipynb"
+        },
+        {
+          "title": "Chapter 06: Multiterminal Information Theory and Statistical Inference",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-06-multiterminal-information-theory/06-multiterminal-information-theory.ipynb"
+        },
+        {
+          "title": "Chapter 07: Information Geometry for Quantum Systems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-07-information-geometry-for-quantum-systems/07-information-geometry-for-quantum-systems.ipynb"
+        },
+        {
+          "title": "Chapter 08: Miscellaneous Topics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Methods-of-Information-Geometry/chapter-08-miscellaneous-topics/08-miscellaneous-topics.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "optimal-transport-old-and-new",
+      "courseDir": "Optimal-Transport-Old-and-New",
+      "title": "Optimal Transport: Old and New",
+      "descriptionPreview": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "optimal-transport",
+        "wasserstein-geometry"
+      ],
+      "notebookCount": 70,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "directional-statistics",
+      "courseDir": "Directional-Statistics",
+      "title": "Directional Statistics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "shape-analysis",
+        "spherical-data",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "nonparametric-inference-on-manifolds-with-applications-to-shape-spaces",
+      "courseDir": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces",
+      "title": "Nonparametric Inference on Manifolds: visualization-first course",
+      "descriptionPreview": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "information-geometry-and-its-applications",
+      "courseDir": "Information-Geometry-and-Its-Applications",
+      "title": "Information Geometry and Its Applications",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "information-geometry",
+        "optimization",
+        "statistics"
+      ],
+      "notebookCount": 32,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

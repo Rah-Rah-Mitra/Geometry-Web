@@ -1,0 +1,418 @@
+{
+  "slug": "algebraic-topology",
+  "courseDir": "Algebraic-Topology",
+  "title": "Algebraic Topology",
+  "description": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "topology"
+  ],
+  "notebookCount": 13,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Algebraic-Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Algebraic Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Algebraic-Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Appendix",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Topology/appendix-a-appendix/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/appendix-a-appendix/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Point-Set and CW Toolbox",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb"
+    },
+    {
+      "title": "Chapter 0: Some Underlying Geometric Notions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 0: Some Underlying Geometric Notions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb"
+    },
+    {
+      "title": "Chapter 1: The Fundamental Group",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: The Fundamental Group",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb"
+    },
+    {
+      "title": "Chapter 2: Homology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Topology/chapter-02-homology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-02-homology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Homology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Topology/chapter-02-homology/02-homology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/02-homology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/02-homology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-02-homology/02-homology.ipynb"
+    },
+    {
+      "title": "Chapter 3: Cohomology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Topology/chapter-03-cohomology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-03-cohomology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Cohomology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb"
+    },
+    {
+      "title": "Chapter 4: Homotopy Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Homotopy Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Algebraic Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Algebraic-Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Appendix",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Topology/appendix-a-appendix/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/appendix-a-appendix/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 0: Some Underlying Geometric Notions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: The Fundamental Group",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-01-the-fundamental-group/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Homology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Topology/chapter-02-homology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-02-homology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Cohomology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Topology/chapter-03-cohomology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-03-cohomology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Homotopy Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-04-homotopy-theory/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Point-Set and CW Toolbox",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/appendix-a-appendix/appendix-a-appendix.ipynb"
+        },
+        {
+          "title": "Chapter 0: Some Underlying Geometric Notions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-00-some-underlying-geometric-notions/00-some-underlying-geometric-notions.ipynb"
+        },
+        {
+          "title": "Chapter 1: The Fundamental Group",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-01-the-fundamental-group/01-the-fundamental-group.ipynb"
+        },
+        {
+          "title": "Chapter 2: Homology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Topology/chapter-02-homology/02-homology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/02-homology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-02-homology/02-homology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-02-homology/02-homology.ipynb"
+        },
+        {
+          "title": "Chapter 3: Cohomology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-03-cohomology/03-cohomology.ipynb"
+        },
+        {
+          "title": "Chapter 4: Homotopy Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Topology/chapter-04-homotopy-theory/04-homotopy-theory.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

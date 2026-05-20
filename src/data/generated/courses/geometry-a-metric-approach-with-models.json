@@ -1,0 +1,595 @@
+{
+  "slug": "geometry-a-metric-approach-with-models",
+  "courseDir": "Geometry-A-Metric-Approach-with-Models",
+  "title": "Geometry: A Metric Approach with Models",
+  "description": "This is a standalone visualization-first notebook course. The scanned PDF is used only for source orientation: title, chapter order, page spans, definitions, and exercises. The notebooks use original prose, original computational examples, and generated visual artifacts.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course. The scanned PDF is used only for source orientation: title, chapter order, page spans, definitions, and exercises. The notebooks use original prose, original com...",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 23,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometry: A Metric Approach with Models",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Preliminary Notions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Preliminary Notions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb"
+    },
+    {
+      "title": "Chapter 2: Incidence and Metric Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Incidence and Metric Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 3: Betweenness and Elementary Figures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Betweenness and Elementary Figures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb"
+    },
+    {
+      "title": "Chapter 4: Plane Separation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Plane Separation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb"
+    },
+    {
+      "title": "Chapter 5: Angle Measure",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Angle Measure",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb"
+    },
+    {
+      "title": "Chapter 6: Neutral Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Neutral Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 7: The Theory of Parallels",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: The Theory of Parallels",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb"
+    },
+    {
+      "title": "Chapter 8: Hyperbolic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 9: Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 10: Area",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Area",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Theory of Isometries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Theory of Isometries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometry: A Metric Approach with Models",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Preliminary Notions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Incidence and Metric Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Betweenness and Elementary Figures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Plane Separation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Angle Measure",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Neutral Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: The Theory of Parallels",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Hyperbolic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Area",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Theory of Isometries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Preliminary Notions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-01-preliminary-notions/01-preliminary-notions.ipynb"
+        },
+        {
+          "title": "Chapter 2: Incidence and Metric Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-02-incidence-and-metric-geometry/02-incidence-and-metric-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 3: Betweenness and Elementary Figures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-03-betweenness-and-elementary-figures/03-betweenness-and-elementary-figures.ipynb"
+        },
+        {
+          "title": "Chapter 4: Plane Separation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-04-plane-separation/04-plane-separation.ipynb"
+        },
+        {
+          "title": "Chapter 5: Angle Measure",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-05-angle-measure/05-angle-measure.ipynb"
+        },
+        {
+          "title": "Chapter 6: Neutral Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-06-neutral-geometry/06-neutral-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 7: The Theory of Parallels",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-07-the-theory-of-parallels/07-the-theory-of-parallels.ipynb"
+        },
+        {
+          "title": "Chapter 8: Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-08-hyperbolic-geometry/08-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 9: Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-09-euclidean-geometry/09-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 10: Area",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-10-area/10-area.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Theory of Isometries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-A-Metric-Approach-with-Models/chapter-11-the-theory-of-isometries/11-the-theory-of-isometries.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

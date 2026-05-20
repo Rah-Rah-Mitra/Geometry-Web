@@ -1,0 +1,1754 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "manifest:1:65:2107:Rah-Rah-Mitra:Geometry:main",
+  "repository": {
+    "branch": "main",
+    "name": "Geometry",
+    "owner": "Rah-Rah-Mitra",
+    "source_url": "https://github.com/Rah-Rah-Mitra/Geometry"
+  },
+  "summary": {
+    "familyCount": 9,
+    "conceptCount": 27,
+    "chapterCount": 971,
+    "matchCount": 1292
+  },
+  "levels": [
+    {
+      "slug": "beginner",
+      "title": "Beginner"
+    },
+    {
+      "slug": "intermediate",
+      "title": "Intermediate"
+    },
+    {
+      "slug": "advanced",
+      "title": "Advanced"
+    },
+    {
+      "slug": "graduate",
+      "title": "Graduate"
+    },
+    {
+      "slug": "applied",
+      "title": "Applied"
+    }
+  ],
+  "goals": [
+    {
+      "slug": "build-foundations",
+      "title": "Build foundations"
+    },
+    {
+      "slug": "visual-intuition",
+      "title": "Develop visual intuition"
+    },
+    {
+      "slug": "proof-theory",
+      "title": "Understand proofs and invariants"
+    },
+    {
+      "slug": "compute-implement",
+      "title": "Compute and implement"
+    },
+    {
+      "slug": "apply-model",
+      "title": "Apply to models and data"
+    }
+  ],
+  "modes": [
+    {
+      "slug": "chapter-path",
+      "title": "Sequential chapter path"
+    },
+    {
+      "slug": "visual-exploration",
+      "title": "Visual exploration"
+    },
+    {
+      "slug": "lab-computational",
+      "title": "Computational lab"
+    },
+    {
+      "slug": "reference-review",
+      "title": "Reference or review"
+    }
+  ],
+  "backgrounds": [
+    {
+      "slug": "calculus-linear-algebra",
+      "title": "Calculus and linear algebra"
+    },
+    {
+      "slug": "proofs-topology",
+      "title": "Proofs and topology"
+    },
+    {
+      "slug": "analysis-pde",
+      "title": "Analysis and PDE"
+    },
+    {
+      "slug": "abstract-algebra",
+      "title": "Abstract algebra"
+    },
+    {
+      "slug": "programming",
+      "title": "Programming"
+    },
+    {
+      "slug": "stats-ml",
+      "title": "Statistics and ML"
+    },
+    {
+      "slug": "physics-mechanics",
+      "title": "Physics and mechanics"
+    }
+  ],
+  "runtimeProfiles": [
+    {
+      "slug": "algebraic_geometry",
+      "title": "Algebraic Geometry"
+    },
+    {
+      "slug": "classic",
+      "title": "Classic"
+    },
+    {
+      "slug": "full",
+      "title": "Full"
+    },
+    {
+      "slug": "graphics",
+      "title": "Graphics"
+    },
+    {
+      "slug": "ml_geometry",
+      "title": "ML Geometry"
+    },
+    {
+      "slug": "robotics",
+      "title": "Robotics"
+    },
+    {
+      "slug": "topology",
+      "title": "Topology"
+    }
+  ],
+  "families": [
+    {
+      "slug": "foundations-classical",
+      "title": "Foundations and Classical Geometry",
+      "description": "Axioms, constructions, Euclidean models, projective views, and the first language of geometry.",
+      "order": 10,
+      "color": "#b45309"
+    },
+    {
+      "slug": "metric-convex",
+      "title": "Metric, Convex and Discrete Geometry",
+      "description": "Distance, convexity, polytopes, curvature bounds, and discrete geometric structure.",
+      "order": 20,
+      "color": "#0f766e"
+    },
+    {
+      "slug": "curves-surfaces",
+      "title": "Curves, Surfaces and Local Differential Geometry",
+      "description": "Frames, forms, curvature, geodesics, and the local geometry of shapes.",
+      "order": 30,
+      "color": "#2563eb"
+    },
+    {
+      "slug": "manifolds-curvature",
+      "title": "Manifolds, Bundles and Riemannian Geometry",
+      "description": "Smooth manifolds, vector bundles, connections, curvature, and global Riemannian structure.",
+      "order": 40,
+      "color": "#7c3aed"
+    },
+    {
+      "slug": "topology",
+      "title": "Topology, Homotopy and Homology",
+      "description": "Topological spaces, manifolds, knots, homotopy, homology, and persistent structure.",
+      "order": 50,
+      "color": "#be123c"
+    },
+    {
+      "slug": "algebraic-complex",
+      "title": "Algebraic, Complex and Hodge Geometry",
+      "description": "Varieties, schemes, sheaves, complex manifolds, Kahler geometry, and Hodge theory.",
+      "order": 60,
+      "color": "#9333ea"
+    },
+    {
+      "slug": "symplectic-mechanics",
+      "title": "Symplectic, Contact and Mechanics",
+      "description": "Hamiltonian systems, symplectic and contact forms, Lagrangians, and holomorphic curves.",
+      "order": 70,
+      "color": "#c2410c"
+    },
+    {
+      "slug": "computational-graphics-vision-robotics",
+      "title": "Computational Geometry, Graphics, Vision and Robotics",
+      "description": "Algorithms, geometric data structures, rendering, cameras, reconstruction, and motion.",
+      "order": 80,
+      "color": "#0369a1"
+    },
+    {
+      "slug": "data-statistics-ml",
+      "title": "Geometry for Data, Statistics and ML",
+      "description": "Statistical manifolds, shape spaces, optimal transport, equivariance, and geometric learning.",
+      "order": 90,
+      "color": "#15803d"
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "euclidean-axioms-constructions",
+      "title": "Euclidean axioms and constructions",
+      "familySlug": "foundations-classical",
+      "familyTitle": "Foundations and Classical Geometry",
+      "level": "beginner",
+      "summary": "Start with incidence, congruence, straightedge-compass constructions, and coordinate foundations.",
+      "goals": [
+        "build-foundations",
+        "visual-intuition"
+      ],
+      "prerequisites": [],
+      "unlocks": [
+        "projective-affine-transformations",
+        "non-euclidean-models",
+        "convex-polytopes-discrete",
+        "curves-frames-forms",
+        "topological-spaces-manifolds"
+      ],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want the classical entry point.",
+        "I want geometric language before abstractions."
+      ],
+      "matchCount": 67,
+      "sampleNodeIds": [
+        "unit:329",
+        "unit:202",
+        "unit:203",
+        "unit:204",
+        "unit:205",
+        "unit:206",
+        "unit:207",
+        "unit:208",
+        "unit:209",
+        "unit:210",
+        "unit:211",
+        "unit:330",
+        "unit:160",
+        "unit:161",
+        "unit:233",
+        "unit:331",
+        "unit:156",
+        "unit:157"
+      ]
+    },
+    {
+      "slug": "projective-affine-transformations",
+      "title": "Projective, affine and transformation geometry",
+      "familySlug": "foundations-classical",
+      "familyTitle": "Foundations and Classical Geometry",
+      "level": "intermediate",
+      "summary": "Follow geometry through invariants, duality, cross-ratios, affine maps, conics, and transformations.",
+      "goals": [
+        "proof-theory",
+        "visual-intuition"
+      ],
+      "prerequisites": [
+        "euclidean-axioms-constructions"
+      ],
+      "unlocks": [
+        "varieties-polynomials-groebner",
+        "graphics-rendering-geometric-tools",
+        "vision-robotics-motion"
+      ],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want to understand invariants under maps.",
+        "I care about projective or affine viewpoints."
+      ],
+      "matchCount": 77,
+      "sampleNodeIds": [
+        "unit:175",
+        "unit:233",
+        "unit:305",
+        "unit:331",
+        "unit:169",
+        "unit:170",
+        "unit:171",
+        "unit:172",
+        "unit:173",
+        "unit:174",
+        "unit:176",
+        "unit:177",
+        "unit:178",
+        "unit:179",
+        "unit:180",
+        "unit:181",
+        "unit:183",
+        "unit:185"
+      ]
+    },
+    {
+      "slug": "non-euclidean-models",
+      "title": "Non-Euclidean and model geometries",
+      "familySlug": "foundations-classical",
+      "familyTitle": "Foundations and Classical Geometry",
+      "level": "intermediate",
+      "summary": "Compare hyperbolic, elliptic, spherical, and model-based geometries through distance and curvature.",
+      "goals": [
+        "visual-intuition",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "euclidean-axioms-constructions"
+      ],
+      "unlocks": [
+        "metric-spaces-curvature"
+      ],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "calculus-linear-algebra",
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want to see what changes when Euclid's postulates change.",
+        "I want geometry through models."
+      ],
+      "matchCount": 11,
+      "sampleNodeIds": [
+        "unit:156",
+        "unit:168",
+        "unit:183",
+        "unit:185",
+        "unit:186",
+        "unit:187",
+        "unit:189",
+        "unit:182",
+        "unit:184",
+        "unit:188",
+        "unit:190"
+      ]
+    },
+    {
+      "slug": "metric-spaces-curvature",
+      "title": "Metric spaces, geodesics and curvature bounds",
+      "familySlug": "metric-convex",
+      "familyTitle": "Metric, Convex and Discrete Geometry",
+      "level": "intermediate",
+      "summary": "Study distance spaces, geodesics, CAT geometry, comparison ideas, and curvature without coordinates.",
+      "goals": [
+        "proof-theory",
+        "visual-intuition"
+      ],
+      "prerequisites": [
+        "non-euclidean-models"
+      ],
+      "unlocks": [
+        "geometric-group-cat",
+        "riemannian-connections-curvature",
+        "optimal-transport-wasserstein"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "proofs-topology",
+        "analysis-pde"
+      ],
+      "userIntents": [
+        "I want geometry built from distance.",
+        "I want curvature ideas without smoothness first."
+      ],
+      "matchCount": 50,
+      "sampleNodeIds": [
+        "unit:859",
+        "unit:855",
+        "unit:856",
+        "unit:857",
+        "unit:858",
+        "unit:860",
+        "unit:861",
+        "unit:862",
+        "unit:863",
+        "unit:864",
+        "unit:865",
+        "unit:866",
+        "unit:867",
+        "unit:868",
+        "unit:869",
+        "unit:870",
+        "unit:871",
+        "unit:872"
+      ]
+    },
+    {
+      "slug": "convex-polytopes-discrete",
+      "title": "Convexity, polytopes and discrete geometry",
+      "familySlug": "metric-convex",
+      "familyTitle": "Metric, Convex and Discrete Geometry",
+      "level": "intermediate",
+      "summary": "Use convex sets, cones, polytopes, Helly-type theorems, Voronoi diagrams, and arrangements.",
+      "goals": [
+        "compute-implement",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "euclidean-axioms-constructions"
+      ],
+      "unlocks": [
+        "algorithms-triangulations-arrangements",
+        "graphics-rendering-geometric-tools"
+      ],
+      "modes": [
+        "chapter-path",
+        "lab-computational"
+      ],
+      "backgrounds": [
+        "calculus-linear-algebra",
+        "programming"
+      ],
+      "userIntents": [
+        "I want finite geometric structures.",
+        "I want problems that connect proofs with algorithms."
+      ],
+      "matchCount": 75,
+      "sampleNodeIds": [
+        "unit:38",
+        "unit:40",
+        "unit:43",
+        "unit:36",
+        "unit:37",
+        "unit:39",
+        "unit:41",
+        "unit:42",
+        "unit:265",
+        "unit:261",
+        "unit:262",
+        "unit:263",
+        "unit:266",
+        "unit:268",
+        "unit:272",
+        "unit:476",
+        "unit:482",
+        "unit:493"
+      ]
+    },
+    {
+      "slug": "geometric-group-cat",
+      "title": "Geometric group theory and CAT spaces",
+      "familySlug": "metric-convex",
+      "familyTitle": "Metric, Convex and Discrete Geometry",
+      "level": "advanced",
+      "summary": "Move from groups to spaces through Cayley graphs, quasi-isometries, curvature bounds, and large-scale geometry.",
+      "goals": [
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "metric-spaces-curvature",
+        "topological-manifolds"
+      ],
+      "unlocks": [],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "proofs-topology",
+        "abstract-algebra"
+      ],
+      "userIntents": [
+        "I want algebra seen geometrically.",
+        "I want large-scale metric geometry."
+      ],
+      "matchCount": 10,
+      "sampleNodeIds": [
+        "unit:520",
+        "unit:516",
+        "unit:518",
+        "unit:514",
+        "unit:515",
+        "unit:517",
+        "unit:519",
+        "unit:521",
+        "unit:522",
+        "unit:523"
+      ]
+    },
+    {
+      "slug": "curves-frames-forms",
+      "title": "Curves, frames and differential forms",
+      "familySlug": "curves-surfaces",
+      "familyTitle": "Curves, Surfaces and Local Differential Geometry",
+      "level": "beginner",
+      "summary": "Build local differential geometry with curves, moving frames, one-forms, and the first fundamental form.",
+      "goals": [
+        "visual-intuition",
+        "build-foundations"
+      ],
+      "prerequisites": [
+        "euclidean-axioms-constructions"
+      ],
+      "unlocks": [
+        "surfaces-curvature-geodesics"
+      ],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want curvature from calculus.",
+        "I want diagrams and local shape intuition."
+      ],
+      "matchCount": 3,
+      "sampleNodeIds": [
+        "unit:278",
+        "unit:635",
+        "unit:892"
+      ]
+    },
+    {
+      "slug": "surfaces-curvature-geodesics",
+      "title": "Surfaces, curvature and geodesics",
+      "familySlug": "curves-surfaces",
+      "familyTitle": "Curves, Surfaces and Local Differential Geometry",
+      "level": "intermediate",
+      "summary": "Study surfaces through Gauss maps, shape operators, Gaussian curvature, geodesics, and Gauss-Bonnet.",
+      "goals": [
+        "visual-intuition",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "curves-frames-forms"
+      ],
+      "unlocks": [
+        "minimal-elastic-willmore",
+        "smooth-manifolds-tangent-bundles"
+      ],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "calculus-linear-algebra",
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want the geometry of surfaces.",
+        "I want curvature, geodesics and Gauss-Bonnet."
+      ],
+      "matchCount": 42,
+      "sampleNodeIds": [
+        "unit:664",
+        "unit:722",
+        "unit:941",
+        "unit:933",
+        "unit:942",
+        "unit:943",
+        "unit:946",
+        "unit:947",
+        "unit:948",
+        "unit:949",
+        "unit:950",
+        "unit:957",
+        "unit:959",
+        "unit:894",
+        "unit:662",
+        "unit:663",
+        "unit:665",
+        "unit:666"
+      ]
+    },
+    {
+      "slug": "minimal-elastic-willmore",
+      "title": "Minimal, elastic and variational surfaces",
+      "familySlug": "curves-surfaces",
+      "familyTitle": "Curves, Surfaces and Local Differential Geometry",
+      "level": "advanced",
+      "summary": "Explore variational shape problems: minimal surfaces, elastic curves, Willmore energy, and geometric PDE.",
+      "goals": [
+        "proof-theory",
+        "apply-model"
+      ],
+      "prerequisites": [
+        "surfaces-curvature-geodesics"
+      ],
+      "unlocks": [],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "analysis-pde"
+      ],
+      "userIntents": [
+        "I want geometry through energy minimization.",
+        "I want shape problems with analysis."
+      ],
+      "matchCount": 21,
+      "sampleNodeIds": [
+        "unit:677",
+        "unit:678",
+        "unit:679",
+        "unit:680",
+        "unit:681",
+        "unit:682",
+        "unit:683",
+        "unit:684",
+        "unit:685",
+        "unit:686",
+        "unit:687",
+        "unit:688",
+        "unit:689",
+        "unit:690",
+        "unit:691",
+        "unit:524",
+        "unit:525",
+        "unit:526"
+      ]
+    },
+    {
+      "slug": "smooth-manifolds-tangent-bundles",
+      "title": "Smooth manifolds and tangent bundles",
+      "familySlug": "manifolds-curvature",
+      "familyTitle": "Manifolds, Bundles and Riemannian Geometry",
+      "level": "intermediate",
+      "summary": "Learn charts, smooth maps, tangent and cotangent spaces, vector fields, forms, and bundles.",
+      "goals": [
+        "build-foundations",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "surfaces-curvature-geodesics",
+        "topological-manifolds"
+      ],
+      "unlocks": [
+        "riemannian-connections-curvature",
+        "hamiltonian-lagrangian-mechanics",
+        "symplectic-contact-foundations",
+        "vision-robotics-motion",
+        "geometric-deep-learning-shape"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "calculus-linear-algebra",
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want the language of modern geometry.",
+        "I need manifolds before curvature or topology."
+      ],
+      "matchCount": 55,
+      "sampleNodeIds": [
+        "unit:794",
+        "unit:791",
+        "unit:797",
+        "unit:786",
+        "unit:788",
+        "unit:793",
+        "unit:728",
+        "unit:780",
+        "unit:781",
+        "unit:782",
+        "unit:783",
+        "unit:784",
+        "unit:785",
+        "unit:787",
+        "unit:789",
+        "unit:790",
+        "unit:792",
+        "unit:795"
+      ]
+    },
+    {
+      "slug": "riemannian-connections-curvature",
+      "title": "Riemannian metrics, connections and curvature",
+      "familySlug": "manifolds-curvature",
+      "familyTitle": "Manifolds, Bundles and Riemannian Geometry",
+      "level": "advanced",
+      "summary": "Use metrics, Levi-Civita connections, curvature tensors, Jacobi fields, Ricci curvature, and comparison theory.",
+      "goals": [
+        "proof-theory",
+        "visual-intuition"
+      ],
+      "prerequisites": [
+        "smooth-manifolds-tangent-bundles",
+        "metric-spaces-curvature"
+      ],
+      "unlocks": [
+        "lie-groups-symmetric-holonomy",
+        "complex-kahler-hodge",
+        "information-statistical-manifolds",
+        "optimal-transport-wasserstein"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "analysis-pde",
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want modern curvature theory.",
+        "I want the bridge from local tensors to global geometry."
+      ],
+      "matchCount": 140,
+      "sampleNodeIds": [
+        "unit:772",
+        "unit:769",
+        "unit:771",
+        "unit:777",
+        "unit:778",
+        "unit:901",
+        "unit:902",
+        "unit:905",
+        "unit:906",
+        "unit:910",
+        "unit:935",
+        "unit:936",
+        "unit:937",
+        "unit:938",
+        "unit:956",
+        "unit:958",
+        "unit:961",
+        "unit:941"
+      ]
+    },
+    {
+      "slug": "lie-groups-symmetric-holonomy",
+      "title": "Lie groups, symmetric spaces and holonomy",
+      "familySlug": "manifolds-curvature",
+      "familyTitle": "Manifolds, Bundles and Riemannian Geometry",
+      "level": "graduate",
+      "summary": "Connect geometry with symmetry through Lie groups, homogeneous spaces, symmetric spaces, and holonomy.",
+      "goals": [
+        "proof-theory",
+        "apply-model"
+      ],
+      "prerequisites": [
+        "riemannian-connections-curvature"
+      ],
+      "unlocks": [],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "abstract-algebra",
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want symmetry as organizing structure.",
+        "I want a graduate route through curvature and groups."
+      ],
+      "matchCount": 39,
+      "sampleNodeIds": [
+        "unit:667",
+        "unit:668",
+        "unit:669",
+        "unit:670",
+        "unit:671",
+        "unit:672",
+        "unit:673",
+        "unit:674",
+        "unit:675",
+        "unit:676",
+        "unit:727",
+        "unit:729",
+        "unit:730",
+        "unit:731",
+        "unit:732",
+        "unit:737",
+        "unit:744",
+        "unit:754"
+      ]
+    },
+    {
+      "slug": "topological-spaces-manifolds",
+      "title": "Topological spaces and manifolds",
+      "familySlug": "topology",
+      "familyTitle": "Topology, Homotopy and Homology",
+      "level": "intermediate",
+      "summary": "Organize continuity, compactness, connectedness, quotient spaces, and topological manifolds.",
+      "goals": [
+        "build-foundations",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "euclidean-axioms-constructions"
+      ],
+      "unlocks": [
+        "fundamental-group-coverings-knots"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want rigorous topology foundations.",
+        "I want topological manifolds before smooth ones."
+      ],
+      "matchCount": 178,
+      "sampleNodeIds": [
+        "unit:641",
+        "unit:648",
+        "unit:638",
+        "unit:639",
+        "unit:640",
+        "unit:642",
+        "unit:643",
+        "unit:644",
+        "unit:645",
+        "unit:646",
+        "unit:647",
+        "unit:828",
+        "unit:846",
+        "unit:920",
+        "unit:830",
+        "unit:835",
+        "unit:836",
+        "unit:919"
+      ]
+    },
+    {
+      "slug": "fundamental-group-coverings-knots",
+      "title": "Fundamental groups, coverings and knots",
+      "familySlug": "topology",
+      "familyTitle": "Topology, Homotopy and Homology",
+      "level": "advanced",
+      "summary": "Follow spaces through loops, covering spaces, van Kampen, knots, links, and low-dimensional invariants.",
+      "goals": [
+        "proof-theory",
+        "visual-intuition"
+      ],
+      "prerequisites": [
+        "topological-spaces-manifolds"
+      ],
+      "unlocks": [
+        "homology-cohomology-persistence"
+      ],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want topology with pictures and invariants.",
+        "I want knots, links and covering spaces."
+      ],
+      "matchCount": 15,
+      "sampleNodeIds": [
+        "unit:928",
+        "unit:617",
+        "unit:248",
+        "unit:249",
+        "unit:250",
+        "unit:251",
+        "unit:252",
+        "unit:253",
+        "unit:254",
+        "unit:255",
+        "unit:256",
+        "unit:257",
+        "unit:258",
+        "unit:259",
+        "unit:260"
+      ]
+    },
+    {
+      "slug": "homology-cohomology-persistence",
+      "title": "Homology, cohomology and persistence",
+      "familySlug": "topology",
+      "familyTitle": "Topology, Homotopy and Homology",
+      "level": "advanced",
+      "summary": "Use chains, cochains, cell complexes, cohomology operations, persistence, and computational topology.",
+      "goals": [
+        "proof-theory",
+        "compute-implement"
+      ],
+      "prerequisites": [
+        "fundamental-group-coverings-knots"
+      ],
+      "unlocks": [
+        "schemes-sheaves-cohomology"
+      ],
+      "modes": [
+        "chapter-path",
+        "lab-computational"
+      ],
+      "backgrounds": [
+        "proofs-topology",
+        "programming"
+      ],
+      "userIntents": [
+        "I want algebraic topology tools.",
+        "I want topology that can be computed from data."
+      ],
+      "matchCount": 5,
+      "sampleNodeIds": [
+        "unit:619",
+        "unit:658",
+        "unit:659",
+        "unit:660",
+        "unit:661"
+      ]
+    },
+    {
+      "slug": "varieties-polynomials-groebner",
+      "title": "Varieties, polynomial ideals and Groebner methods",
+      "familySlug": "algebraic-complex",
+      "familyTitle": "Algebraic, Complex and Hodge Geometry",
+      "level": "advanced",
+      "summary": "Start algebraic geometry with affine varieties, polynomial ideals, elimination, and Groebner bases.",
+      "goals": [
+        "compute-implement",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "projective-affine-transformations"
+      ],
+      "unlocks": [
+        "schemes-sheaves-cohomology"
+      ],
+      "modes": [
+        "chapter-path",
+        "lab-computational"
+      ],
+      "backgrounds": [
+        "abstract-algebra",
+        "programming"
+      ],
+      "userIntents": [
+        "I want algebraic geometry from equations.",
+        "I want computational algebraic geometry."
+      ],
+      "matchCount": 39,
+      "sampleNodeIds": [
+        "unit:220",
+        "unit:218",
+        "unit:224",
+        "unit:212",
+        "unit:213",
+        "unit:214",
+        "unit:215",
+        "unit:216",
+        "unit:217",
+        "unit:219",
+        "unit:221",
+        "unit:222",
+        "unit:223",
+        "unit:225",
+        "unit:596",
+        "unit:592",
+        "unit:593",
+        "unit:594"
+      ]
+    },
+    {
+      "slug": "schemes-sheaves-cohomology",
+      "title": "Schemes, sheaves and cohomology",
+      "familySlug": "algebraic-complex",
+      "familyTitle": "Algebraic, Complex and Hodge Geometry",
+      "level": "graduate",
+      "summary": "Move to schemes, sheaves, divisors, cohomology, intersection ideas, and modern algebraic structure.",
+      "goals": [
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "varieties-polynomials-groebner",
+        "homology-cohomology-persistence"
+      ],
+      "unlocks": [
+        "complex-kahler-hodge"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "abstract-algebra",
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want the graduate algebraic geometry route.",
+        "I want sheaves and cohomology as organizing tools."
+      ],
+      "matchCount": 15,
+      "sampleNodeIds": [
+        "unit:454",
+        "unit:455",
+        "unit:456",
+        "unit:457",
+        "unit:458",
+        "unit:459",
+        "unit:460",
+        "unit:461",
+        "unit:585",
+        "unit:586",
+        "unit:587",
+        "unit:588",
+        "unit:589",
+        "unit:590",
+        "unit:591"
+      ]
+    },
+    {
+      "slug": "complex-kahler-hodge",
+      "title": "Complex, Kahler and Hodge geometry",
+      "familySlug": "algebraic-complex",
+      "familyTitle": "Algebraic, Complex and Hodge Geometry",
+      "level": "graduate",
+      "summary": "Study complex manifolds, holomorphic forms, Kahler metrics, Hodge decomposition, and Lefschetz theory.",
+      "goals": [
+        "proof-theory",
+        "visual-intuition"
+      ],
+      "prerequisites": [
+        "riemannian-connections-curvature",
+        "schemes-sheaves-cohomology"
+      ],
+      "unlocks": [
+        "holomorphic-curves-floer"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "analysis-pde",
+        "abstract-algebra"
+      ],
+      "userIntents": [
+        "I want geometry where complex analysis, topology and algebra meet.",
+        "I want Hodge theory."
+      ],
+      "matchCount": 39,
+      "sampleNodeIds": [
+        "unit:532",
+        "unit:531",
+        "unit:533",
+        "unit:535",
+        "unit:536",
+        "unit:538",
+        "unit:544",
+        "unit:545",
+        "unit:530",
+        "unit:534",
+        "unit:537",
+        "unit:539",
+        "unit:540",
+        "unit:541",
+        "unit:542",
+        "unit:543",
+        "unit:546",
+        "unit:547"
+      ]
+    },
+    {
+      "slug": "hamiltonian-lagrangian-mechanics",
+      "title": "Hamiltonian, Lagrangian and geometric mechanics",
+      "familySlug": "symplectic-mechanics",
+      "familyTitle": "Symplectic, Contact and Mechanics",
+      "level": "advanced",
+      "summary": "Read mechanics geometrically through phase space, Hamiltonian flows, Lagrangians, momentum, and variational principles.",
+      "goals": [
+        "apply-model",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "smooth-manifolds-tangent-bundles"
+      ],
+      "unlocks": [
+        "symplectic-contact-foundations"
+      ],
+      "modes": [
+        "chapter-path",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "physics-mechanics",
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want geometry for classical mechanics.",
+        "I want phase space and variational principles."
+      ],
+      "matchCount": 26,
+      "sampleNodeIds": [
+        "unit:279",
+        "unit:294",
+        "unit:295",
+        "unit:298",
+        "unit:276",
+        "unit:277",
+        "unit:278",
+        "unit:280",
+        "unit:281",
+        "unit:282",
+        "unit:283",
+        "unit:284",
+        "unit:285",
+        "unit:286",
+        "unit:287",
+        "unit:288",
+        "unit:289",
+        "unit:290"
+      ]
+    },
+    {
+      "slug": "symplectic-contact-foundations",
+      "title": "Symplectic and contact foundations",
+      "familySlug": "symplectic-mechanics",
+      "familyTitle": "Symplectic, Contact and Mechanics",
+      "level": "graduate",
+      "summary": "Build symplectic and contact geometry through forms, Darboux and Moser methods, moment maps, and reduction.",
+      "goals": [
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "hamiltonian-lagrangian-mechanics",
+        "smooth-manifolds-tangent-bundles"
+      ],
+      "unlocks": [
+        "holomorphic-curves-floer"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "proofs-topology",
+        "physics-mechanics"
+      ],
+      "userIntents": [
+        "I want the core symplectic/contact toolkit.",
+        "I want geometry around Hamiltonian systems."
+      ],
+      "matchCount": 56,
+      "sampleNodeIds": [
+        "unit:562",
+        "unit:561",
+        "unit:564",
+        "unit:565",
+        "unit:572",
+        "unit:573",
+        "unit:574",
+        "unit:576",
+        "unit:577",
+        "unit:578",
+        "unit:555",
+        "unit:556",
+        "unit:557",
+        "unit:558",
+        "unit:559",
+        "unit:560",
+        "unit:563",
+        "unit:566"
+      ]
+    },
+    {
+      "slug": "holomorphic-curves-floer",
+      "title": "J-holomorphic curves and Floer directions",
+      "familySlug": "symplectic-mechanics",
+      "familyTitle": "Symplectic, Contact and Mechanics",
+      "level": "graduate",
+      "summary": "Continue into J-holomorphic curves, Gromov compactness, Floer ideas, Lagrangian intersections, and invariants.",
+      "goals": [
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "symplectic-contact-foundations",
+        "complex-kahler-hodge"
+      ],
+      "unlocks": [],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "analysis-pde",
+        "proofs-topology"
+      ],
+      "userIntents": [
+        "I want modern symplectic topology.",
+        "I want holomorphic curves and invariants."
+      ],
+      "matchCount": 19,
+      "sampleNodeIds": [
+        "unit:849",
+        "unit:854",
+        "unit:838",
+        "unit:839",
+        "unit:840",
+        "unit:841",
+        "unit:842",
+        "unit:843",
+        "unit:844",
+        "unit:845",
+        "unit:846",
+        "unit:847",
+        "unit:848",
+        "unit:850",
+        "unit:851",
+        "unit:852",
+        "unit:853",
+        "unit:811"
+      ]
+    },
+    {
+      "slug": "algorithms-triangulations-arrangements",
+      "title": "Algorithms, triangulations and arrangements",
+      "familySlug": "computational-graphics-vision-robotics",
+      "familyTitle": "Computational Geometry, Graphics, Vision and Robotics",
+      "level": "applied",
+      "summary": "Study geometric algorithms: convex hulls, point location, triangulations, arrangements, and range searching.",
+      "goals": [
+        "compute-implement"
+      ],
+      "prerequisites": [
+        "convex-polytopes-discrete"
+      ],
+      "unlocks": [],
+      "modes": [
+        "lab-computational",
+        "chapter-path"
+      ],
+      "backgrounds": [
+        "programming",
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want implementable geometry algorithms.",
+        "I want data structures for geometric problems."
+      ],
+      "matchCount": 68,
+      "sampleNodeIds": [
+        "unit:38",
+        "unit:15",
+        "unit:16",
+        "unit:19",
+        "unit:21",
+        "unit:26",
+        "unit:39",
+        "unit:13",
+        "unit:18",
+        "unit:29",
+        "unit:30",
+        "unit:11",
+        "unit:12",
+        "unit:14",
+        "unit:17",
+        "unit:20",
+        "unit:22",
+        "unit:23"
+      ]
+    },
+    {
+      "slug": "graphics-rendering-geometric-tools",
+      "title": "Graphics, rendering and geometric tools",
+      "familySlug": "computational-graphics-vision-robotics",
+      "familyTitle": "Computational Geometry, Graphics, Vision and Robotics",
+      "level": "applied",
+      "summary": "Connect geometry to graphics pipelines, rendering, shading, meshes, cameras, and geometric tools.",
+      "goals": [
+        "visual-intuition",
+        "compute-implement"
+      ],
+      "prerequisites": [
+        "projective-affine-transformations",
+        "convex-polytopes-discrete"
+      ],
+      "unlocks": [],
+      "modes": [
+        "lab-computational",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "programming",
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want geometry for computer graphics.",
+        "I want visual and computational tools."
+      ],
+      "matchCount": 40,
+      "sampleNodeIds": [
+        "unit:94",
+        "unit:95",
+        "unit:96",
+        "unit:97",
+        "unit:98",
+        "unit:99",
+        "unit:100",
+        "unit:101",
+        "unit:102",
+        "unit:103",
+        "unit:104",
+        "unit:105",
+        "unit:106",
+        "unit:107",
+        "unit:108",
+        "unit:109",
+        "unit:48",
+        "unit:57"
+      ]
+    },
+    {
+      "slug": "vision-robotics-motion",
+      "title": "Vision, robotics and motion",
+      "familySlug": "computational-graphics-vision-robotics",
+      "familyTitle": "Computational Geometry, Graphics, Vision and Robotics",
+      "level": "applied",
+      "summary": "Use geometry for cameras, multiple-view reconstruction, kinematics, manipulation, and motion planning.",
+      "goals": [
+        "apply-model",
+        "compute-implement"
+      ],
+      "prerequisites": [
+        "projective-affine-transformations",
+        "smooth-manifolds-tangent-bundles"
+      ],
+      "unlocks": [],
+      "modes": [
+        "lab-computational",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "programming",
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want geometry for robots or cameras.",
+        "I want applied geometry with transformations and motion."
+      ],
+      "matchCount": 85,
+      "sampleNodeIds": [
+        "unit:7",
+        "unit:119",
+        "unit:135",
+        "unit:136",
+        "unit:140",
+        "unit:2",
+        "unit:4",
+        "unit:8",
+        "unit:121",
+        "unit:127",
+        "unit:128",
+        "unit:129",
+        "unit:130",
+        "unit:131",
+        "unit:132",
+        "unit:133",
+        "unit:134",
+        "unit:137"
+      ]
+    },
+    {
+      "slug": "information-statistical-manifolds",
+      "title": "Information geometry and statistical manifolds",
+      "familySlug": "data-statistics-ml",
+      "familyTitle": "Geometry for Data, Statistics and ML",
+      "level": "applied",
+      "summary": "Study statistical models as geometric spaces with divergence, Fisher metrics, inference, and natural gradients.",
+      "goals": [
+        "apply-model",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "riemannian-connections-curvature"
+      ],
+      "unlocks": [
+        "geometric-deep-learning-shape"
+      ],
+      "modes": [
+        "chapter-path",
+        "reference-review"
+      ],
+      "backgrounds": [
+        "stats-ml",
+        "calculus-linear-algebra"
+      ],
+      "userIntents": [
+        "I want geometry for statistics.",
+        "I want manifolds behind inference and information."
+      ],
+      "matchCount": 53,
+      "sampleNodeIds": [
+        "unit:368",
+        "unit:369",
+        "unit:370",
+        "unit:371",
+        "unit:373",
+        "unit:362",
+        "unit:363",
+        "unit:364",
+        "unit:365",
+        "unit:385",
+        "unit:387",
+        "unit:346",
+        "unit:366",
+        "unit:367",
+        "unit:372",
+        "unit:374",
+        "unit:383",
+        "unit:337"
+      ]
+    },
+    {
+      "slug": "optimal-transport-wasserstein",
+      "title": "Optimal transport and Wasserstein geometry",
+      "familySlug": "data-statistics-ml",
+      "familyTitle": "Geometry for Data, Statistics and ML",
+      "level": "advanced",
+      "summary": "Learn transport maps, couplings, Wasserstein distances, gradient flows, and geometry on probability measures.",
+      "goals": [
+        "apply-model",
+        "proof-theory"
+      ],
+      "prerequisites": [
+        "metric-spaces-curvature",
+        "riemannian-connections-curvature"
+      ],
+      "unlocks": [],
+      "modes": [
+        "chapter-path",
+        "lab-computational"
+      ],
+      "backgrounds": [
+        "analysis-pde",
+        "stats-ml"
+      ],
+      "userIntents": [
+        "I want geometry on probability distributions.",
+        "I want transport for analysis, data or ML."
+      ],
+      "matchCount": 32,
+      "sampleNodeIds": [
+        "unit:431",
+        "unit:432",
+        "unit:433",
+        "unit:408",
+        "unit:409",
+        "unit:413",
+        "unit:416",
+        "unit:417",
+        "unit:418",
+        "unit:410",
+        "unit:411",
+        "unit:412",
+        "unit:414",
+        "unit:415",
+        "unit:419",
+        "unit:420",
+        "unit:421",
+        "unit:422"
+      ]
+    },
+    {
+      "slug": "geometric-deep-learning-shape",
+      "title": "Geometric deep learning and shape spaces",
+      "familySlug": "data-statistics-ml",
+      "familyTitle": "Geometry for Data, Statistics and ML",
+      "level": "applied",
+      "summary": "Use symmetry, equivariance, graphs, manifolds, and shape spaces for machine learning and data analysis.",
+      "goals": [
+        "apply-model",
+        "compute-implement"
+      ],
+      "prerequisites": [
+        "smooth-manifolds-tangent-bundles",
+        "information-statistical-manifolds"
+      ],
+      "unlocks": [],
+      "modes": [
+        "lab-computational",
+        "visual-exploration"
+      ],
+      "backgrounds": [
+        "stats-ml",
+        "programming"
+      ],
+      "userIntents": [
+        "I want geometry for ML systems.",
+        "I want shape analysis, graphs or equivariant learning."
+      ],
+      "matchCount": 32,
+      "sampleNodeIds": [
+        "unit:357",
+        "unit:355",
+        "unit:356",
+        "unit:358",
+        "unit:359",
+        "unit:360",
+        "unit:361",
+        "unit:375",
+        "unit:376",
+        "unit:377",
+        "unit:378",
+        "unit:379",
+        "unit:380",
+        "unit:381",
+        "unit:390",
+        "unit:391",
+        "unit:392",
+        "unit:393"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge:euclidean-axioms-constructions:projective-affine-transformations",
+      "source": "euclidean-axioms-constructions",
+      "target": "projective-affine-transformations",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:euclidean-axioms-constructions:non-euclidean-models",
+      "source": "euclidean-axioms-constructions",
+      "target": "non-euclidean-models",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:non-euclidean-models:metric-spaces-curvature",
+      "source": "non-euclidean-models",
+      "target": "metric-spaces-curvature",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:euclidean-axioms-constructions:convex-polytopes-discrete",
+      "source": "euclidean-axioms-constructions",
+      "target": "convex-polytopes-discrete",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:metric-spaces-curvature:geometric-group-cat",
+      "source": "metric-spaces-curvature",
+      "target": "geometric-group-cat",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:topological-manifolds:geometric-group-cat",
+      "source": "topological-manifolds",
+      "target": "geometric-group-cat",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:euclidean-axioms-constructions:curves-frames-forms",
+      "source": "euclidean-axioms-constructions",
+      "target": "curves-frames-forms",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:curves-frames-forms:surfaces-curvature-geodesics",
+      "source": "curves-frames-forms",
+      "target": "surfaces-curvature-geodesics",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:surfaces-curvature-geodesics:minimal-elastic-willmore",
+      "source": "surfaces-curvature-geodesics",
+      "target": "minimal-elastic-willmore",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:surfaces-curvature-geodesics:smooth-manifolds-tangent-bundles",
+      "source": "surfaces-curvature-geodesics",
+      "target": "smooth-manifolds-tangent-bundles",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:topological-manifolds:smooth-manifolds-tangent-bundles",
+      "source": "topological-manifolds",
+      "target": "smooth-manifolds-tangent-bundles",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:smooth-manifolds-tangent-bundles:riemannian-connections-curvature",
+      "source": "smooth-manifolds-tangent-bundles",
+      "target": "riemannian-connections-curvature",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:metric-spaces-curvature:riemannian-connections-curvature",
+      "source": "metric-spaces-curvature",
+      "target": "riemannian-connections-curvature",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:riemannian-connections-curvature:lie-groups-symmetric-holonomy",
+      "source": "riemannian-connections-curvature",
+      "target": "lie-groups-symmetric-holonomy",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:euclidean-axioms-constructions:topological-spaces-manifolds",
+      "source": "euclidean-axioms-constructions",
+      "target": "topological-spaces-manifolds",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:topological-spaces-manifolds:fundamental-group-coverings-knots",
+      "source": "topological-spaces-manifolds",
+      "target": "fundamental-group-coverings-knots",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:fundamental-group-coverings-knots:homology-cohomology-persistence",
+      "source": "fundamental-group-coverings-knots",
+      "target": "homology-cohomology-persistence",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:projective-affine-transformations:varieties-polynomials-groebner",
+      "source": "projective-affine-transformations",
+      "target": "varieties-polynomials-groebner",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:varieties-polynomials-groebner:schemes-sheaves-cohomology",
+      "source": "varieties-polynomials-groebner",
+      "target": "schemes-sheaves-cohomology",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:homology-cohomology-persistence:schemes-sheaves-cohomology",
+      "source": "homology-cohomology-persistence",
+      "target": "schemes-sheaves-cohomology",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:riemannian-connections-curvature:complex-kahler-hodge",
+      "source": "riemannian-connections-curvature",
+      "target": "complex-kahler-hodge",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:schemes-sheaves-cohomology:complex-kahler-hodge",
+      "source": "schemes-sheaves-cohomology",
+      "target": "complex-kahler-hodge",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:smooth-manifolds-tangent-bundles:hamiltonian-lagrangian-mechanics",
+      "source": "smooth-manifolds-tangent-bundles",
+      "target": "hamiltonian-lagrangian-mechanics",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:hamiltonian-lagrangian-mechanics:symplectic-contact-foundations",
+      "source": "hamiltonian-lagrangian-mechanics",
+      "target": "symplectic-contact-foundations",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:smooth-manifolds-tangent-bundles:symplectic-contact-foundations",
+      "source": "smooth-manifolds-tangent-bundles",
+      "target": "symplectic-contact-foundations",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:symplectic-contact-foundations:holomorphic-curves-floer",
+      "source": "symplectic-contact-foundations",
+      "target": "holomorphic-curves-floer",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:complex-kahler-hodge:holomorphic-curves-floer",
+      "source": "complex-kahler-hodge",
+      "target": "holomorphic-curves-floer",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:convex-polytopes-discrete:algorithms-triangulations-arrangements",
+      "source": "convex-polytopes-discrete",
+      "target": "algorithms-triangulations-arrangements",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:projective-affine-transformations:graphics-rendering-geometric-tools",
+      "source": "projective-affine-transformations",
+      "target": "graphics-rendering-geometric-tools",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:convex-polytopes-discrete:graphics-rendering-geometric-tools",
+      "source": "convex-polytopes-discrete",
+      "target": "graphics-rendering-geometric-tools",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:projective-affine-transformations:vision-robotics-motion",
+      "source": "projective-affine-transformations",
+      "target": "vision-robotics-motion",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:smooth-manifolds-tangent-bundles:vision-robotics-motion",
+      "source": "smooth-manifolds-tangent-bundles",
+      "target": "vision-robotics-motion",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:riemannian-connections-curvature:information-statistical-manifolds",
+      "source": "riemannian-connections-curvature",
+      "target": "information-statistical-manifolds",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:metric-spaces-curvature:optimal-transport-wasserstein",
+      "source": "metric-spaces-curvature",
+      "target": "optimal-transport-wasserstein",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:riemannian-connections-curvature:optimal-transport-wasserstein",
+      "source": "riemannian-connections-curvature",
+      "target": "optimal-transport-wasserstein",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:smooth-manifolds-tangent-bundles:geometric-deep-learning-shape",
+      "source": "smooth-manifolds-tangent-bundles",
+      "target": "geometric-deep-learning-shape",
+      "type": "prerequisite"
+    },
+    {
+      "id": "edge:information-statistical-manifolds:geometric-deep-learning-shape",
+      "source": "information-statistical-manifolds",
+      "target": "geometric-deep-learning-shape",
+      "type": "prerequisite"
+    }
+  ]
+}

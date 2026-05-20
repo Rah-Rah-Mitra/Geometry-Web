@@ -1,0 +1,492 @@
+{
+  "slug": "algebraic-geometry",
+  "courseDir": "Algebraic-Geometry",
+  "title": "Algebraic Geometry",
+  "description": "Author: Robin Hartshorne. Series: Graduate Texts in Mathematics 52.",
+  "descriptionPreview": "Author: Robin Hartshorne. Series: Graduate Texts in Mathematics 52.",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "algebraic_geometry",
+  "runtimeTitle": "Algebraic Geometry",
+  "runtimeDescription": "Symbolic and computational algebraic geometry notebooks.",
+  "runtimeRequirements": "requirements/algebraic-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "algebraic-geometry",
+    "cohomology",
+    "schemes"
+  ],
+  "notebookCount": 17,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Algebraic-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Algebraic Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Algebraic-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Intersection Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Intersection Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb"
+    },
+    {
+      "title": "Appendix B: Transcendental Methods",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: Transcendental Methods",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb"
+    },
+    {
+      "title": "Appendix C: The Weil Conjectures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb"
+    },
+    {
+      "title": "Appendix C: The Weil Conjectures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb"
+    },
+    {
+      "title": "Chapter I: Varieties",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/chapter-01-varieties/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-01-varieties/00-index.ipynb"
+    },
+    {
+      "title": "Chapter I: Varieties",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb"
+    },
+    {
+      "title": "Chapter II: Schemes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/chapter-02-schemes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-02-schemes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter II: Schemes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb"
+    },
+    {
+      "title": "Chapter III: Cohomology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter III: Cohomology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb"
+    },
+    {
+      "title": "Chapter IV: Curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/chapter-04-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-04-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter IV: Curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/chapter-04-curves/04-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/04-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/04-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-04-curves/04-curves.ipynb"
+    },
+    {
+      "title": "Chapter V: Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter V: Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Algebraic Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Algebraic-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Intersection Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-a-intersection-theory/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: Transcendental Methods",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-b-transcendental-methods/00-index.ipynb"
+        },
+        {
+          "title": "Appendix C: The Weil Conjectures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-c-weil-conjectures/00-index.ipynb"
+        },
+        {
+          "title": "Chapter I: Varieties",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/chapter-01-varieties/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-01-varieties/00-index.ipynb"
+        },
+        {
+          "title": "Chapter II: Schemes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/chapter-02-schemes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-02-schemes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter III: Cohomology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-03-cohomology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter IV: Curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/chapter-04-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-04-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter V: Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-05-surfaces/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Intersection Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-a-intersection-theory/appendix-a-intersection-theory.ipynb"
+        },
+        {
+          "title": "Appendix B: Transcendental Methods",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-b-transcendental-methods/appendix-b-transcendental-methods.ipynb"
+        },
+        {
+          "title": "Appendix C: The Weil Conjectures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/appendix-c-weil-conjectures/appendix-c-weil-conjectures.ipynb"
+        },
+        {
+          "title": "Chapter I: Varieties",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-01-varieties/01-varieties.ipynb"
+        },
+        {
+          "title": "Chapter II: Schemes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-02-schemes/02-schemes.ipynb"
+        },
+        {
+          "title": "Chapter III: Cohomology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-03-cohomology/03-cohomology.ipynb"
+        },
+        {
+          "title": "Chapter IV: Curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/chapter-04-curves/04-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/04-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-04-curves/04-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-04-curves/04-curves.ipynb"
+        },
+        {
+          "title": "Chapter V: Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Algebraic-Geometry/chapter-05-surfaces/05-surfaces.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "convex-analysis",
+      "courseDir": "Convex-Analysis",
+      "title": "Convex Analysis",
+      "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-symplectic-geometry",
+      "courseDir": "Lectures-on-Symplectic-Geometry",
+      "title": "Lectures on Symplectic Geometry",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "moment-maps",
+        "symplectic-geometry"
+      ],
+      "notebookCount": 72,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "hodge-theory-and-complex-algebraic-geometry",
+      "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry",
+        "complex-geometry",
+        "hodge-theory"
+      ],
+      "notebookCount": 62,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

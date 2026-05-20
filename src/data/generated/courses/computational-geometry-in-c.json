@@ -1,0 +1,531 @@
+{
+  "slug": "computational-geometry-in-c",
+  "courseDir": "Computational-Geometry-in-C",
+  "title": "Computational Geometry in C",
+  "description": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "graphics",
+  "runtimeTitle": "Graphics",
+  "runtimeDescription": "Classic stack plus mesh, vision, media, and 3D visualization packages.",
+  "runtimeRequirements": "requirements/graphics.txt",
+  "estimatedHours": null,
+  "tags": [
+    "computational-geometry"
+  ],
+  "notebookCount": 19,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Computational-Geometry-in-C/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Computational Geometry in C",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Computational-Geometry-in-C/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Polygon Triangulation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1 - Polygon Triangulation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb"
+    },
+    {
+      "title": "Chapter 2: Polygon Partitioning",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2 - Polygon Partitioning",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb"
+    },
+    {
+      "title": "Chapter 3: Convex Hulls in Two Dimensions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3 - Convex Hulls in Two Dimensions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb"
+    },
+    {
+      "title": "Chapter 4: Convex Hulls in Three Dimensions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4 - Convex Hulls in Three Dimensions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb"
+    },
+    {
+      "title": "Chapter 5: Voronoi Diagrams",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5 - Voronoi Diagrams",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb"
+    },
+    {
+      "title": "Chapter 6: Arrangements",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6 - Arrangements",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb"
+    },
+    {
+      "title": "Chapter 7: Search and Intersection",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7 - Search and Intersection",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb"
+    },
+    {
+      "title": "Chapter 8: Motion Planning",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8 - Motion Planning",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb"
+    },
+    {
+      "title": "Chapter 9: Sources",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9 - Sources",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Computational Geometry in C",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Computational-Geometry-in-C/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Polygon Triangulation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Polygon Partitioning",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Convex Hulls in Two Dimensions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Convex Hulls in Three Dimensions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Voronoi Diagrams",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Arrangements",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-06-arrangements/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Search and Intersection",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Motion Planning",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-08-motion-planning/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Sources",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-09-sources/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1 - Polygon Triangulation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-01-polygon-triangulation/01-polygon-triangulation.ipynb"
+        },
+        {
+          "title": "Chapter 2 - Polygon Partitioning",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-02-polygon-partitioning/02-polygon-partitioning.ipynb"
+        },
+        {
+          "title": "Chapter 3 - Convex Hulls in Two Dimensions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-03-convex-hulls-in-two-dimensions/03-convex-hulls-in-two-dimensions.ipynb"
+        },
+        {
+          "title": "Chapter 4 - Convex Hulls in Three Dimensions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-04-convex-hulls-in-three-dimensions/04-convex-hulls-in-three-dimensions.ipynb"
+        },
+        {
+          "title": "Chapter 5 - Voronoi Diagrams",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-05-voronoi-diagrams/05-voronoi-diagrams.ipynb"
+        },
+        {
+          "title": "Chapter 6 - Arrangements",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-06-arrangements/06-arrangements.ipynb"
+        },
+        {
+          "title": "Chapter 7 - Search and Intersection",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-07-search-and-intersection/07-search-and-intersection.ipynb"
+        },
+        {
+          "title": "Chapter 8 - Motion Planning",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-08-motion-planning/08-motion-planning.ipynb"
+        },
+        {
+          "title": "Chapter 9 - Sources",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-in-C/chapter-09-sources/09-sources.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "multiple-view-geometry-in-computer-vision",
+      "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+      "title": "Multiple View Geometry in Computer Vision",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "cameras",
+        "projective-geometry",
+        "vision"
+      ],
+      "notebookCount": 65,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-algebra-for-computer-science",
+      "courseDir": "Geometric-Algebra-for-Computer-Science",
+      "title": "Geometric Algebra for Computer Science",
+      "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "linear-algebra"
+      ],
+      "notebookCount": 61,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "fundamentals-of-computer-graphics",
+      "courseDir": "Fundamentals-of-Computer-Graphics",
+      "title": "Fundamentals of Computer Graphics",
+      "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics",
+        "ray-tracing",
+        "visualization"
+      ],
+      "notebookCount": 47,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "modern-robotics",
+      "courseDir": "Modern-Robotics",
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "robotics",
+      "runtimeTitle": "Robotics",
+      "estimatedHours": null,
+      "tags": [
+        "kinematics",
+        "lie-groups",
+        "robotics"
+      ],
+      "notebookCount": 40,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

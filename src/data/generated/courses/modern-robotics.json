@@ -1,0 +1,915 @@
+{
+  "slug": "modern-robotics",
+  "courseDir": "Modern-Robotics",
+  "title": "Modern Robotics: Mechanics, Planning, and Control",
+  "description": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+  "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "robotics",
+  "runtimeTitle": "Robotics",
+  "runtimeDescription": "Robotics notebooks with rigid-motion helpers, visualizations, and numerical checks.",
+  "runtimeRequirements": "requirements/robotics.txt",
+  "estimatedHours": null,
+  "tags": [
+    "kinematics",
+    "lie-groups",
+    "robotics"
+  ],
+  "notebookCount": 40,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Modern-Robotics/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Modern-Robotics/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb"
+    },
+    {
+      "title": "Geometric Foundations",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb"
+    },
+    {
+      "title": "Preview",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb"
+    },
+    {
+      "title": "Preview",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb"
+    },
+    {
+      "title": "Configuration Space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb"
+    },
+    {
+      "title": "Configuration Space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb"
+    },
+    {
+      "title": "Rigid-Body Motions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb"
+    },
+    {
+      "title": "Rigid-Body Motions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb"
+    },
+    {
+      "title": "Manipulator Kinematics",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb"
+    },
+    {
+      "title": "Forward Kinematics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb"
+    },
+    {
+      "title": "Forward Kinematics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb"
+    },
+    {
+      "title": "Velocity Kinematics and Statics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb"
+    },
+    {
+      "title": "Velocity Kinematics and Statics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb"
+    },
+    {
+      "title": "Inverse Kinematics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb"
+    },
+    {
+      "title": "Inverse Kinematics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb"
+    },
+    {
+      "title": "Kinematics of Closed Chains",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb"
+    },
+    {
+      "title": "Kinematics of Closed Chains",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb"
+    },
+    {
+      "title": "Dynamics, Trajectories, and Planning",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb"
+    },
+    {
+      "title": "Dynamics of Open Chains",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb"
+    },
+    {
+      "title": "Dynamics of Open Chains",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb"
+    },
+    {
+      "title": "Trajectory Generation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb"
+    },
+    {
+      "title": "Trajectory Generation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb"
+    },
+    {
+      "title": "Motion Planning",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb"
+    },
+    {
+      "title": "Motion Planning",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb"
+    },
+    {
+      "title": "Control, Contact, and Mobile Robots",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb"
+    },
+    {
+      "title": "Robot Control",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb"
+    },
+    {
+      "title": "Robot Control",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb"
+    },
+    {
+      "title": "Grasping and Manipulation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb"
+    },
+    {
+      "title": "Grasping and Manipulation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb"
+    },
+    {
+      "title": "Wheeled Mobile Robots",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb"
+    },
+    {
+      "title": "Wheeled Mobile Robots",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb"
+    },
+    {
+      "title": "Reference Appendices",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb"
+    },
+    {
+      "title": "Summary of Useful Formulas",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb"
+    },
+    {
+      "title": "Summary of Useful Formulas",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb"
+    },
+    {
+      "title": "Other Representations of Rotations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb"
+    },
+    {
+      "title": "Other Representations of Rotations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb"
+    },
+    {
+      "title": "Denavit-Hartenberg Parameters",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb"
+    },
+    {
+      "title": "Denavit-Hartenberg Parameters",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb"
+    },
+    {
+      "title": "Optimization and Lagrange Multipliers",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb"
+    },
+    {
+      "title": "Optimization and Lagrange Multipliers",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Modern Robotics: Mechanics, Planning, and Control",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Modern-Robotics/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Geometric Foundations",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/00-part-index.ipynb"
+        },
+        {
+          "title": "Manipulator Kinematics",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/00-part-index.ipynb"
+        },
+        {
+          "title": "Dynamics, Trajectories, and Planning",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/00-part-index.ipynb"
+        },
+        {
+          "title": "Control, Contact, and Mobile Robots",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/00-part-index.ipynb"
+        },
+        {
+          "title": "Reference Appendices",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Preview",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/00-index.ipynb"
+        },
+        {
+          "title": "Configuration Space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/00-index.ipynb"
+        },
+        {
+          "title": "Rigid-Body Motions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/00-index.ipynb"
+        },
+        {
+          "title": "Forward Kinematics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/00-index.ipynb"
+        },
+        {
+          "title": "Velocity Kinematics and Statics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/00-index.ipynb"
+        },
+        {
+          "title": "Inverse Kinematics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/00-index.ipynb"
+        },
+        {
+          "title": "Kinematics of Closed Chains",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/00-index.ipynb"
+        },
+        {
+          "title": "Dynamics of Open Chains",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/00-index.ipynb"
+        },
+        {
+          "title": "Trajectory Generation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/00-index.ipynb"
+        },
+        {
+          "title": "Motion Planning",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/00-index.ipynb"
+        },
+        {
+          "title": "Robot Control",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/00-index.ipynb"
+        },
+        {
+          "title": "Grasping and Manipulation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/00-index.ipynb"
+        },
+        {
+          "title": "Wheeled Mobile Robots",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/00-index.ipynb"
+        },
+        {
+          "title": "Summary of Useful Formulas",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/00-index.ipynb"
+        },
+        {
+          "title": "Other Representations of Rotations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/00-index.ipynb"
+        },
+        {
+          "title": "Denavit-Hartenberg Parameters",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/00-index.ipynb"
+        },
+        {
+          "title": "Optimization and Lagrange Multipliers",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Preview",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-01-preview/01-preview.ipynb"
+        },
+        {
+          "title": "Configuration Space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-02-configuration-space/02-configuration-space.ipynb"
+        },
+        {
+          "title": "Rigid-Body Motions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-01-geometric-foundations/chapter-03-rigid-body-motions/03-rigid-body-motions.ipynb"
+        },
+        {
+          "title": "Forward Kinematics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-04-forward-kinematics/04-forward-kinematics.ipynb"
+        },
+        {
+          "title": "Velocity Kinematics and Statics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-05-velocity-kinematics-and-statics/05-velocity-kinematics-and-statics.ipynb"
+        },
+        {
+          "title": "Inverse Kinematics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-06-inverse-kinematics/06-inverse-kinematics.ipynb"
+        },
+        {
+          "title": "Kinematics of Closed Chains",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-02-manipulator-kinematics/chapter-07-kinematics-of-closed-chains/07-kinematics-of-closed-chains.ipynb"
+        },
+        {
+          "title": "Dynamics of Open Chains",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-08-dynamics-of-open-chains/08-dynamics-of-open-chains.ipynb"
+        },
+        {
+          "title": "Trajectory Generation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-09-trajectory-generation/09-trajectory-generation.ipynb"
+        },
+        {
+          "title": "Motion Planning",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-03-dynamics-trajectories-and-planning/chapter-10-motion-planning/10-motion-planning.ipynb"
+        },
+        {
+          "title": "Robot Control",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-11-robot-control/11-robot-control.ipynb"
+        },
+        {
+          "title": "Grasping and Manipulation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-12-grasping-and-manipulation/12-grasping-and-manipulation.ipynb"
+        },
+        {
+          "title": "Wheeled Mobile Robots",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-04-control-contact-and-mobile-robots/chapter-13-wheeled-mobile-robots/13-wheeled-mobile-robots.ipynb"
+        },
+        {
+          "title": "Summary of Useful Formulas",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-a-summary-of-useful-formulas/appendix-a-summary-of-useful-formulas.ipynb"
+        },
+        {
+          "title": "Other Representations of Rotations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-b-other-representations-of-rotations/appendix-b-other-representations-of-rotations.ipynb"
+        },
+        {
+          "title": "Denavit-Hartenberg Parameters",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-c-denavit-hartenberg-parameters/appendix-c-denavit-hartenberg-parameters.ipynb"
+        },
+        {
+          "title": "Optimization and Lagrange Multipliers",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/part-05-reference-appendices/appendix-d-optimization-and-lagrange-multipliers/appendix-d-optimization-and-lagrange-multipliers.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "multiple-view-geometry-in-computer-vision",
+      "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+      "title": "Multiple View Geometry in Computer Vision",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "cameras",
+        "projective-geometry",
+        "vision"
+      ],
+      "notebookCount": 65,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-algebra-for-computer-science",
+      "courseDir": "Geometric-Algebra-for-Computer-Science",
+      "title": "Geometric Algebra for Computer Science",
+      "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "linear-algebra"
+      ],
+      "notebookCount": 61,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "fundamentals-of-computer-graphics",
+      "courseDir": "Fundamentals-of-Computer-Graphics",
+      "title": "Fundamentals of Computer Graphics",
+      "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics",
+        "ray-tracing",
+        "visualization"
+      ],
+      "notebookCount": 47,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-tools-for-computer-graphics",
+      "courseDir": "Geometric-Tools-for-Computer-Graphics",
+      "title": "Geometric Tools for Computer Graphics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics"
+      ],
+      "notebookCount": 38,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

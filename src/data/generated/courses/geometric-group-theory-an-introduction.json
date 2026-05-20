@@ -1,0 +1,656 @@
+{
+  "slug": "geometric-group-theory-an-introduction",
+  "courseDir": "Geometric-Group-Theory-An-Introduction",
+  "title": "Geometric Group Theory: An Introduction",
+  "description": "This is an original executable notebook course built from the local Clara Loeh PDF as a source map, not as copied text. The notebooks teach geometric group theory through generated Cayley graphs, quasi-isometry experiments, hyperbolic graph diagnostics, growth and amenability checks, and boundary-at-infinity visuals.",
+  "descriptionPreview": "This is an original executable notebook course built from the local Clara Loeh PDF as a source map, not as copied text. The notebooks teach geometric group theory through generated Cayley graphs, quasi-isometry experime...",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "algebraic_geometry",
+  "runtimeTitle": "Algebraic Geometry",
+  "runtimeDescription": "Symbolic and computational algebraic geometry notebooks.",
+  "runtimeRequirements": "requirements/algebraic-geometry.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 26,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometric Group Theory: An Introduction",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb"
+    },
+    {
+      "title": "Part 00: Orientation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "Part I: Groups",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Generating Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Generating Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb"
+    },
+    {
+      "title": "Part II: Groups to Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Cayley Graphs",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Cayley Graphs",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb"
+    },
+    {
+      "title": "Chapter 04: Group Actions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Group Actions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb"
+    },
+    {
+      "title": "Chapter 05: Quasi-Isometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Quasi-Isometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb"
+    },
+    {
+      "title": "Part III: Geometry of Groups",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Growth Types of Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Growth Types of Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb"
+    },
+    {
+      "title": "Chapter 07: Hyperbolic Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Hyperbolic Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb"
+    },
+    {
+      "title": "Chapter 08: Ends and Boundaries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Ends and Boundaries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb"
+    },
+    {
+      "title": "Chapter 09: Amenable Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Amenable Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb"
+    },
+    {
+      "title": "Part IV: Reference Material",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Reference Material",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Reference Material",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometric Group Theory: An Introduction",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part 00: Orientation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/00-part-index.ipynb"
+        },
+        {
+          "title": "Part I: Groups",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-01-groups/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Groups to Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Geometry of Groups",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: Reference Material",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Generating Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Cayley Graphs",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Group Actions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Quasi-Isometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Growth Types of Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Hyperbolic Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Ends and Boundaries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Amenable Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A: Reference Material",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-00-orientation/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 02: Generating Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-01-groups/chapter-02-generating-groups/02-generating-groups.ipynb"
+        },
+        {
+          "title": "Chapter 03: Cayley Graphs",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-03-cayley-graphs/03-cayley-graphs.ipynb"
+        },
+        {
+          "title": "Chapter 04: Group Actions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-04-group-actions/04-group-actions.ipynb"
+        },
+        {
+          "title": "Chapter 05: Quasi-Isometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-02-groups-to-geometry/chapter-05-quasi-isometry/05-quasi-isometry.ipynb"
+        },
+        {
+          "title": "Chapter 06: Growth Types of Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-06-growth-types-of-groups/06-growth-types-of-groups.ipynb"
+        },
+        {
+          "title": "Chapter 07: Hyperbolic Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-07-hyperbolic-groups/07-hyperbolic-groups.ipynb"
+        },
+        {
+          "title": "Chapter 08: Ends and Boundaries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-08-ends-and-boundaries/08-ends-and-boundaries.ipynb"
+        },
+        {
+          "title": "Chapter 09: Amenable Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-03-geometry-of-groups/chapter-09-amenable-groups/09-amenable-groups.ipynb"
+        },
+        {
+          "title": "Appendix A: Reference Material",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/part-04-reference-material/appendix-a-reference-material/appendix-a-reference-material.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "convex-analysis",
+      "courseDir": "Convex-Analysis",
+      "title": "Convex Analysis",
+      "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-symplectic-geometry",
+      "courseDir": "Lectures-on-Symplectic-Geometry",
+      "title": "Lectures on Symplectic Geometry",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "moment-maps",
+        "symplectic-geometry"
+      ],
+      "notebookCount": 72,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "hodge-theory-and-complex-algebraic-geometry",
+      "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry",
+        "complex-geometry",
+        "hodge-theory"
+      ],
+      "notebookCount": 62,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "slug": "elementary-differential-geometry-andrew-pressley",
+  "courseDir": "Elementary-Differential-Geometry-Andrew-Pressley",
+  "title": "Pressley Elementary Differential Geometry",
+  "description": "This is an original executable notebook course based on Andrew Pressley's chapter structure. The notebooks use the local PDF only for source orientation and rebuild the teaching in fresh prose, generated visuals, code experiments, and sanity checks.",
+  "descriptionPreview": "This is an original executable notebook course based on Andrew Pressley's chapter structure. The notebooks use the local PDF only for source orientation and rebuild the teaching in fresh prose, generated visuals, code e...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 33,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Pressley Elementary Differential Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A0: Inner product spaces and self-adjoint linear maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A0: Inner Product Spaces And Self-Adjoint Linear Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb"
+    },
+    {
+      "title": "Appendix A1: Isometries of Euclidean spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A1: Isometries of Euclidean Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb"
+    },
+    {
+      "title": "Appendix A2: Mobius transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A2: Mobius Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb"
+    },
+    {
+      "title": "Chapter 1: Curves in the plane and in space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Curves in the plane and in space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb"
+    },
+    {
+      "title": "Chapter 2: How much does a curve curve?",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: How much does a curve curve?",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb"
+    },
+    {
+      "title": "Chapter 3: Global properties of curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Global properties of curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb"
+    },
+    {
+      "title": "Chapter 4: Surfaces in three dimensions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Surfaces in three dimensions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb"
+    },
+    {
+      "title": "Chapter 5: Examples of surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Examples of Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 6: The first fundamental form",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: The first fundamental form",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb"
+    },
+    {
+      "title": "Chapter 7: Curvature of surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Curvature of surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 8: Gaussian, mean and principal curvatures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Gaussian, mean and principal curvatures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb"
+    },
+    {
+      "title": "Chapter 9: Geodesics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Geodesics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb"
+    },
+    {
+      "title": "Chapter 10: Gauss' Theorema Egregium",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Gauss' Theorema Egregium",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb"
+    },
+    {
+      "title": "Chapter 11: Hyperbolic geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 12: Minimal surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Minimal surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 13: The Gauss-Bonnet theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: The Gauss-Bonnet Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Pressley Elementary Differential Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A0: Inner product spaces and self-adjoint linear maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A1: Isometries of Euclidean spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A2: Mobius transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Curves in the plane and in space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: How much does a curve curve?",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Global properties of curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Surfaces in three dimensions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Examples of surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: The first fundamental form",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Curvature of surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Gaussian, mean and principal curvatures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Geodesics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Gauss' Theorema Egregium",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Hyperbolic geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Minimal surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: The Gauss-Bonnet theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A0: Inner Product Spaces And Self-Adjoint Linear Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a0-inner-product-spaces-and-self-adjoint-linear-maps/a0-inner-product-spaces-and-self-adjoint-linear-maps.ipynb"
+        },
+        {
+          "title": "Appendix A1: Isometries of Euclidean Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a1-isometries-of-euclidean-spaces/a1-isometries-of-euclidean-spaces.ipynb"
+        },
+        {
+          "title": "Appendix A2: Mobius Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/appendix-a2-mobius-transformations/a2-mobius-transformations.ipynb"
+        },
+        {
+          "title": "Chapter 1: Curves in the plane and in space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-01-curves-in-the-plane-and-in-space/01-curves-in-the-plane-and-in-space.ipynb"
+        },
+        {
+          "title": "Chapter 2: How much does a curve curve?",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-02-how-much-does-a-curve-curve/02-how-much-does-a-curve-curve.ipynb"
+        },
+        {
+          "title": "Chapter 3: Global properties of curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-03-global-properties-of-curves/03-global-properties-of-curves.ipynb"
+        },
+        {
+          "title": "Chapter 4: Surfaces in three dimensions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-04-surfaces-in-three-dimensions/04-surfaces-in-three-dimensions.ipynb"
+        },
+        {
+          "title": "Chapter 5: Examples of Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-05-examples-of-surfaces/05-examples-of-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 6: The first fundamental form",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-06-the-first-fundamental-form/06-the-first-fundamental-form.ipynb"
+        },
+        {
+          "title": "Chapter 7: Curvature of surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-07-curvature-of-surfaces/07-curvature-of-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 8: Gaussian, mean and principal curvatures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-08-gaussian-mean-and-principal-curvatures/08-gaussian-mean-and-principal-curvatures.ipynb"
+        },
+        {
+          "title": "Chapter 9: Geodesics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-09-geodesics/09-geodesics.ipynb"
+        },
+        {
+          "title": "Chapter 10: Gauss' Theorema Egregium",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-10-gauss-theorema-egregium/10-gauss-theorema-egregium.ipynb"
+        },
+        {
+          "title": "Chapter 11: Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-11-hyperbolic-geometry/11-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 12: Minimal surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-12-minimal-surfaces/12-minimal-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 13: The Gauss-Bonnet Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Andrew-Pressley/chapter-13-the-gauss-bonnet-theorem/13-the-gauss-bonnet-theorem.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

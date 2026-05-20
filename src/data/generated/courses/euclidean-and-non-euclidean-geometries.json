@@ -1,0 +1,669 @@
+{
+  "slug": "euclidean-and-non-euclidean-geometries",
+  "courseDir": "Euclidean-and-Non-Euclidean-Geometries",
+  "title": "Euclidean and Non-Euclidean Geometries",
+  "description": "This original visualization-first course follows the scanned third edition by Marvin Jay Greenberg. Generated artifacts live under `artifacts/<work-unit-folder>`.",
+  "descriptionPreview": "This original visualization-first course follows the scanned third edition by Marvin Jay Greenberg. Generated artifacts live under `artifacts/<work-unit-folder>`.",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "euclidean"
+  ],
+  "notebookCount": 27,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Euclidean and Non-Euclidean Geometries",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Elliptic and Other Riemannian Geometries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Elliptic and Other Riemannian Geometries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb"
+    },
+    {
+      "title": "Appendix B: Geometry Without Continuity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: Geometry Without Continuity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb"
+    },
+    {
+      "title": "Introduction 00: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Introduction 00: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 01: Euclid's Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Euclid's Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 02: Logic and Incidence Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Logic and Incidence Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 03: Hilbert's Axioms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Hilbert's Axioms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb"
+    },
+    {
+      "title": "Chapter 04: Neutral Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Neutral Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 05: History of the Parallel Postulate",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: History of the Parallel Postulate",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb"
+    },
+    {
+      "title": "Chapter 06: Discovery of Non-Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Discovery of Non-Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 07: Independence of the Parallel Postulate",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Independence of the Parallel Postulate",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb"
+    },
+    {
+      "title": "Chapter 08: Philosophical Implications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Philosophical Implications",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb"
+    },
+    {
+      "title": "Chapter 09: Geometric Transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Geometric Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb"
+    },
+    {
+      "title": "Chapter 10: Further Results in Hyperbolic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Further Results in Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Euclidean and Non-Euclidean Geometries",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Elliptic and Other Riemannian Geometries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: Geometry Without Continuity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/00-index.ipynb"
+        },
+        {
+          "title": "Introduction 00: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 01: Euclid's Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Logic and Incidence Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Hilbert's Axioms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Neutral Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: History of the Parallel Postulate",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Discovery of Non-Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Independence of the Parallel Postulate",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Philosophical Implications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Geometric Transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Further Results in Hyperbolic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Elliptic and Other Riemannian Geometries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-a-elliptic-and-other-riemannian-geometries/appendix-a-elliptic-and-other-riemannian-geometries.ipynb"
+        },
+        {
+          "title": "Appendix B: Geometry Without Continuity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/appendix-b-geometry-without-continuity/appendix-b-geometry-without-continuity.ipynb"
+        },
+        {
+          "title": "Introduction 00: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-00-introduction/00-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 01: Euclid's Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-01-euclids-geometry/01-euclids-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 02: Logic and Incidence Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-02-logic-and-incidence-geometry/02-logic-and-incidence-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 03: Hilbert's Axioms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-03-hilberts-axioms/03-hilberts-axioms.ipynb"
+        },
+        {
+          "title": "Chapter 04: Neutral Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-04-neutral-geometry/04-neutral-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 05: History of the Parallel Postulate",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-05-history-of-the-parallel-postulate/05-history-of-the-parallel-postulate.ipynb"
+        },
+        {
+          "title": "Chapter 06: Discovery of Non-Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-06-discovery-of-non-euclidean-geometry/06-discovery-of-non-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 07: Independence of the Parallel Postulate",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-07-independence-of-the-parallel-postulate/07-independence-of-the-parallel-postulate.ipynb"
+        },
+        {
+          "title": "Chapter 08: Philosophical Implications",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-08-philosophical-implications/08-philosophical-implications.ipynb"
+        },
+        {
+          "title": "Chapter 09: Geometric Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-09-geometric-transformations/09-geometric-transformations.ipynb"
+        },
+        {
+          "title": "Chapter 10: Further Results in Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclidean-and-Non-Euclidean-Geometries/chapter-10-further-results-in-hyperbolic-geometry/10-further-results-in-hyperbolic-geometry.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

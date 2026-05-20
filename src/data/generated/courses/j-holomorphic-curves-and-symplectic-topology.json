@@ -1,0 +1,815 @@
+{
+  "slug": "j-holomorphic-curves-and-symplectic-topology",
+  "courseDir": "J-Holomorphic-Curves-and-Symplectic-Topology",
+  "title": "J-holomorphic Curves and Symplectic Topology",
+  "description": "This course is an original executable notebook edition of McDuff and Salamon's text. The local PDF is used only for source orientation; the notebooks replace passive reading with generated diagrams, proof ledgers, numerical experiments, and invariant checks.",
+  "descriptionPreview": "This course is an original executable notebook edition of McDuff and Salamon's text. The local PDF is used only for source orientation; the notebooks replace passive reading with generated diagrams, proof ledgers, numer...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "symplectic-geometry",
+    "topology"
+  ],
+  "notebookCount": 35,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "J-holomorphic Curves and Symplectic Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Fredholm Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Fredholm Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb"
+    },
+    {
+      "title": "Appendix B: Elliptic Regularity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: Elliptic Regularity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb"
+    },
+    {
+      "title": "Appendix C: The Riemann-Roch Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Appendix C: The Riemann-Roch Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb"
+    },
+    {
+      "title": "Appendix D: Stable Curves of Genus Zero",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb"
+    },
+    {
+      "title": "Appendix D: Stable Curves of Genus Zero",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb"
+    },
+    {
+      "title": "Appendix E: Singularities and Intersections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb"
+    },
+    {
+      "title": "Appendix E: Singularities and Intersections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb"
+    },
+    {
+      "title": "Chapter 1: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 2: J-holomorphic Curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: J-holomorphic Curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb"
+    },
+    {
+      "title": "Chapter 3: Moduli Spaces and Transversality",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Moduli Spaces and Transversality",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb"
+    },
+    {
+      "title": "Chapter 4: Compactness",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Compactness",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb"
+    },
+    {
+      "title": "Chapter 5: Stable Maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Stable Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb"
+    },
+    {
+      "title": "Chapter 6: Moduli Spaces of Stable Maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Moduli Spaces of Stable Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb"
+    },
+    {
+      "title": "Chapter 7: Gromov-Witten Invariants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Gromov-Witten Invariants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb"
+    },
+    {
+      "title": "Chapter 8: Hamiltonian Perturbations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Hamiltonian Perturbations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb"
+    },
+    {
+      "title": "Chapter 9: Applications in Symplectic Topology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Applications in Symplectic Topology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb"
+    },
+    {
+      "title": "Chapter 10: Gluing",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Gluing",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb"
+    },
+    {
+      "title": "Chapter 11: Quantum Cohomology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Quantum Cohomology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb"
+    },
+    {
+      "title": "Chapter 12: Floer Homology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Floer Homology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "J-holomorphic Curves and Symplectic Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Fredholm Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: Elliptic Regularity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/00-index.ipynb"
+        },
+        {
+          "title": "Appendix C: The Riemann-Roch Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Appendix D: Stable Curves of Genus Zero",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/00-index.ipynb"
+        },
+        {
+          "title": "Appendix E: Singularities and Intersections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: J-holomorphic Curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Moduli Spaces and Transversality",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Compactness",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Stable Maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Moduli Spaces of Stable Maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Gromov-Witten Invariants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Hamiltonian Perturbations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Applications in Symplectic Topology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Gluing",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Quantum Cohomology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Floer Homology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Fredholm Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-a-fredholm-theory/a-fredholm-theory.ipynb"
+        },
+        {
+          "title": "Appendix B: Elliptic Regularity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-b-elliptic-regularity/b-elliptic-regularity.ipynb"
+        },
+        {
+          "title": "Appendix C: The Riemann-Roch Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-c-riemann-roch-theorem/c-riemann-roch-theorem.ipynb"
+        },
+        {
+          "title": "Appendix D: Stable Curves of Genus Zero",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-d-stable-curves-of-genus-zero/d-stable-curves-of-genus-zero.ipynb"
+        },
+        {
+          "title": "Appendix E: Singularities and Intersections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/appendix-e-singularities-and-intersections/e-singularities-and-intersections.ipynb"
+        },
+        {
+          "title": "Chapter 1: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 2: J-holomorphic Curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-02-j-holomorphic-curves/02-j-holomorphic-curves.ipynb"
+        },
+        {
+          "title": "Chapter 3: Moduli Spaces and Transversality",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-03-moduli-spaces-and-transversality/03-moduli-spaces-and-transversality.ipynb"
+        },
+        {
+          "title": "Chapter 4: Compactness",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-04-compactness/04-compactness.ipynb"
+        },
+        {
+          "title": "Chapter 5: Stable Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-05-stable-maps/05-stable-maps.ipynb"
+        },
+        {
+          "title": "Chapter 6: Moduli Spaces of Stable Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-06-moduli-spaces-of-stable-maps/06-moduli-spaces-of-stable-maps.ipynb"
+        },
+        {
+          "title": "Chapter 7: Gromov-Witten Invariants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-07-gromov-witten-invariants/07-gromov-witten-invariants.ipynb"
+        },
+        {
+          "title": "Chapter 8: Hamiltonian Perturbations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-08-hamiltonian-perturbations/08-hamiltonian-perturbations.ipynb"
+        },
+        {
+          "title": "Chapter 9: Applications in Symplectic Topology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-09-applications-in-symplectic-topology/09-applications-in-symplectic-topology.ipynb"
+        },
+        {
+          "title": "Chapter 10: Gluing",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-10-gluing/10-gluing.ipynb"
+        },
+        {
+          "title": "Chapter 11: Quantum Cohomology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-11-quantum-cohomology/11-quantum-cohomology.ipynb"
+        },
+        {
+          "title": "Chapter 12: Floer Homology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/J-Holomorphic-Curves-and-Symplectic-Topology/chapter-12-floer-homology/12-floer-homology.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

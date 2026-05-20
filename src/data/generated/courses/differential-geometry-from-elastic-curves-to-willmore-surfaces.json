@@ -1,0 +1,800 @@
+{
+  "slug": "differential-geometry-from-elastic-curves-to-willmore-surfaces",
+  "courseDir": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces",
+  "title": "Differential Geometry: From Elastic Curves to Willmore Surfaces",
+  "description": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is not reproduced in the notebooks.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 34,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Differential Geometry: From Elastic Curves to Willmore Surfaces",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb"
+    },
+    {
+      "title": "Part I: Curves",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Curves in Rn",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Curves in Rn",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb"
+    },
+    {
+      "title": "Chapter 02: Variations of Curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Variations of Curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb"
+    },
+    {
+      "title": "Chapter 03: Curves in R2",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Curves in R2",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb"
+    },
+    {
+      "title": "Chapter 04: Parallel Normal Fields",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Parallel Normal Fields",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb"
+    },
+    {
+      "title": "Chapter 05: Curves in R3",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Curves in R3",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb"
+    },
+    {
+      "title": "Part II: Surfaces",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Surfaces and Riemannian Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Surfaces and Riemannian Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 07: Integration and Stokes' Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Integration and Stokes' Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 08: Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 09: Levi-Civita Connection",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Levi-Civita Connection",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb"
+    },
+    {
+      "title": "Chapter 10: Total Gaussian Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Total Gaussian Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 11: Closed Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Closed Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 12: Variations of Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Variations of Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 13: Willmore Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Willmore Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb"
+    },
+    {
+      "title": "Part III: Appendices",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Some Technicalities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Some Technicalities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb"
+    },
+    {
+      "title": "Appendix B: Timeline",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: Timeline",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Differential Geometry: From Elastic Curves to Willmore Surfaces",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part I: Curves",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Surfaces",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Appendices",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Curves in Rn",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Variations of Curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Curves in R2",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Parallel Normal Fields",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Curves in R3",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Surfaces and Riemannian Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Integration and Stokes' Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Levi-Civita Connection",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Total Gaussian Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Closed Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Variations of Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Willmore Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A: Some Technicalities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: Timeline",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Curves in Rn",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-01-curves-in-rn/01-curves-in-rn.ipynb"
+        },
+        {
+          "title": "Chapter 02: Variations of Curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-02-variations-of-curves/02-variations-of-curves.ipynb"
+        },
+        {
+          "title": "Chapter 03: Curves in R2",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-03-curves-in-r2/03-curves-in-r2.ipynb"
+        },
+        {
+          "title": "Chapter 04: Parallel Normal Fields",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-04-parallel-normal-fields/04-parallel-normal-fields.ipynb"
+        },
+        {
+          "title": "Chapter 05: Curves in R3",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-01-curves/chapter-05-curves-in-r3/05-curves-in-r3.ipynb"
+        },
+        {
+          "title": "Chapter 06: Surfaces and Riemannian Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-06-surfaces-and-riemannian-geometry/06-surfaces-and-riemannian-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 07: Integration and Stokes' Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-07-integration-and-stokes-theorem/07-integration-and-stokes-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 08: Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-08-curvature/08-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 09: Levi-Civita Connection",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-09-levi-civita-connection/09-levi-civita-connection.ipynb"
+        },
+        {
+          "title": "Chapter 10: Total Gaussian Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-10-total-gaussian-curvature/10-total-gaussian-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 11: Closed Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-11-closed-surfaces/11-closed-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 12: Variations of Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-12-variations-of-surfaces/12-variations-of-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 13: Willmore Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-02-surfaces/chapter-13-willmore-surfaces/13-willmore-surfaces.ipynb"
+        },
+        {
+          "title": "Appendix A: Some Technicalities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-a-some-technicalities/appendix-a-some-technicalities.ipynb"
+        },
+        {
+          "title": "Appendix B: Timeline",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Geometry-From-Elastic-Curves-to-Willmore-Surfaces/part-03-appendices/appendix-b-timeline/appendix-b-timeline.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "slug": "topology",
+  "courseDir": "Topology",
+  "title": "Topology",
+  "description": "This is a standalone visualization-first notebook course for James Munkres, *Topology*, Second Edition. The notebooks use the local PDF only as source orientation for structure and concepts; the teaching prose, diagrams, computations, and artifacts are original.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course for James Munkres, *Topology*, Second Edition. The notebooks use the local PDF only as source orientation for structure and concepts; the teaching prose, diagrams...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "covering-spaces",
+    "fundamental-groups",
+    "topology"
+  ],
+  "notebookCount": 27,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Set Theory and Logic",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-01-set-theory-and-logic/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-01-set-theory-and-logic/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Set Theory and Logic",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb"
+    },
+    {
+      "title": "Chapter 2: Topological Spaces and Continuous Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Topological Spaces and Continuous Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb"
+    },
+    {
+      "title": "Chapter 3: Connectedness and Compactness",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-03-connectedness-and-compactness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-03-connectedness-and-compactness/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Connectedness and Compactness",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb"
+    },
+    {
+      "title": "Chapter 4: Countability and Separation Axioms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Countability and Separation Axioms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb"
+    },
+    {
+      "title": "Chapter 5: The Tychonoff Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: The Tychonoff Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 6: Metrization Theorems and Paracompactness",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Metrization Theorems and Paracompactness",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb"
+    },
+    {
+      "title": "Chapter 7: Complete Metric Spaces and Function Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Complete Metric Spaces and Function Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 8: Baire Spaces and Dimension Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Baire Spaces and Dimension Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb"
+    },
+    {
+      "title": "Chapter 9: The Fundamental Group",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-09-the-fundamental-group/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-09-the-fundamental-group/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: The Fundamental Group",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb"
+    },
+    {
+      "title": "Chapter 10: Separation Theorems in the Plane",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Separation Theorems in the Plane",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Seifert-van Kampen Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Seifert-van Kampen Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 12: Classification of Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-12-classification-of-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-12-classification-of-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Classification of Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 13: Classification of Covering Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Classification of Covering Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Set Theory and Logic",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-01-set-theory-and-logic/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-01-set-theory-and-logic/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Topological Spaces and Continuous Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-02-topological-spaces-and-continuous-functions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Connectedness and Compactness",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-03-connectedness-and-compactness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-03-connectedness-and-compactness/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Countability and Separation Axioms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-04-countability-and-separation-axioms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: The Tychonoff Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-05-the-tychonoff-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Metrization Theorems and Paracompactness",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-06-metrization-theorems-and-paracompactness/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Complete Metric Spaces and Function Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Baire Spaces and Dimension Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-08-baire-spaces-and-dimension-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: The Fundamental Group",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-09-the-fundamental-group/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-09-the-fundamental-group/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Separation Theorems in the Plane",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-10-separation-theorems-in-the-plane/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Seifert-van Kampen Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-11-the-seifert-van-kampen-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Classification of Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-12-classification-of-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-12-classification-of-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Classification of Covering Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-13-classification-of-covering-spaces/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Set Theory and Logic",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-01-set-theory-and-logic/01-set-theory-and-logic.ipynb"
+        },
+        {
+          "title": "Chapter 2: Topological Spaces and Continuous Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-02-topological-spaces-and-continuous-functions/02-topological-spaces-and-continuous-functions.ipynb"
+        },
+        {
+          "title": "Chapter 3: Connectedness and Compactness",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-03-connectedness-and-compactness/03-connectedness-and-compactness.ipynb"
+        },
+        {
+          "title": "Chapter 4: Countability and Separation Axioms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-04-countability-and-separation-axioms/04-countability-and-separation-axioms.ipynb"
+        },
+        {
+          "title": "Chapter 5: The Tychonoff Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-05-the-tychonoff-theorem/05-the-tychonoff-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 6: Metrization Theorems and Paracompactness",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-06-metrization-theorems-and-paracompactness/06-metrization-theorems-and-paracompactness.ipynb"
+        },
+        {
+          "title": "Chapter 7: Complete Metric Spaces and Function Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-07-complete-metric-spaces-and-function-spaces/07-complete-metric-spaces-and-function-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 8: Baire Spaces and Dimension Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-08-baire-spaces-and-dimension-theory/08-baire-spaces-and-dimension-theory.ipynb"
+        },
+        {
+          "title": "Chapter 9: The Fundamental Group",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-09-the-fundamental-group/09-the-fundamental-group.ipynb"
+        },
+        {
+          "title": "Chapter 10: Separation Theorems in the Plane",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-10-separation-theorems-in-the-plane/10-separation-theorems-in-the-plane.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Seifert-van Kampen Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-11-the-seifert-van-kampen-theorem/11-the-seifert-van-kampen-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 12: Classification of Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-12-classification-of-surfaces/12-classification-of-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 13: Classification of Covering Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Topology/chapter-13-classification-of-covering-spaces/13-classification-of-covering-spaces.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

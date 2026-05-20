@@ -1,0 +1,1293 @@
+{
+  "slug": "geometric-algebra-for-computer-science",
+  "courseDir": "Geometric-Algebra-for-Computer-Science",
+  "title": "Geometric Algebra for Computer Science",
+  "description": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh prose, derive the working formulas, generate their own diagrams and artifacts, and finish with executable checks. The textbook PDF is not redistributed in the repository.",
+  "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "graphics",
+  "runtimeTitle": "Graphics",
+  "runtimeDescription": "Classic stack plus mesh, vision, media, and 3D visualization packages.",
+  "runtimeRequirements": "requirements/graphics.txt",
+  "estimatedHours": null,
+  "tags": [
+    "linear-algebra"
+  ],
+  "notebookCount": 61,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometric Algebra for Computer Science",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Metric Products of Subspaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb"
+    },
+    {
+      "title": "23 - Ray Tracing With Conformal Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb"
+    },
+    {
+      "title": "Part I: Geometric Algebra",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Why Geometric Algebra?",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb"
+    },
+    {
+      "title": "01 - Why Geometric Algebra?",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb"
+    },
+    {
+      "title": "Chapter 2: Spanning Oriented Subspaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb"
+    },
+    {
+      "title": "02 - Spanning Oriented Subspaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb"
+    },
+    {
+      "title": "Chapter 3: Metric Products of Subspaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Metric Products of Subspaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb"
+    },
+    {
+      "title": "Chapter 4: Linear Transformations of Subspaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Linear Transformations of Subspaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb"
+    },
+    {
+      "title": "Chapter 5: Intersection and Union of Subspaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb"
+    },
+    {
+      "title": "05 - Intersection and Union of Subspaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb"
+    },
+    {
+      "title": "Chapter 6: The Fundamental Product of Geometric Algebra",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb"
+    },
+    {
+      "title": "06 The Fundamental Product of Geometric Algebra",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb"
+    },
+    {
+      "title": "Chapter 7: Orthogonal Transformations as Versors",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Rotations, Rotors, and Versors",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb"
+    },
+    {
+      "title": "Chapter 8: Geometric Differentiation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb"
+    },
+    {
+      "title": "08 Geometric Differentiation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb"
+    },
+    {
+      "title": "Part II: Models of Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Modeling Geometries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb"
+    },
+    {
+      "title": "09 - Modeling Geometries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Vector Space Model: The Algebra of Directions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb"
+    },
+    {
+      "title": "10 - Vector Space Model: The Algebra of Directions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Homogeneous Model",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Homogeneous Model",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb"
+    },
+    {
+      "title": "Chapter 12: Applications of the Homogeneous Model",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Applications of the Homogeneous Model",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb"
+    },
+    {
+      "title": "Chapter 13: The Conformal Model: Operational Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "13 - The Conformal Model: Operational Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 14: New Primitives for Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "14 - New Primitives for Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 15: Constructions in Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "15 - Constructions in Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 16: Conformal Operators",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb"
+    },
+    {
+      "title": "16 - Conformal Operators",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb"
+    },
+    {
+      "title": "Chapter 17: Operational Models for Geometries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb"
+    },
+    {
+      "title": "17 - Operational Models for Geometries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb"
+    },
+    {
+      "title": "Part III: Implementation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 18: Implementation Issues",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb"
+    },
+    {
+      "title": "18 - Implementation Issues",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb"
+    },
+    {
+      "title": "Chapter 19: Basis Blades and Operations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb"
+    },
+    {
+      "title": "19 - Basis Blades and Operations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb"
+    },
+    {
+      "title": "Chapter 20: The Linear Products and Operations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb"
+    },
+    {
+      "title": "20 - The Linear Products and Operations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb"
+    },
+    {
+      "title": "Chapter 21: Fundamental Algorithms for Nonlinear Products",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb"
+    },
+    {
+      "title": "21 - Fundamental Algorithms for Nonlinear Products",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb"
+    },
+    {
+      "title": "Chapter 22: Specializing The Structure For Efficiency",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb"
+    },
+    {
+      "title": "22 - Specializing The Structure For Efficiency",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb"
+    },
+    {
+      "title": "Chapter 23: Using The Geometry In A Ray-Tracing Application",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb"
+    },
+    {
+      "title": "23 - Ray Tracing With Conformal Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb"
+    },
+    {
+      "title": "Part IV: Appendices",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Metrics and Null Vectors",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Metrics and Null Vectors",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb"
+    },
+    {
+      "title": "Appendix B: Contractions and Other Inner Products",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: Contractions and Other Inner Products",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb"
+    },
+    {
+      "title": "Appendix C: Subspace Products Retrieved",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb"
+    },
+    {
+      "title": "Appendix C: Subspace Products Retrieved",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb"
+    },
+    {
+      "title": "Appendix D: Common Equations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb"
+    },
+    {
+      "title": "Appendix D: Common Equations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometric Algebra for Computer Science",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 3: Metric Products of Subspaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-03/executed/03-metric-products-of-subspaces.executed.ipynb"
+        },
+        {
+          "title": "23 - Ray Tracing With Conformal Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/artifacts/chapter-23/executed/23-ray-tracing-with-conformal-geometry.executed.ipynb"
+        },
+        {
+          "title": "01 - Why Geometric Algebra?",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/01-why-geometric-algebra.ipynb"
+        },
+        {
+          "title": "02 - Spanning Oriented Subspaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/02-spanning-oriented-subspaces.ipynb"
+        },
+        {
+          "title": "Chapter 3: Metric Products of Subspaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/03-metric-products-of-subspaces.ipynb"
+        },
+        {
+          "title": "Chapter 4: Linear Transformations of Subspaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/04-linear-transformations-of-subspaces.ipynb"
+        },
+        {
+          "title": "05 - Intersection and Union of Subspaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/05-intersection-and-union-of-subspaces.ipynb"
+        },
+        {
+          "title": "06 The Fundamental Product of Geometric Algebra",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/06-the-fundamental-product-of-geometric-algebra.ipynb"
+        },
+        {
+          "title": "Chapter 7: Rotations, Rotors, and Versors",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/07-rotations-rotors-and-versors.ipynb"
+        },
+        {
+          "title": "08 Geometric Differentiation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/08-geometric-differentiation.ipynb"
+        },
+        {
+          "title": "09 - Modeling Geometries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/09-modeling-geometries.ipynb"
+        },
+        {
+          "title": "10 - Vector Space Model: The Algebra of Directions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/10-vector-space-model-algebra-of-directions.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Homogeneous Model",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/11-the-homogeneous-model.ipynb"
+        },
+        {
+          "title": "Chapter 12: Applications of the Homogeneous Model",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/12-applications-of-the-homogeneous-model.ipynb"
+        },
+        {
+          "title": "13 - The Conformal Model: Operational Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/13-conformal-model-operational-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "14 - New Primitives for Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/14-new-primitives-for-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "15 - Constructions in Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/15-constructions-in-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "16 - Conformal Operators",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/16-conformal-operators.ipynb"
+        },
+        {
+          "title": "17 - Operational Models for Geometries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/17-operational-models-for-geometries.ipynb"
+        },
+        {
+          "title": "18 - Implementation Issues",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/18-implementation-issues.ipynb"
+        },
+        {
+          "title": "19 - Basis Blades and Operations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/19-basis-blades-and-operations.ipynb"
+        },
+        {
+          "title": "20 - The Linear Products and Operations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/20-the-linear-products-and-operations.ipynb"
+        },
+        {
+          "title": "21 - Fundamental Algorithms for Nonlinear Products",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/21-fundamental-algorithms-for-nonlinear-products.ipynb"
+        },
+        {
+          "title": "22 - Specializing The Structure For Efficiency",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/22-specializing-the-structure-for-efficiency.ipynb"
+        },
+        {
+          "title": "23 - Ray Tracing With Conformal Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/23-ray-tracing-with-conformal-geometry.ipynb"
+        },
+        {
+          "title": "Appendix A: Metrics and Null Vectors",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/appendix-a-metrics-and-null-vectors.ipynb"
+        },
+        {
+          "title": "Appendix B: Contractions and Other Inner Products",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/appendix-b-contractions-and-other-inner-products.ipynb"
+        },
+        {
+          "title": "Appendix C: Subspace Products Retrieved",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/appendix-c-subspace-products-retrieved.ipynb"
+        },
+        {
+          "title": "Appendix D: Common Equations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/appendix-d-common-equations.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part I: Geometric Algebra",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Models of Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Implementation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: Appendices",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Why Geometric Algebra?",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-01-why-geometric-algebra/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Spanning Oriented Subspaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-02-spanning-oriented-subspaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Metric Products of Subspaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-03-metric-products-of-subspaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Linear Transformations of Subspaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-04-linear-transformations-of-subspaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Intersection and Union of Subspaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-05-intersection-and-union-of-subspaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: The Fundamental Product of Geometric Algebra",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-06-the-fundamental-product-of-geometric-algebra/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Orthogonal Transformations as Versors",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-07-orthogonal-transformations-as-versors/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Geometric Differentiation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-01-geometric-algebra/chapter-08-geometric-differentiation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Modeling Geometries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-09-modeling-geometries/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Vector Space Model: The Algebra of Directions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-10-the-vector-space-model-the-algebra-of-directions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Homogeneous Model",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-11-the-homogeneous-model/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Applications of the Homogeneous Model",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-12-applications-of-the-homogeneous-model/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: The Conformal Model: Operational Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-13-the-conformal-model-operational-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: New Primitives for Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-14-new-primitives-for-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Constructions in Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-15-constructions-in-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Conformal Operators",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-16-conformal-operators/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: Operational Models for Geometries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-02-models-of-geometry/chapter-17-operational-models-for-geometries/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: Implementation Issues",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-18-implementation-issues/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Basis Blades and Operations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-19-basis-blades-and-operations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: The Linear Products and Operations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-20-the-linear-products-and-operations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: Fundamental Algorithms for Nonlinear Products",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-21-fundamental-algorithms-for-nonlinear-products/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Specializing The Structure For Efficiency",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-22-specializing-the-structure-for-efficiency/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 23: Using The Geometry In A Ray-Tracing Application",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-03-implementation/chapter-23-using-the-geometry-in-a-ray-tracing-application/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A: Metrics and Null Vectors",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-a-metrics-and-null-vectors/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: Contractions and Other Inner Products",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-b-contractions-and-other-inner-products/00-index.ipynb"
+        },
+        {
+          "title": "Appendix C: Subspace Products Retrieved",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-c-subspace-products-retrieved/00-index.ipynb"
+        },
+        {
+          "title": "Appendix D: Common Equations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/part-04-appendices/appendix-d-common-equations/00-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "multiple-view-geometry-in-computer-vision",
+      "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+      "title": "Multiple View Geometry in Computer Vision",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "cameras",
+        "projective-geometry",
+        "vision"
+      ],
+      "notebookCount": 65,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "fundamentals-of-computer-graphics",
+      "courseDir": "Fundamentals-of-Computer-Graphics",
+      "title": "Fundamentals of Computer Graphics",
+      "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics",
+        "ray-tracing",
+        "visualization"
+      ],
+      "notebookCount": 47,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "modern-robotics",
+      "courseDir": "Modern-Robotics",
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "robotics",
+      "runtimeTitle": "Robotics",
+      "estimatedHours": null,
+      "tags": [
+        "kinematics",
+        "lie-groups",
+        "robotics"
+      ],
+      "notebookCount": 40,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-tools-for-computer-graphics",
+      "courseDir": "Geometric-Tools-for-Computer-Graphics",
+      "title": "Geometric Tools for Computer Graphics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics"
+      ],
+      "notebookCount": 38,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

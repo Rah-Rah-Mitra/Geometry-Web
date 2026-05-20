@@ -1,0 +1,32 @@
+{
+  "name": "geometry-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run data:prepare && next dev",
+    "build": "npm run data:prepare && next build",
+    "start": "npx serve@latest out",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "data:prepare": "node scripts/prepare-data.mjs",
+    "data:sync": "node scripts/sync-data.mjs",
+    "verify:links": "node scripts/check-links.mjs"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.10.2",
+    "lucide-react": "^1.16.0",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

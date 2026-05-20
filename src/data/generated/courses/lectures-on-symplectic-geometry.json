@@ -1,0 +1,1484 @@
+{
+  "slug": "lectures-on-symplectic-geometry",
+  "courseDir": "Lectures-on-Symplectic-Geometry",
+  "title": "Lectures on Symplectic Geometry",
+  "description": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artifacts. The source PDF stays local and is not redistributed through screenshots or page crops.",
+  "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "moment-maps",
+    "symplectic-geometry"
+  ],
+  "notebookCount": 72,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Lectures on Symplectic Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Part I: Introduction",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 01: Symplectic Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 01: Symplectic Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb"
+    },
+    {
+      "title": "Lecture 02: Symplectic Form on the Cotangent Bundle",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 02: Symplectic Form on the Cotangent Bundle",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb"
+    },
+    {
+      "title": "Part II: Symplectomorphisms",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 03: Lagrangian Submanifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 03: Lagrangian Submanifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb"
+    },
+    {
+      "title": "Lecture 04: Generating Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 04: Generating Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb"
+    },
+    {
+      "title": "Lecture 05: Recurrence",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 05: Recurrence",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb"
+    },
+    {
+      "title": "Part III: Local Forms",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 06: Preparation for the Local Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 06: Preparation for the Local Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb"
+    },
+    {
+      "title": "Lecture 07: Moser Theorems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 07: Moser Theorems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb"
+    },
+    {
+      "title": "Lecture 08: Darboux-Moser-Weinstein Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 08: Darboux-Moser-Weinstein Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb"
+    },
+    {
+      "title": "Lecture 09: Weinstein Tubular Neighborhood Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 09: Weinstein Tubular Neighborhood Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb"
+    },
+    {
+      "title": "Part IV: Contact Manifolds",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 10: Contact Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 10: Contact Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb"
+    },
+    {
+      "title": "Lecture 11: Contact Dynamics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 11: Contact Dynamics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb"
+    },
+    {
+      "title": "Part V: Compatible Almost Complex Structures",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 12: Almost Complex Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 12: Almost Complex Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb"
+    },
+    {
+      "title": "Lecture 13: Compatible Triples",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 13: Compatible Triples",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb"
+    },
+    {
+      "title": "Lecture 14: Dolbeault Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 14: Dolbeault Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb"
+    },
+    {
+      "title": "Part VI: Kahler Manifolds",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 15: Complex Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 15: Complex Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb"
+    },
+    {
+      "title": "Lecture 16: Kahler Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 16: Kahler Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb"
+    },
+    {
+      "title": "Lecture 17: Compact Kahler Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 17: Compact Kahler Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb"
+    },
+    {
+      "title": "Part VII: Hamiltonian Mechanics",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 18: Hamiltonian Vector Fields",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 18: Hamiltonian Vector Fields",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb"
+    },
+    {
+      "title": "Lecture 19: Variational Principles",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 19: Variational Principles",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb"
+    },
+    {
+      "title": "Lecture 20: Legendre Transform",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 20: Legendre Transform",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb"
+    },
+    {
+      "title": "Part VIII: Moment Maps",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 21: Actions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 21: Actions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb"
+    },
+    {
+      "title": "Lecture 22: Hamiltonian Actions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 22: Hamiltonian Actions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb"
+    },
+    {
+      "title": "Part IX: Symplectic Reduction",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 23: The Marsden-Weinstein-Meyer Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 23: The Marsden-Weinstein-Meyer Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb"
+    },
+    {
+      "title": "Lecture 24: Reduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 24: Reduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb"
+    },
+    {
+      "title": "Part X: Moment Maps Revisited",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 25: Moment Map in Gauge Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 25: Moment Map in Gauge Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb"
+    },
+    {
+      "title": "Lecture 26: Existence and Uniqueness of Moment Maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 26: Existence and Uniqueness of Moment Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb"
+    },
+    {
+      "title": "Lecture 27: Convexity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 27: Convexity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb"
+    },
+    {
+      "title": "Part XI: Symplectic Toric Manifolds",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb"
+    },
+    {
+      "title": "Lecture 28: Classification of Symplectic Toric Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 28: Classification of Symplectic Toric Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb"
+    },
+    {
+      "title": "Lecture 29: Delzant Construction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 29: Delzant Construction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb"
+    },
+    {
+      "title": "Lecture 30: Duistermaat-Heckman Theorems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 30: Duistermaat-Heckman Theorems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Lectures on Symplectic Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part I: Introduction",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Symplectomorphisms",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Local Forms",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: Contact Manifolds",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/00-part-index.ipynb"
+        },
+        {
+          "title": "Part V: Compatible Almost Complex Structures",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/00-part-index.ipynb"
+        },
+        {
+          "title": "Part VI: Kahler Manifolds",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/00-part-index.ipynb"
+        },
+        {
+          "title": "Part VII: Hamiltonian Mechanics",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/00-part-index.ipynb"
+        },
+        {
+          "title": "Part VIII: Moment Maps",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IX: Symplectic Reduction",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/00-part-index.ipynb"
+        },
+        {
+          "title": "Part X: Moment Maps Revisited",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/00-part-index.ipynb"
+        },
+        {
+          "title": "Part XI: Symplectic Toric Manifolds",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Lecture 01: Symplectic Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 02: Symplectic Form on the Cotangent Bundle",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 03: Lagrangian Submanifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 04: Generating Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 05: Recurrence",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 06: Preparation for the Local Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 07: Moser Theorems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 08: Darboux-Moser-Weinstein Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 09: Weinstein Tubular Neighborhood Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 10: Contact Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 11: Contact Dynamics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 12: Almost Complex Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 13: Compatible Triples",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 14: Dolbeault Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 15: Complex Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 16: Kahler Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 17: Compact Kahler Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 18: Hamiltonian Vector Fields",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 19: Variational Principles",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 20: Legendre Transform",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 21: Actions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 22: Hamiltonian Actions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 23: The Marsden-Weinstein-Meyer Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 24: Reduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 25: Moment Map in Gauge Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 26: Existence and Uniqueness of Moment Maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 27: Convexity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 28: Classification of Symplectic Toric Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 29: Delzant Construction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 30: Duistermaat-Heckman Theorems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Lecture 01: Symplectic Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-01-symplectic-forms/01-symplectic-forms.ipynb"
+        },
+        {
+          "title": "Lecture 02: Symplectic Form on the Cotangent Bundle",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-01-introduction/lecture-02-symplectic-form-on-the-cotangent-bundle/02-symplectic-form-on-the-cotangent-bundle.ipynb"
+        },
+        {
+          "title": "Lecture 03: Lagrangian Submanifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-03-lagrangian-submanifolds/03-lagrangian-submanifolds.ipynb"
+        },
+        {
+          "title": "Lecture 04: Generating Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-04-generating-functions/04-generating-functions.ipynb"
+        },
+        {
+          "title": "Lecture 05: Recurrence",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-02-symplectomorphisms/lecture-05-recurrence/05-recurrence.ipynb"
+        },
+        {
+          "title": "Lecture 06: Preparation for the Local Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-06-preparation-for-the-local-theory/06-preparation-for-the-local-theory.ipynb"
+        },
+        {
+          "title": "Lecture 07: Moser Theorems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-07-moser-theorems/07-moser-theorems.ipynb"
+        },
+        {
+          "title": "Lecture 08: Darboux-Moser-Weinstein Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-08-darboux-moser-weinstein-theory/08-darboux-moser-weinstein-theory.ipynb"
+        },
+        {
+          "title": "Lecture 09: Weinstein Tubular Neighborhood Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-03-local-forms/lecture-09-weinstein-tubular-neighborhood-theorem/09-weinstein-tubular-neighborhood-theorem.ipynb"
+        },
+        {
+          "title": "Lecture 10: Contact Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-10-contact-forms/10-contact-forms.ipynb"
+        },
+        {
+          "title": "Lecture 11: Contact Dynamics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-04-contact-manifolds/lecture-11-contact-dynamics/11-contact-dynamics.ipynb"
+        },
+        {
+          "title": "Lecture 12: Almost Complex Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-12-almost-complex-structures/12-almost-complex-structures.ipynb"
+        },
+        {
+          "title": "Lecture 13: Compatible Triples",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-13-compatible-triples/13-compatible-triples.ipynb"
+        },
+        {
+          "title": "Lecture 14: Dolbeault Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-05-compatible-almost-complex-structures/lecture-14-dolbeault-theory/14-dolbeault-theory.ipynb"
+        },
+        {
+          "title": "Lecture 15: Complex Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-15-complex-manifolds/15-complex-manifolds.ipynb"
+        },
+        {
+          "title": "Lecture 16: Kahler Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-16-kahler-forms/16-kahler-forms.ipynb"
+        },
+        {
+          "title": "Lecture 17: Compact Kahler Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-06-kahler-manifolds/lecture-17-compact-kahler-manifolds/17-compact-kahler-manifolds.ipynb"
+        },
+        {
+          "title": "Lecture 18: Hamiltonian Vector Fields",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-18-hamiltonian-vector-fields/18-hamiltonian-vector-fields.ipynb"
+        },
+        {
+          "title": "Lecture 19: Variational Principles",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-19-variational-principles/19-variational-principles.ipynb"
+        },
+        {
+          "title": "Lecture 20: Legendre Transform",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-07-hamiltonian-mechanics/lecture-20-legendre-transform/20-legendre-transform.ipynb"
+        },
+        {
+          "title": "Lecture 21: Actions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-21-actions/21-actions.ipynb"
+        },
+        {
+          "title": "Lecture 22: Hamiltonian Actions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-08-moment-maps/lecture-22-hamiltonian-actions/22-hamiltonian-actions.ipynb"
+        },
+        {
+          "title": "Lecture 23: The Marsden-Weinstein-Meyer Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-23-the-marsden-weinstein-meyer-theorem/23-the-marsden-weinstein-meyer-theorem.ipynb"
+        },
+        {
+          "title": "Lecture 24: Reduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-09-symplectic-reduction/lecture-24-reduction/24-reduction.ipynb"
+        },
+        {
+          "title": "Lecture 25: Moment Map in Gauge Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-25-moment-map-in-gauge-theory/25-moment-map-in-gauge-theory.ipynb"
+        },
+        {
+          "title": "Lecture 26: Existence and Uniqueness of Moment Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-26-existence-and-uniqueness-of-moment-maps/26-existence-and-uniqueness-of-moment-maps.ipynb"
+        },
+        {
+          "title": "Lecture 27: Convexity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-10-moment-maps-revisited/lecture-27-convexity/27-convexity.ipynb"
+        },
+        {
+          "title": "Lecture 28: Classification of Symplectic Toric Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-28-classification-of-symplectic-toric-manifolds/28-classification-of-symplectic-toric-manifolds.ipynb"
+        },
+        {
+          "title": "Lecture 29: Delzant Construction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-29-delzant-construction/29-delzant-construction.ipynb"
+        },
+        {
+          "title": "Lecture 30: Duistermaat-Heckman Theorems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/part-11-symplectic-toric-manifolds/lecture-30-duistermaat-heckman-theorems/30-duistermaat-heckman-theorems.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "convex-analysis",
+      "courseDir": "Convex-Analysis",
+      "title": "Convex Analysis",
+      "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "hodge-theory-and-complex-algebraic-geometry",
+      "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry",
+        "complex-geometry",
+        "hodge-theory"
+      ],
+      "notebookCount": 62,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-group-theory-an-introduction",
+      "courseDir": "Geometric-Group-Theory-An-Introduction",
+      "title": "Geometric Group Theory: An Introduction",
+      "descriptionPreview": "This is an original executable notebook course built from the local Clara Loeh PDF as a source map, not as copied text. The notebooks teach geometric group theory through generated Cayley graphs, quasi-isometry experime...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 26,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

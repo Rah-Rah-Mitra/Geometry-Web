@@ -1,0 +1,1756 @@
+{
+  "slug": "visual-differential-geometry-and-forms",
+  "courseDir": "Visual-Differential-Geometry-and-Forms",
+  "title": "Visual Differential Geometry and Forms",
+  "description": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifacts, and sanity checks. The source PDF remains local and is not redistributed through notebook outputs.",
+  "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "differential-geometry",
+    "forms",
+    "riemannian-geometry"
+  ],
+  "notebookCount": 87,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Visual Differential Geometry and Forms",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb"
+    },
+    {
+      "title": "Prologue",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb"
+    },
+    {
+      "title": "Prologue: Prologue",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb"
+    },
+    {
+      "title": "Prologue: Prologue",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb"
+    },
+    {
+      "title": "Act I: The Nature of Space",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Euclidean and Non-Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Euclidean and Non-Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 02: Gaussian Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Gaussian Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 03: Exercises for Prologue and Act I",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Exercises for Prologue and Act I",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb"
+    },
+    {
+      "title": "Act II: The Metric",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Mapping Surfaces: The Metric",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Mapping Surfaces: The Metric",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb"
+    },
+    {
+      "title": "Chapter 05: The Pseudosphere and the Hyperbolic Plane",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: The Pseudosphere and the Hyperbolic Plane",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb"
+    },
+    {
+      "title": "Chapter 06: Isometries and Complex Numbers",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Isometries and Complex Numbers",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb"
+    },
+    {
+      "title": "Chapter 07: Exercises for Act II",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Exercises for Act II",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb"
+    },
+    {
+      "title": "Act III: Curvature",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Curvature of Plane Curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Curvature of Plane Curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb"
+    },
+    {
+      "title": "Chapter 09: Curves in 3-Space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Curves in 3-Space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Principal Curvatures of a Surface",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Principal Curvatures of a Surface",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb"
+    },
+    {
+      "title": "Chapter 11: Geodesics and Geodesic Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Geodesics and Geodesic Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 12: The Extrinsic Curvature of a Surface",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: The Extrinsic Curvature of a Surface",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb"
+    },
+    {
+      "title": "Chapter 13: Gauss's Theorema Egregium",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Gauss's Theorema Egregium",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb"
+    },
+    {
+      "title": "Chapter 14: The Curvature of a Spike",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: The Curvature of a Spike",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb"
+    },
+    {
+      "title": "Chapter 15: The Shape Operator",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: The Shape Operator",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb"
+    },
+    {
+      "title": "Chapter 16: Introduction to the Global Gauss-Bonnet Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Introduction to the Global Gauss-Bonnet Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 17: First (Heuristic) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17: First (Heuristic) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 18: Second (Angular Excess) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18: Second (Angular Excess) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 19: Third (Vector Field) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19: Third (Vector Field) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 20: Exercises for Act III",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20: Exercises for Act III",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb"
+    },
+    {
+      "title": "Act IV: Parallel Transport",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 21: An Historical Puzzle",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 21: An Historical Puzzle",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb"
+    },
+    {
+      "title": "Chapter 22: Extrinsic Constructions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 22: Extrinsic Constructions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb"
+    },
+    {
+      "title": "Chapter 23: Intrinsic Constructions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 23: Intrinsic Constructions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb"
+    },
+    {
+      "title": "Chapter 24: Holonomy",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 24: Holonomy",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb"
+    },
+    {
+      "title": "Chapter 25: An Intuitive Geometric Proof of the Theorema Egregium",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 25: An Intuitive Geometric Proof of the Theorema Egregium",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb"
+    },
+    {
+      "title": "Chapter 26: Fourth (Holonomy) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 26: Fourth (Holonomy) Proof of the Global Gauss-Bonnet Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 27: Geometric Proof of the Metric Curvature Formula",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 27: Geometric Proof of the Metric Curvature Formula",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb"
+    },
+    {
+      "title": "Chapter 28: Curvature as a Force between Neighbouring Geodesics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 28: Curvature as a Force between Neighbouring Geodesics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb"
+    },
+    {
+      "title": "Chapter 29: Riemann's Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 29: Riemann's Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 30: Einstein's Curved Spacetime",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 30: Einstein's Curved Spacetime",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb"
+    },
+    {
+      "title": "Chapter 31: Exercises for Act IV",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 31: Exercises for Act IV",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb"
+    },
+    {
+      "title": "Act V: Forms",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 32: 1-Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 32: 1-Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb"
+    },
+    {
+      "title": "Chapter 33: Tensors",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 33: Tensors",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb"
+    },
+    {
+      "title": "Chapter 34: 2-Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 34: 2-Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb"
+    },
+    {
+      "title": "Chapter 35: 3-Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 35: 3-Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb"
+    },
+    {
+      "title": "Chapter 36: Differentiation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 36: Differentiation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb"
+    },
+    {
+      "title": "Chapter 37: Integration",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 37: Integration",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb"
+    },
+    {
+      "title": "Chapter 38: Differential Geometry via Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 38: Differential Geometry via Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb"
+    },
+    {
+      "title": "Chapter 39: Exercises for Act V",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 39: Exercises for Act V",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Visual Differential Geometry and Forms",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Prologue",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/00-part-index.ipynb"
+        },
+        {
+          "title": "Act I: The Nature of Space",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/00-part-index.ipynb"
+        },
+        {
+          "title": "Act II: The Metric",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/00-part-index.ipynb"
+        },
+        {
+          "title": "Act III: Curvature",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/00-part-index.ipynb"
+        },
+        {
+          "title": "Act IV: Parallel Transport",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/00-part-index.ipynb"
+        },
+        {
+          "title": "Act V: Forms",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Prologue: Prologue",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 01: Euclidean and Non-Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Gaussian Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Exercises for Prologue and Act I",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Mapping Surfaces: The Metric",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: The Pseudosphere and the Hyperbolic Plane",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Isometries and Complex Numbers",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Exercises for Act II",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Curvature of Plane Curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Curves in 3-Space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Principal Curvatures of a Surface",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Geodesics and Geodesic Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: The Extrinsic Curvature of a Surface",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Gauss's Theorema Egregium",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: The Curvature of a Spike",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: The Shape Operator",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Introduction to the Global Gauss-Bonnet Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: First (Heuristic) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: Second (Angular Excess) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Third (Vector Field) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: Exercises for Act III",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: An Historical Puzzle",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Extrinsic Constructions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 23: Intrinsic Constructions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 24: Holonomy",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 25: An Intuitive Geometric Proof of the Theorema Egregium",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 26: Fourth (Holonomy) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 27: Geometric Proof of the Metric Curvature Formula",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 28: Curvature as a Force between Neighbouring Geodesics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 29: Riemann's Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 30: Einstein's Curved Spacetime",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 31: Exercises for Act IV",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 32: 1-Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 33: Tensors",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 34: 2-Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 35: 3-Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 36: Differentiation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 37: Integration",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 38: Differential Geometry via Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 39: Exercises for Act V",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Prologue: Prologue",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-00-prologue/prologue/prologue.ipynb"
+        },
+        {
+          "title": "Chapter 01: Euclidean and Non-Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-01-euclidean-and-non-euclidean-geometry/01-euclidean-and-non-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 02: Gaussian Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-02-gaussian-curvature/02-gaussian-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 03: Exercises for Prologue and Act I",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-01-the-nature-of-space/chapter-03-exercises-for-prologue-and-act-i/03-exercises-for-prologue-and-act-i.ipynb"
+        },
+        {
+          "title": "Chapter 04: Mapping Surfaces: The Metric",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-04-mapping-surfaces-the-metric/04-mapping-surfaces-the-metric.ipynb"
+        },
+        {
+          "title": "Chapter 05: The Pseudosphere and the Hyperbolic Plane",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-05-the-pseudosphere-and-the-hyperbolic-plane/05-the-pseudosphere-and-the-hyperbolic-plane.ipynb"
+        },
+        {
+          "title": "Chapter 06: Isometries and Complex Numbers",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-06-isometries-and-complex-numbers/06-isometries-and-complex-numbers.ipynb"
+        },
+        {
+          "title": "Chapter 07: Exercises for Act II",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-02-the-metric/chapter-07-exercises-for-act-ii/07-exercises-for-act-ii.ipynb"
+        },
+        {
+          "title": "Chapter 08: Curvature of Plane Curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-08-curvature-of-plane-curves/08-curvature-of-plane-curves.ipynb"
+        },
+        {
+          "title": "Chapter 09: Curves in 3-Space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-09-curves-in-3-space/09-curves-in-3-space.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Principal Curvatures of a Surface",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-10-the-principal-curvatures-of-a-surface/10-the-principal-curvatures-of-a-surface.ipynb"
+        },
+        {
+          "title": "Chapter 11: Geodesics and Geodesic Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-11-geodesics-and-geodesic-curvature/11-geodesics-and-geodesic-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 12: The Extrinsic Curvature of a Surface",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-12-the-extrinsic-curvature-of-a-surface/12-the-extrinsic-curvature-of-a-surface.ipynb"
+        },
+        {
+          "title": "Chapter 13: Gauss's Theorema Egregium",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-13-gauss-s-theorema-egregium/13-gauss-s-theorema-egregium.ipynb"
+        },
+        {
+          "title": "Chapter 14: The Curvature of a Spike",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-14-the-curvature-of-a-spike/14-the-curvature-of-a-spike.ipynb"
+        },
+        {
+          "title": "Chapter 15: The Shape Operator",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-15-the-shape-operator/15-the-shape-operator.ipynb"
+        },
+        {
+          "title": "Chapter 16: Introduction to the Global Gauss-Bonnet Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-16-introduction-to-the-global-gauss-bonnet-theorem/16-introduction-to-the-global-gauss-bonnet-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 17: First (Heuristic) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem/17-first-heuristic-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 18: Second (Angular Excess) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem/18-second-angular-excess-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 19: Third (Vector Field) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem/19-third-vector-field-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 20: Exercises for Act III",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-03-curvature/chapter-20-exercises-for-act-iii/20-exercises-for-act-iii.ipynb"
+        },
+        {
+          "title": "Chapter 21: An Historical Puzzle",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-21-an-historical-puzzle/21-an-historical-puzzle.ipynb"
+        },
+        {
+          "title": "Chapter 22: Extrinsic Constructions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-22-extrinsic-constructions/22-extrinsic-constructions.ipynb"
+        },
+        {
+          "title": "Chapter 23: Intrinsic Constructions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-23-intrinsic-constructions/23-intrinsic-constructions.ipynb"
+        },
+        {
+          "title": "Chapter 24: Holonomy",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-24-holonomy/24-holonomy.ipynb"
+        },
+        {
+          "title": "Chapter 25: An Intuitive Geometric Proof of the Theorema Egregium",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-25-an-intuitive-geometric-proof-of-the-theorema-egregium/25-an-intuitive-geometric-proof-of-the-theorema-egregium.ipynb"
+        },
+        {
+          "title": "Chapter 26: Fourth (Holonomy) Proof of the Global Gauss-Bonnet Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem/26-fourth-holonomy-proof-of-the-global-gauss-bonnet-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 27: Geometric Proof of the Metric Curvature Formula",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-27-geometric-proof-of-the-metric-curvature-formula/27-geometric-proof-of-the-metric-curvature-formula.ipynb"
+        },
+        {
+          "title": "Chapter 28: Curvature as a Force between Neighbouring Geodesics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-28-curvature-as-a-force-between-neighbouring-geodesics/28-curvature-as-a-force-between-neighbouring-geodesics.ipynb"
+        },
+        {
+          "title": "Chapter 29: Riemann's Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-29-riemann-s-curvature/29-riemann-s-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 30: Einstein's Curved Spacetime",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-30-einstein-s-curved-spacetime/30-einstein-s-curved-spacetime.ipynb"
+        },
+        {
+          "title": "Chapter 31: Exercises for Act IV",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-04-parallel-transport/chapter-31-exercises-for-act-iv/31-exercises-for-act-iv.ipynb"
+        },
+        {
+          "title": "Chapter 32: 1-Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-32-1-forms/32-1-forms.ipynb"
+        },
+        {
+          "title": "Chapter 33: Tensors",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-33-tensors/33-tensors.ipynb"
+        },
+        {
+          "title": "Chapter 34: 2-Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-34-2-forms/34-2-forms.ipynb"
+        },
+        {
+          "title": "Chapter 35: 3-Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-35-3-forms/35-3-forms.ipynb"
+        },
+        {
+          "title": "Chapter 36: Differentiation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-36-differentiation/36-differentiation.ipynb"
+        },
+        {
+          "title": "Chapter 37: Integration",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-37-integration/37-integration.ipynb"
+        },
+        {
+          "title": "Chapter 38: Differential Geometry via Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-38-differential-geometry-via-forms/38-differential-geometry-via-forms.ipynb"
+        },
+        {
+          "title": "Chapter 39: Exercises for Act V",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/part-05-forms/chapter-39-exercises-for-act-v/39-exercises-for-act-v.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "einstein-manifolds",
+      "courseDir": "Einstein-Manifolds",
+      "title": "Einstein Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds"
+      ],
+      "notebookCount": 39,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

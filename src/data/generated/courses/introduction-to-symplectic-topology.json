@@ -1,0 +1,893 @@
+{
+  "slug": "introduction-to-symplectic-topology",
+  "courseDir": "Introduction-to-Symplectic-Topology",
+  "title": "Introduction to Symplectic Topology",
+  "description": "A standalone visualization-first course built from the local McDuff-Salamon PDF. The source is used for structure and topic coverage only; all prose, code, and generated artifacts are original.",
+  "descriptionPreview": "A standalone visualization-first course built from the local McDuff-Salamon PDF. The source is used for structure and topic coverage only; all prose, code, and generated artifacts are original.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "symplectic-geometry",
+    "topology"
+  ],
+  "notebookCount": 39,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Introduction to Symplectic Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Appendix Index",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb"
+    },
+    {
+      "title": "Appendix A: The appendix supplies smooth maps on manifolds with corners, extension lemmas, and a concrete smooth-function construction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: The appendix supplies smooth maps on manifolds with corners, extension lemmas, and a concrete smooth-function construction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb"
+    },
+    {
+      "title": "Orientation: Part Index",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb"
+    },
+    {
+      "title": "Introduction: The introduction frames symplectic topology as a subject born from mechanics and sharpened by global rigidity, fixed point, and embedding phenomena",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb"
+    },
+    {
+      "title": "Introduction: The introduction frames symplectic topology as a subject born from mechanics and sharpened by global rigidity, fixed point, and embedding phenomena",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb"
+    },
+    {
+      "title": "Foundations: Part Index",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: The chapter moves from variational mechanics to Hamiltonian vector fields, symplectomorphisms, Poisson brackets, and the first global problems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: The chapter moves from variational mechanics to Hamiltonian vector fields, symplectomorphisms, Poisson brackets, and the first global problems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb"
+    },
+    {
+      "title": "Chapter 2: The chapter builds the standard matrix model, symplectic linear group, Lagrangian planes, compatible complex structures, bundles, and first Chern class",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: The chapter builds the standard matrix model, symplectic linear group, Lagrangian planes, compatible complex structures, bundles, and first Chern class",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 3: The chapter defines symplectic manifolds, proves normal-form principles, organizes submanifolds, and introduces contact structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: The chapter defines symplectic manifolds, proves normal-form principles, organizes submanifolds, and introduces contact structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 4: The chapter explains almost complex structures, integrability, Kahler examples, surfaces, and the first J-holomorphic curve viewpoint",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: The chapter explains almost complex structures, integrability, Kahler examples, surfaces, and the first J-holomorphic curve viewpoint",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb"
+    },
+    {
+      "title": "Symplectic Manifolds: Part Index",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: The chapter studies symplectic group actions, moment maps, quotients, convexity, localization, and links to geometric invariant theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: The chapter studies symplectic group actions, moment maps, quotients, convexity, localization, and links to geometric invariant theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb"
+    },
+    {
+      "title": "Chapter 6: The chapter develops symplectic fibrations, symplectic connections, Hamiltonian holonomy, coupling forms, and Hamiltonian fibrations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: The chapter develops symplectic fibrations, symplectic connections, Hamiltonian holonomy, coupling forms, and Hamiltonian fibrations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb"
+    },
+    {
+      "title": "Chapter 7: The chapter constructs symplectic manifolds through blow-ups, connected sums, telescope constructions, and Donaldson submanifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: The chapter constructs symplectic manifolds through blow-ups, connected sums, telescope constructions, and Donaldson submanifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb"
+    },
+    {
+      "title": "Symplectomorphisms: Part Index",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: The chapter treats periodic orbits, the Poincare-Birkhoff theorem, and billiards as concrete two-dimensional symplectic dynamics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: The chapter treats periodic orbits, the Poincare-Birkhoff theorem, and billiards as concrete two-dimensional symplectic dynamics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb"
+    },
+    {
+      "title": "Chapter 9: The chapter connects generating functions, symplectic action, discrete Hamiltonian mechanics, Hamiltonian symplectomorphisms, and Lagrangian graphs",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: The chapter connects generating functions, symplectic action, discrete Hamiltonian mechanics, Hamiltonian symplectomorphisms, and Lagrangian graphs",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb"
+    },
+    {
+      "title": "Chapter 10: The chapter studies the symplectomorphism group, Hamiltonian subgroup, flux homomorphism, Calabi homomorphism, and topology of these groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: The chapter studies the symplectomorphism group, Hamiltonian subgroup, flux homomorphism, Calabi homomorphism, and topology of these groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb"
+    },
+    {
+      "title": "Symplectic Invariants: Part Index",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The chapter develops the Arnold conjecture, fixed points, Morse and Conley tools, Lagrangian intersections, and a first Floer homology overview",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The chapter develops the Arnold conjecture, fixed points, Morse and Conley tools, Lagrangian intersections, and a first Floer homology overview",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb"
+    },
+    {
+      "title": "Chapter 12: The chapter treats nonsqueezing, rigidity, Hofer geometry, Hofer-Zehnder capacity, and a variational proof of capacities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: The chapter treats nonsqueezing, rigidity, Hofer geometry, Hofer-Zehnder capacity, and a variational proof of capacities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb"
+    },
+    {
+      "title": "Chapter 13: The chapter surveys symplectic existence and uniqueness, examples, Taubes-Seiberg-Witten theory, and symplectic four-manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: The chapter surveys symplectic existence and uniqueness, examples, Taubes-Seiberg-Witten theory, and symplectic four-manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb"
+    },
+    {
+      "title": "Chapter 14: The chapter lists open questions across structures, symplectomorphisms, Lagrangians, Fano manifolds, Donaldson hypersurfaces, contact geometry, continuous symplectic topology, embeddings, and Euclidean space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: The chapter lists open questions across structures, symplectomorphisms, Lagrangians, Fano manifolds, Donaldson hypersurfaces, contact geometry, continuous symplectic topology, embeddings, and Euclidean space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Introduction to Symplectic Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Appendix Index",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/00-appendix-index.ipynb"
+        },
+        {
+          "title": "Appendix A: The appendix supplies smooth maps on manifolds with corners, extension lemmas, and a concrete smooth-function construction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/appendix-a-smooth-maps.ipynb"
+        },
+        {
+          "title": "Introduction: The introduction frames symplectic topology as a subject born from mechanics and sharpened by global rigidity, fixed point, and embedding phenomena",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/introduction.ipynb"
+        },
+        {
+          "title": "Chapter 1: The chapter moves from variational mechanics to Hamiltonian vector fields, symplectomorphisms, Poisson brackets, and the first global problems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/01-from-classical-to-modern.ipynb"
+        },
+        {
+          "title": "Chapter 2: The chapter builds the standard matrix model, symplectic linear group, Lagrangian planes, compatible complex structures, bundles, and first Chern class",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/02-linear-symplectic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 3: The chapter defines symplectic manifolds, proves normal-form principles, organizes submanifolds, and introduces contact structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/03-symplectic-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 4: The chapter explains almost complex structures, integrability, Kahler examples, surfaces, and the first J-holomorphic curve viewpoint",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/04-almost-complex-structures.ipynb"
+        },
+        {
+          "title": "Chapter 5: The chapter studies symplectic group actions, moment maps, quotients, convexity, localization, and links to geometric invariant theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/05-symplectic-group-actions.ipynb"
+        },
+        {
+          "title": "Chapter 6: The chapter develops symplectic fibrations, symplectic connections, Hamiltonian holonomy, coupling forms, and Hamiltonian fibrations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/06-symplectic-fibrations.ipynb"
+        },
+        {
+          "title": "Chapter 7: The chapter constructs symplectic manifolds through blow-ups, connected sums, telescope constructions, and Donaldson submanifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/07-constructing-symplectic-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 8: The chapter treats periodic orbits, the Poincare-Birkhoff theorem, and billiards as concrete two-dimensional symplectic dynamics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/08-area-preserving-diffeomorphisms.ipynb"
+        },
+        {
+          "title": "Chapter 9: The chapter connects generating functions, symplectic action, discrete Hamiltonian mechanics, Hamiltonian symplectomorphisms, and Lagrangian graphs",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/09-generating-functions.ipynb"
+        },
+        {
+          "title": "Chapter 10: The chapter studies the symplectomorphism group, Hamiltonian subgroup, flux homomorphism, Calabi homomorphism, and topology of these groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/10-group-of-symplectomorphisms.ipynb"
+        },
+        {
+          "title": "Chapter 11: The chapter develops the Arnold conjecture, fixed points, Morse and Conley tools, Lagrangian intersections, and a first Floer homology overview",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/11-arnold-conjecture.ipynb"
+        },
+        {
+          "title": "Chapter 12: The chapter treats nonsqueezing, rigidity, Hofer geometry, Hofer-Zehnder capacity, and a variational proof of capacities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/12-symplectic-capacities.ipynb"
+        },
+        {
+          "title": "Chapter 13: The chapter surveys symplectic existence and uniqueness, examples, Taubes-Seiberg-Witten theory, and symplectic four-manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/13-existence-and-uniqueness.ipynb"
+        },
+        {
+          "title": "Chapter 14: The chapter lists open questions across structures, symplectomorphisms, Lagrangians, Fano manifolds, Donaldson hypersurfaces, contact geometry, continuous symplectic topology, embeddings, and Euclidean space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/14-open-problems.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: The appendix supplies smooth maps on manifolds with corners, extension lemmas, and a concrete smooth-function construction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/appendix-a-smooth-maps/appendix-a-smooth-maps/00-index.ipynb"
+        },
+        {
+          "title": "Introduction: The introduction frames symplectic topology as a subject born from mechanics and sharpened by global rigidity, fixed point, and embedding phenomena",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-00-introduction/introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: The chapter moves from variational mechanics to Hamiltonian vector fields, symplectomorphisms, Poisson brackets, and the first global problems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-01-from-classical-to-modern/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: The chapter builds the standard matrix model, symplectic linear group, Lagrangian planes, compatible complex structures, bundles, and first Chern class",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-02-linear-symplectic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: The chapter defines symplectic manifolds, proves normal-form principles, organizes submanifolds, and introduces contact structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-03-symplectic-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: The chapter explains almost complex structures, integrability, Kahler examples, surfaces, and the first J-holomorphic curve viewpoint",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/chapter-04-almost-complex-structures/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: The chapter studies symplectic group actions, moment maps, quotients, convexity, localization, and links to geometric invariant theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-05-symplectic-group-actions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: The chapter develops symplectic fibrations, symplectic connections, Hamiltonian holonomy, coupling forms, and Hamiltonian fibrations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-06-symplectic-fibrations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: The chapter constructs symplectic manifolds through blow-ups, connected sums, telescope constructions, and Donaldson submanifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/chapter-07-constructing-symplectic-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: The chapter treats periodic orbits, the Poincare-Birkhoff theorem, and billiards as concrete two-dimensional symplectic dynamics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-08-area-preserving-diffeomorphisms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: The chapter connects generating functions, symplectic action, discrete Hamiltonian mechanics, Hamiltonian symplectomorphisms, and Lagrangian graphs",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-09-generating-functions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: The chapter studies the symplectomorphism group, Hamiltonian subgroup, flux homomorphism, Calabi homomorphism, and topology of these groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/chapter-10-group-of-symplectomorphisms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The chapter develops the Arnold conjecture, fixed points, Morse and Conley tools, Lagrangian intersections, and a first Floer homology overview",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-11-arnold-conjecture/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: The chapter treats nonsqueezing, rigidity, Hofer geometry, Hofer-Zehnder capacity, and a variational proof of capacities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-12-symplectic-capacities/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: The chapter surveys symplectic existence and uniqueness, examples, Taubes-Seiberg-Witten theory, and symplectic four-manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-13-existence-and-uniqueness/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: The chapter lists open questions across structures, symplectomorphisms, Lagrangians, Fano manifolds, Donaldson hypersurfaces, contact geometry, continuous symplectic topology, embeddings, and Euclidean space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/chapter-14-open-problems/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Orientation: Part Index",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-00-introduction/00-part-index.ipynb"
+        },
+        {
+          "title": "Foundations: Part Index",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-01-foundations/00-part-index.ipynb"
+        },
+        {
+          "title": "Symplectic Manifolds: Part Index",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-02-symplectic-manifolds/00-part-index.ipynb"
+        },
+        {
+          "title": "Symplectomorphisms: Part Index",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-03-symplectomorphisms/00-part-index.ipynb"
+        },
+        {
+          "title": "Symplectic Invariants: Part Index",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Symplectic-Topology/part-04-symplectic-invariants/00-part-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

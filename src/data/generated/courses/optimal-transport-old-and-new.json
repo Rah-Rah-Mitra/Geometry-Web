@@ -1,0 +1,1456 @@
+{
+  "slug": "optimal-transport-old-and-new",
+  "courseDir": "Optimal-Transport-Old-and-New",
+  "title": "Optimal Transport: Old and New",
+  "description": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+  "descriptionPreview": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+  "track": "geometry-data-statistics-ml",
+  "trackTitle": "Geometry for data, statistics, and machine learning",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "ml_geometry",
+  "runtimeTitle": "ML Geometry",
+  "runtimeDescription": "Geometry for data, statistics, optimal transport, and machine learning.",
+  "runtimeRequirements": "requirements/ml-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "optimal-transport",
+    "wasserstein-geometry"
+  ],
+  "notebookCount": 70,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Optimal-Transport-Old-and-New/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Optimal Transport: Old and New",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Optimal-Transport-Old-and-New/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb"
+    },
+    {
+      "title": "Orientation and Foundations",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Couplings and changes of variables",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01. Couplings and changes of variables",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb"
+    },
+    {
+      "title": "Chapter 02: Three examples of coupling techniques",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02. Three examples of coupling techniques",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb"
+    },
+    {
+      "title": "Chapter 03: The founding fathers of optimal transport",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03. The founding fathers of optimal transport",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb"
+    },
+    {
+      "title": "Introduction: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb"
+    },
+    {
+      "title": "Introduction. Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb"
+    },
+    {
+      "title": "Part I: Qualitative Description of Optimal Transport",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Basic properties",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04. Basic properties",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb"
+    },
+    {
+      "title": "Chapter 05: Cyclical monotonicity and Kantorovich duality",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05. Cyclical monotonicity and Kantorovich duality",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb"
+    },
+    {
+      "title": "Chapter 06: The Wasserstein distances",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06. The Wasserstein distances",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb"
+    },
+    {
+      "title": "Chapter 07: Displacement interpolation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07. Displacement interpolation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb"
+    },
+    {
+      "title": "Chapter 08: The Monge-Mather shortening principle",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08. The Monge-Mather shortening principle",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb"
+    },
+    {
+      "title": "Chapter 09: Solution of the Monge problem I: Global approach",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09. Solution of the Monge problem I: Global approach",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb"
+    },
+    {
+      "title": "Chapter 10: Solution of the Monge problem II: Local approach",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10. Solution of the Monge problem II: Local approach",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Jacobian equation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11. The Jacobian equation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb"
+    },
+    {
+      "title": "Chapter 12: Smoothness",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12. Smoothness",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb"
+    },
+    {
+      "title": "Chapter 13: Qualitative picture",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13. Qualitative picture",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb"
+    },
+    {
+      "title": "Part II: Optimal Transport and Riemannian Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Ricci curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14. Ricci curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 15: Otto calculus",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15. Otto calculus",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb"
+    },
+    {
+      "title": "Chapter 16: Displacement convexity I",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16. Displacement convexity I",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb"
+    },
+    {
+      "title": "Chapter 17: Displacement convexity II",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17. Displacement convexity II",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb"
+    },
+    {
+      "title": "Chapter 18: Volume control",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18. Volume control",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb"
+    },
+    {
+      "title": "Chapter 19: Density control and local regularity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19. Density control and local regularity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb"
+    },
+    {
+      "title": "Chapter 20: Infinitesimal displacement convexity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20. Infinitesimal displacement convexity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb"
+    },
+    {
+      "title": "Chapter 21: Isoperimetric-type inequalities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 21. Isoperimetric-type inequalities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb"
+    },
+    {
+      "title": "Chapter 22: Concentration inequalities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 22. Concentration inequalities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb"
+    },
+    {
+      "title": "Chapter 23: Gradient flows I",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 23. Gradient flows I",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb"
+    },
+    {
+      "title": "Chapter 24: Gradient flows II: Qualitative properties",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 24. Gradient flows II: Qualitative properties",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb"
+    },
+    {
+      "title": "Chapter 25: Gradient flows III: Functional inequalities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 25. Gradient flows III: Functional inequalities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb"
+    },
+    {
+      "title": "Part III: Synthetic Treatment of Ricci Curvature",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 26: Analytic and synthetic points of view",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 26. Analytic and synthetic points of view",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb"
+    },
+    {
+      "title": "Chapter 27: Convergence of metric-measure spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 27. Convergence of metric-measure spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 28: Stability of optimal transport",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 28. Stability of optimal transport",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb"
+    },
+    {
+      "title": "Chapter 29: Weak Ricci curvature bounds I: Definition and Stability",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 29. Weak Ricci curvature bounds I: Definition and Stability",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb"
+    },
+    {
+      "title": "Chapter 30: Weak Ricci curvature bounds II: Geometric and analytic properties",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 30. Weak Ricci curvature bounds II: Geometric and analytic properties",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb"
+    },
+    {
+      "title": "Conclusions and Open Problems",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb"
+    },
+    {
+      "title": "Conclusions: Conclusions and open problems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb"
+    },
+    {
+      "title": "Conclusions. Conclusions and open problems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Optimal Transport: Old and New",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Optimal-Transport-Old-and-New/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Orientation and Foundations",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/00-part-index.ipynb"
+        },
+        {
+          "title": "Part I: Qualitative Description of Optimal Transport",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Optimal Transport and Riemannian Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Synthetic Treatment of Ricci Curvature",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/00-part-index.ipynb"
+        },
+        {
+          "title": "Conclusions and Open Problems",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Couplings and changes of variables",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Three examples of coupling techniques",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: The founding fathers of optimal transport",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/00-index.ipynb"
+        },
+        {
+          "title": "Introduction: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Basic properties",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Cyclical monotonicity and Kantorovich duality",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: The Wasserstein distances",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Displacement interpolation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: The Monge-Mather shortening principle",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Solution of the Monge problem I: Global approach",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Solution of the Monge problem II: Local approach",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Jacobian equation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Smoothness",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Qualitative picture",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Ricci curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Otto calculus",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Displacement convexity I",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: Displacement convexity II",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: Volume control",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Density control and local regularity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: Infinitesimal displacement convexity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: Isoperimetric-type inequalities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Concentration inequalities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 23: Gradient flows I",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 24: Gradient flows II: Qualitative properties",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 25: Gradient flows III: Functional inequalities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 26: Analytic and synthetic points of view",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 27: Convergence of metric-measure spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 28: Stability of optimal transport",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 29: Weak Ricci curvature bounds I: Definition and Stability",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 30: Weak Ricci curvature bounds II: Geometric and analytic properties",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/00-index.ipynb"
+        },
+        {
+          "title": "Conclusions: Conclusions and open problems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01. Couplings and changes of variables",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-01-couplings-and-changes-of-variables/01-couplings-and-changes-of-variables.ipynb"
+        },
+        {
+          "title": "Chapter 02. Three examples of coupling techniques",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-02-three-examples-of-coupling-techniques/02-three-examples-of-coupling-techniques.ipynb"
+        },
+        {
+          "title": "Chapter 03. The founding fathers of optimal transport",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/chapter-03-the-founding-fathers-of-optimal-transport/03-the-founding-fathers-of-optimal-transport.ipynb"
+        },
+        {
+          "title": "Introduction. Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-00-orientation-and-foundations/introduction/introduction.ipynb"
+        },
+        {
+          "title": "Chapter 04. Basic properties",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-04-basic-properties/04-basic-properties.ipynb"
+        },
+        {
+          "title": "Chapter 05. Cyclical monotonicity and Kantorovich duality",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-05-cyclical-monotonicity-and-kantorovich-duality/05-cyclical-monotonicity-and-kantorovich-duality.ipynb"
+        },
+        {
+          "title": "Chapter 06. The Wasserstein distances",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-06-the-wasserstein-distances/06-the-wasserstein-distances.ipynb"
+        },
+        {
+          "title": "Chapter 07. Displacement interpolation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-07-displacement-interpolation/07-displacement-interpolation.ipynb"
+        },
+        {
+          "title": "Chapter 08. The Monge-Mather shortening principle",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-08-the-monge-mather-shortening-principle/08-the-monge-mather-shortening-principle.ipynb"
+        },
+        {
+          "title": "Chapter 09. Solution of the Monge problem I: Global approach",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-09-solution-of-the-monge-problem-i-global-approach/09-solution-of-the-monge-problem-i-global-approach.ipynb"
+        },
+        {
+          "title": "Chapter 10. Solution of the Monge problem II: Local approach",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-10-solution-of-the-monge-problem-ii-local-approach/10-solution-of-the-monge-problem-ii-local-approach.ipynb"
+        },
+        {
+          "title": "Chapter 11. The Jacobian equation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-11-the-jacobian-equation/11-the-jacobian-equation.ipynb"
+        },
+        {
+          "title": "Chapter 12. Smoothness",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-12-smoothness/12-smoothness.ipynb"
+        },
+        {
+          "title": "Chapter 13. Qualitative picture",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-01-qualitative-description-of-optimal-transport/chapter-13-qualitative-picture/13-qualitative-picture.ipynb"
+        },
+        {
+          "title": "Chapter 14. Ricci curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-14-ricci-curvature/14-ricci-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 15. Otto calculus",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-15-otto-calculus/15-otto-calculus.ipynb"
+        },
+        {
+          "title": "Chapter 16. Displacement convexity I",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-16-displacement-convexity-i/16-displacement-convexity-i.ipynb"
+        },
+        {
+          "title": "Chapter 17. Displacement convexity II",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-17-displacement-convexity-ii/17-displacement-convexity-ii.ipynb"
+        },
+        {
+          "title": "Chapter 18. Volume control",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-18-volume-control/18-volume-control.ipynb"
+        },
+        {
+          "title": "Chapter 19. Density control and local regularity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-19-density-control-and-local-regularity/19-density-control-and-local-regularity.ipynb"
+        },
+        {
+          "title": "Chapter 20. Infinitesimal displacement convexity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-20-infinitesimal-displacement-convexity/20-infinitesimal-displacement-convexity.ipynb"
+        },
+        {
+          "title": "Chapter 21. Isoperimetric-type inequalities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-21-isoperimetric-type-inequalities/21-isoperimetric-type-inequalities.ipynb"
+        },
+        {
+          "title": "Chapter 22. Concentration inequalities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-22-concentration-inequalities/22-concentration-inequalities.ipynb"
+        },
+        {
+          "title": "Chapter 23. Gradient flows I",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-23-gradient-flows-i/23-gradient-flows-i.ipynb"
+        },
+        {
+          "title": "Chapter 24. Gradient flows II: Qualitative properties",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-24-gradient-flows-ii-qualitative-properties/24-gradient-flows-ii-qualitative-properties.ipynb"
+        },
+        {
+          "title": "Chapter 25. Gradient flows III: Functional inequalities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-02-optimal-transport-and-riemannian-geometry/chapter-25-gradient-flows-iii-functional-inequalities/25-gradient-flows-iii-functional-inequalities.ipynb"
+        },
+        {
+          "title": "Chapter 26. Analytic and synthetic points of view",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-26-analytic-and-synthetic-points-of-view/26-analytic-and-synthetic-points-of-view.ipynb"
+        },
+        {
+          "title": "Chapter 27. Convergence of metric-measure spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-27-convergence-of-metric-measure-spaces/27-convergence-of-metric-measure-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 28. Stability of optimal transport",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-28-stability-of-optimal-transport/28-stability-of-optimal-transport.ipynb"
+        },
+        {
+          "title": "Chapter 29. Weak Ricci curvature bounds I: Definition and Stability",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-29-weak-ricci-curvature-bounds-i-definition-and-stability/29-weak-ricci-curvature-bounds-i-definition-and-stability.ipynb"
+        },
+        {
+          "title": "Chapter 30. Weak Ricci curvature bounds II: Geometric and analytic properties",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-03-synthetic-treatment-of-ricci-curvature/chapter-30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties/30-weak-ricci-curvature-bounds-ii-geometric-and-analytic-properties.ipynb"
+        },
+        {
+          "title": "Conclusions. Conclusions and open problems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/part-04-conclusions-and-open-problems/conclusions-and-open-problems/conclusions-and-open-problems.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "directional-statistics",
+      "courseDir": "Directional-Statistics",
+      "title": "Directional Statistics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "shape-analysis",
+        "spherical-data",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "nonparametric-inference-on-manifolds-with-applications-to-shape-spaces",
+      "courseDir": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces",
+      "title": "Nonparametric Inference on Manifolds: visualization-first course",
+      "descriptionPreview": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "information-geometry-and-its-applications",
+      "courseDir": "Information-Geometry-and-Its-Applications",
+      "title": "Information Geometry and Its Applications",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "information-geometry",
+        "optimization",
+        "statistics"
+      ],
+      "notebookCount": 32,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "statistics-on-special-manifolds",
+      "courseDir": "Statistics-on-Special-Manifolds",
+      "title": "Statistics on Special Manifolds",
+      "descriptionPreview": "",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

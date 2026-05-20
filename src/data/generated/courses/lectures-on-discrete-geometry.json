@@ -1,0 +1,741 @@
+{
+  "slug": "lectures-on-discrete-geometry",
+  "courseDir": "Lectures-on-Discrete-Geometry",
+  "title": "Lectures on Discrete Geometry",
+  "description": "Standalone visualization-first notebook course.",
+  "descriptionPreview": "Standalone visualization-first notebook course.",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "computational-geometry"
+  ],
+  "notebookCount": 31,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Lectures on Discrete Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Convexity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Convexity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb"
+    },
+    {
+      "title": "Chapter 2: Lattices and Minkowski's Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Lattices and Minkowski's Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 3: Convex Independent Subsets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Convex Independent Subsets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb"
+    },
+    {
+      "title": "Chapter 4: Incidence Problems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Incidence Problems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb"
+    },
+    {
+      "title": "Chapter 5: Convex Polytopes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Convex Polytopes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb"
+    },
+    {
+      "title": "Chapter 6: Number of Faces in Arrangements",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Number of Faces in Arrangements",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb"
+    },
+    {
+      "title": "Chapter 7: Lower Envelopes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Lower Envelopes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb"
+    },
+    {
+      "title": "Chapter 8: Intersection Patterns of Convex Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Intersection Patterns of Convex Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb"
+    },
+    {
+      "title": "Chapter 9: Geometric Selection Theorems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Geometric Selection Theorems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb"
+    },
+    {
+      "title": "Chapter 10: Transversals and Epsilon Nets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Transversals and Epsilon Nets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb"
+    },
+    {
+      "title": "Chapter 11: Attempts to Count k-Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Attempts to Count k-Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb"
+    },
+    {
+      "title": "Chapter 12: Two Applications of High-Dimensional Polytopes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Two Applications of High-Dimensional Polytopes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb"
+    },
+    {
+      "title": "Chapter 13: Volumes in High Dimension",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Volumes in High Dimension",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb"
+    },
+    {
+      "title": "Chapter 14: Measure Concentration and Almost Spherical Sections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Measure Concentration and Almost Spherical Sections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb"
+    },
+    {
+      "title": "Chapter 15: Embedding Finite Metric Spaces into Normed Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: Embedding Finite Metric Spaces into Normed Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Lectures on Discrete Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Convexity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Lattices and Minkowski's Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Convex Independent Subsets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Incidence Problems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Convex Polytopes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Number of Faces in Arrangements",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Lower Envelopes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Intersection Patterns of Convex Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Geometric Selection Theorems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Transversals and Epsilon Nets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Attempts to Count k-Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Two Applications of High-Dimensional Polytopes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Volumes in High Dimension",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Measure Concentration and Almost Spherical Sections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Embedding Finite Metric Spaces into Normed Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Convexity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-01-convexity/01-convexity.ipynb"
+        },
+        {
+          "title": "Chapter 2: Lattices and Minkowski's Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-02-lattices-and-minkowski-s-theorem/02-lattices-and-minkowski-s-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 3: Convex Independent Subsets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-03-convex-independent-subsets/03-convex-independent-subsets.ipynb"
+        },
+        {
+          "title": "Chapter 4: Incidence Problems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-04-incidence-problems/04-incidence-problems.ipynb"
+        },
+        {
+          "title": "Chapter 5: Convex Polytopes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-05-convex-polytopes/05-convex-polytopes.ipynb"
+        },
+        {
+          "title": "Chapter 6: Number of Faces in Arrangements",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-06-number-of-faces-in-arrangements/06-number-of-faces-in-arrangements.ipynb"
+        },
+        {
+          "title": "Chapter 7: Lower Envelopes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-07-lower-envelopes/07-lower-envelopes.ipynb"
+        },
+        {
+          "title": "Chapter 8: Intersection Patterns of Convex Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-08-intersection-patterns-of-convex-sets/08-intersection-patterns-of-convex-sets.ipynb"
+        },
+        {
+          "title": "Chapter 9: Geometric Selection Theorems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-09-geometric-selection-theorems/09-geometric-selection-theorems.ipynb"
+        },
+        {
+          "title": "Chapter 10: Transversals and Epsilon Nets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-10-transversals-and-epsilon-nets/10-transversals-and-epsilon-nets.ipynb"
+        },
+        {
+          "title": "Chapter 11: Attempts to Count k-Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-11-attempts-to-count-k-sets/11-attempts-to-count-k-sets.ipynb"
+        },
+        {
+          "title": "Chapter 12: Two Applications of High-Dimensional Polytopes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-12-two-applications-of-high-dimensional-polytopes/12-two-applications-of-high-dimensional-polytopes.ipynb"
+        },
+        {
+          "title": "Chapter 13: Volumes in High Dimension",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-13-volumes-in-high-dimension/13-volumes-in-high-dimension.ipynb"
+        },
+        {
+          "title": "Chapter 14: Measure Concentration and Almost Spherical Sections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-14-measure-concentration-and-almost-spherical-sections/14-measure-concentration-and-almost-spherical-sections.ipynb"
+        },
+        {
+          "title": "Chapter 15: Embedding Finite Metric Spaces into Normed Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/chapter-15-embedding-finite-metric-spaces-into-normed-spaces/15-embedding-finite-metric-spaces-into-normed.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "ideals-varieties-and-algorithms-an-introduction-to-computational-algebraic-geometry-and-commutative-algebra",
+      "courseDir": "Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra",
+      "title": "Ideals, Varieties, and Algorithms",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive HTML artifacts, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

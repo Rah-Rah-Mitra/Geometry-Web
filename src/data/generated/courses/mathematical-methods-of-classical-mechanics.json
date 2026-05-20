@@ -1,0 +1,1137 @@
+{
+  "slug": "mathematical-methods-of-classical-mechanics",
+  "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+  "title": "Mathematical Methods of Classical Mechanics",
+  "description": "",
+  "descriptionPreview": "",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 53,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Mathematical Methods of Classical Mechanics",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix 11: Riemannian Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 11: Riemannian Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb"
+    },
+    {
+      "title": "Appendix 12: Lie Groups and Algebras",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 12: Lie Groups and Algebras",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb"
+    },
+    {
+      "title": "Appendix 13: Differential Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 13: Differential Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb"
+    },
+    {
+      "title": "Appendix 14: Dynamical Systems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 14: Dynamical Systems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb"
+    },
+    {
+      "title": "Appendix 15: Normal Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 15: Normal Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb"
+    },
+    {
+      "title": "Appendix 16: Symplectic Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 16: Symplectic Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb"
+    },
+    {
+      "title": "Appendix 17: Averaging",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 17: Averaging",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb"
+    },
+    {
+      "title": "Appendix 18: Perturbation Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 18: Perturbation Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb"
+    },
+    {
+      "title": "Appendix 19: Geometric Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 19: Geometric Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb"
+    },
+    {
+      "title": "Appendix 20: Elliptic Coordinates",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 20: Elliptic Coordinates",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb"
+    },
+    {
+      "title": "Appendix 21: Adiabatic Invariants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 21: Adiabatic Invariants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb"
+    },
+    {
+      "title": "Appendix 22: Short-Wave Asymptotics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 22: Short-Wave Asymptotics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb"
+    },
+    {
+      "title": "Appendix 23: Singularities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 23: Singularities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb"
+    },
+    {
+      "title": "Appendix 24: Poisson Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 24: Poisson Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb"
+    },
+    {
+      "title": "Appendix 25: Contact Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 25: Contact Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb"
+    },
+    {
+      "title": "Appendix 26: Additional Mechanical Models",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 26: Additional Mechanical Models",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb"
+    },
+    {
+      "title": "Chapter 01: Experimental Facts",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Experimental Facts",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb"
+    },
+    {
+      "title": "Chapter 02: Investigation of the Equations of Motion",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Investigation of the Equations of Motion",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb"
+    },
+    {
+      "title": "Chapter 03: Variational Principles",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Variational Principles",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb"
+    },
+    {
+      "title": "Chapter 04: Lagrangian Mechanics on Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Lagrangian Mechanics on Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 05: Oscillations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Oscillations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb"
+    },
+    {
+      "title": "Chapter 06: Rigid Bodies",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Rigid Bodies",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb"
+    },
+    {
+      "title": "Chapter 07: Hamiltonian Mechanics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Hamiltonian Mechanics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb"
+    },
+    {
+      "title": "Chapter 08: Symplectic Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Symplectic Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 09: Canonical Perturbation Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Canonical Perturbation Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb"
+    },
+    {
+      "title": "Chapter 10: Introduction to Ergodic Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Introduction to Ergodic Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Mathematical Methods of Classical Mechanics",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix 11: Riemannian Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 12: Lie Groups and Algebras",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 13: Differential Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 14: Dynamical Systems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 15: Normal Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 16: Symplectic Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 17: Averaging",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 18: Perturbation Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 19: Geometric Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 20: Elliptic Coordinates",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 21: Adiabatic Invariants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 22: Short-Wave Asymptotics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 23: Singularities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 24: Poisson Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 25: Contact Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 26: Additional Mechanical Models",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 01: Experimental Facts",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Investigation of the Equations of Motion",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Variational Principles",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Lagrangian Mechanics on Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Oscillations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Rigid Bodies",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Hamiltonian Mechanics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Symplectic Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Canonical Perturbation Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Introduction to Ergodic Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix 11: Riemannian Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-11-riemannian-curvature/appendix-11-riemannian-curvature.ipynb"
+        },
+        {
+          "title": "Appendix 12: Lie Groups and Algebras",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-12-lie-groups-and-algebras/appendix-12-lie-groups-and-algebras.ipynb"
+        },
+        {
+          "title": "Appendix 13: Differential Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-13-differential-forms/appendix-13-differential-forms.ipynb"
+        },
+        {
+          "title": "Appendix 14: Dynamical Systems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-14-dynamical-systems/appendix-14-dynamical-systems.ipynb"
+        },
+        {
+          "title": "Appendix 15: Normal Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-15-normal-forms/appendix-15-normal-forms.ipynb"
+        },
+        {
+          "title": "Appendix 16: Symplectic Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-16-symplectic-structures/appendix-16-symplectic-structures.ipynb"
+        },
+        {
+          "title": "Appendix 17: Averaging",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-17-averaging/appendix-17-averaging.ipynb"
+        },
+        {
+          "title": "Appendix 18: Perturbation Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-18-perturbation-theory/appendix-18-perturbation-theory.ipynb"
+        },
+        {
+          "title": "Appendix 19: Geometric Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-19-geometric-theorem/appendix-19-geometric-theorem.ipynb"
+        },
+        {
+          "title": "Appendix 20: Elliptic Coordinates",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-20-elliptic-coordinates/appendix-20-elliptic-coordinates.ipynb"
+        },
+        {
+          "title": "Appendix 21: Adiabatic Invariants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-21-adiabatic-invariants/appendix-21-adiabatic-invariants.ipynb"
+        },
+        {
+          "title": "Appendix 22: Short-Wave Asymptotics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-22-short-wave-asymptotics/appendix-22-short-wave-asymptotics.ipynb"
+        },
+        {
+          "title": "Appendix 23: Singularities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-23-singularities/appendix-23-singularities.ipynb"
+        },
+        {
+          "title": "Appendix 24: Poisson Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-24-poisson-structures/appendix-24-poisson-structures.ipynb"
+        },
+        {
+          "title": "Appendix 25: Contact Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-25-contact-structures/appendix-25-contact-structures.ipynb"
+        },
+        {
+          "title": "Appendix 26: Additional Mechanical Models",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/appendix-26-additional-mechanical-models/appendix-26-additional-mechanical-models.ipynb"
+        },
+        {
+          "title": "Chapter 01: Experimental Facts",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-01-experimental-facts/01-experimental-facts.ipynb"
+        },
+        {
+          "title": "Chapter 02: Investigation of the Equations of Motion",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-02-investigation-of-the-equations-of-motion/02-investigation-of-the-equations-of-motion.ipynb"
+        },
+        {
+          "title": "Chapter 03: Variational Principles",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-03-variational-principles/03-variational-principles.ipynb"
+        },
+        {
+          "title": "Chapter 04: Lagrangian Mechanics on Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-04-lagrangian-mechanics-on-manifolds/04-lagrangian-mechanics-on-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 05: Oscillations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-05-oscillations/05-oscillations.ipynb"
+        },
+        {
+          "title": "Chapter 06: Rigid Bodies",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-06-rigid-bodies/06-rigid-bodies.ipynb"
+        },
+        {
+          "title": "Chapter 07: Hamiltonian Mechanics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-07-hamiltonian-mechanics/07-hamiltonian-mechanics.ipynb"
+        },
+        {
+          "title": "Chapter 08: Symplectic Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-08-symplectic-manifolds/08-symplectic-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 09: Canonical Perturbation Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-09-canonical-perturbation-theory/09-canonical-perturbation-theory.ipynb"
+        },
+        {
+          "title": "Chapter 10: Introduction to Ergodic Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/chapter-10-introduction-to-ergodic-theory/10-introduction-to-ergodic-theory.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "ideals-varieties-and-algorithms-an-introduction-to-computational-algebraic-geometry-and-commutative-algebra",
+      "courseDir": "Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra",
+      "title": "Ideals, Varieties, and Algorithms",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive HTML artifacts, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

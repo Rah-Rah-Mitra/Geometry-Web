@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "computational-geometry-graphics-vision-robotics",
+    "title": "Computational geometry, graphics, vision, and robotics",
+    "description": "Algorithms, graphics, computer vision, rigid motion, and applied geometric computation.",
+    "courseCount": 9,
+    "notebookCount": 347,
+    "runtimeProfiles": [
+      "graphics",
+      "robotics",
+      "topology"
+    ],
+    "difficulties": [
+      "undergraduate-to-graduate"
+    ],
+    "tags": [
+      "algorithms",
+      "cameras",
+      "computational-geometry",
+      "discrete-geometry",
+      "graphics",
+      "kinematics",
+      "lie-groups",
+      "linear-algebra",
+      "manipulation",
+      "projective-geometry",
+      "ray-tracing",
+      "robotics",
+      "vision",
+      "visualization"
+    ]
+  },
+  {
+    "slug": "foundations-classical-geometry",
+    "title": "Foundations and classical geometry",
+    "description": "Euclidean, affine, projective, metric, and non-Euclidean foundations.",
+    "courseCount": 12,
+    "notebookCount": 381,
+    "runtimeProfiles": [
+      "classic"
+    ],
+    "difficulties": [
+      "undergraduate"
+    ],
+    "tags": [
+      "affine-geometry",
+      "algebraic-geometry",
+      "axioms",
+      "computational-geometry",
+      "construction",
+      "convexity",
+      "euclidean",
+      "hyperbolic-geometry",
+      "linear-algebra",
+      "projective-geometry",
+      "quadrics",
+      "topology"
+    ]
+  },
+  {
+    "slug": "geometry-data-statistics-ml",
+    "title": "Geometry for data, statistics, and machine learning",
+    "description": "Statistical manifolds, shape spaces, information geometry, optimal transport, and geometric ML.",
+    "courseCount": 8,
+    "notebookCount": 260,
+    "runtimeProfiles": [
+      "ml_geometry"
+    ],
+    "difficulties": [
+      "undergraduate-to-graduate"
+    ],
+    "tags": [
+      "equivariance",
+      "graphs",
+      "information-geometry",
+      "machine-learning",
+      "manifolds",
+      "optimal-transport",
+      "optimization",
+      "shape-analysis",
+      "spherical-data",
+      "statistics",
+      "wasserstein-geometry"
+    ]
+  },
+  {
+    "slug": "graduate-geometry-branches",
+    "title": "Graduate geometry branches",
+    "description": "Algebraic, complex, symplectic, metric, convex, group, and measure geometry.",
+    "courseCount": 9,
+    "notebookCount": 342,
+    "runtimeProfiles": [
+      "algebraic_geometry",
+      "topology"
+    ],
+    "difficulties": [
+      "graduate"
+    ],
+    "tags": [
+      "algebraic-geometry",
+      "cohomology",
+      "complex-geometry",
+      "hodge-theory",
+      "moment-maps",
+      "schemes",
+      "symplectic-geometry"
+    ]
+  },
+  {
+    "slug": "topology-manifolds-curvature",
+    "title": "Topology, manifolds, and curvature",
+    "description": "Topology, manifolds, differential forms, curvature, and global invariants.",
+    "courseCount": 27,
+    "notebookCount": 777,
+    "runtimeProfiles": [
+      "classic",
+      "topology"
+    ],
+    "difficulties": [
+      "advanced-undergraduate"
+    ],
+    "tags": [
+      "covering-spaces",
+      "differential-geometry",
+      "forms",
+      "fundamental-groups",
+      "homology",
+      "manifolds",
+      "riemannian-geometry",
+      "symplectic-geometry",
+      "topology"
+    ]
+  }
+]

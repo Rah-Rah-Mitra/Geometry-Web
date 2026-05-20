@@ -1,0 +1,1365 @@
+{
+  "slug": "multiple-view-geometry-in-computer-vision",
+  "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+  "title": "Multiple View Geometry in Computer Vision",
+  "description": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and is not reproduced in the notebooks.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "graphics",
+  "runtimeTitle": "Graphics",
+  "runtimeDescription": "Classic stack plus mesh, vision, media, and 3D visualization packages.",
+  "runtimeRequirements": "requirements/graphics.txt",
+  "estimatedHours": null,
+  "tags": [
+    "cameras",
+    "projective-geometry",
+    "vision"
+  ],
+  "notebookCount": 65,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Multiple View Geometry in Computer Vision",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction: A Tour of Multiple View Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction: A Tour of Multiple View Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb"
+    },
+    {
+      "title": "Part 0: The Background: Projective Geometry, Transformations and Estimation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Projective Geometry and Transformations of 2D",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Projective Geometry and Transformations of 2D",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb"
+    },
+    {
+      "title": "Chapter 03: Projective Geometry and Transformations of 3D",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Projective Geometry and Transformations of 3D",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb"
+    },
+    {
+      "title": "Chapter 04: Estimation: 2D Projective Transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Estimation: 2D Projective Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb"
+    },
+    {
+      "title": "Chapter 05: Algorithm Evaluation and Error Analysis",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Algorithm Evaluation and Error Analysis",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb"
+    },
+    {
+      "title": "Part I: Camera Geometry and Single View Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Camera Models",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Camera Models",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb"
+    },
+    {
+      "title": "Chapter 07: Computation of the Camera Matrix P",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Computation of the Camera Matrix P",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb"
+    },
+    {
+      "title": "Chapter 08: More Single View Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: More Single View Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb"
+    },
+    {
+      "title": "Part II: Two-View Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Epipolar Geometry and the Fundamental Matrix",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Epipolar Geometry and the Fundamental Matrix",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb"
+    },
+    {
+      "title": "Chapter 10: 3D Reconstruction of Cameras and Structure",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: 3D Reconstruction of Cameras and Structure",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb"
+    },
+    {
+      "title": "Chapter 11: Computation of the Fundamental Matrix F",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Computation of the Fundamental Matrix F",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb"
+    },
+    {
+      "title": "Chapter 12: Structure Computation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Structure Computation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb"
+    },
+    {
+      "title": "Chapter 13: Scene Planes and Homographies",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Scene Planes and Homographies",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb"
+    },
+    {
+      "title": "Chapter 14: Affine Epipolar Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Affine Epipolar Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb"
+    },
+    {
+      "title": "Part III: Three-View Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: The Trifocal Tensor",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: The Trifocal Tensor",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb"
+    },
+    {
+      "title": "Chapter 16: Computation of the Trifocal Tensor T",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Computation of the Trifocal Tensor T",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb"
+    },
+    {
+      "title": "Part IV: N-View Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 17: N-Linearities and Multiple View Tensors",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17: N-Linearities and Multiple View Tensors",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb"
+    },
+    {
+      "title": "Chapter 18: N-View Computational Methods",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18: N-View Computational Methods",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb"
+    },
+    {
+      "title": "Chapter 19: Auto-Calibration",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19: Auto-Calibration",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb"
+    },
+    {
+      "title": "Chapter 20: Duality",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20: Duality",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb"
+    },
+    {
+      "title": "Chapter 21: Cheirality",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 21: Cheirality",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb"
+    },
+    {
+      "title": "Chapter 22: Degenerate Configurations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 22: Degenerate Configurations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb"
+    },
+    {
+      "title": "Part V: Appendices",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb"
+    },
+    {
+      "title": "Appendix 01: Tensor Notation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 01: Tensor Notation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb"
+    },
+    {
+      "title": "Appendix 02: Gaussian and Chi-square Distributions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 02: Gaussian and Chi-square Distributions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb"
+    },
+    {
+      "title": "Appendix 03: Parameter Estimation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 03: Parameter Estimation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb"
+    },
+    {
+      "title": "Appendix 04: Matrix Properties and Decompositions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 04: Matrix Properties and Decompositions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb"
+    },
+    {
+      "title": "Appendix 05: Least-squares Minimization",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 05: Least-squares Minimization",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb"
+    },
+    {
+      "title": "Appendix 06: Iterative Estimation Methods",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 06: Iterative Estimation Methods",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb"
+    },
+    {
+      "title": "Appendix 07: Some Special Plane Projective Transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 07: Some Special Plane Projective Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Multiple View Geometry in Computer Vision",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction: A Tour of Multiple View Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Projective Geometry and Transformations of 2D",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Projective Geometry and Transformations of 3D",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Estimation: 2D Projective Transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Algorithm Evaluation and Error Analysis",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Camera Models",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Computation of the Camera Matrix P",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: More Single View Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Epipolar Geometry and the Fundamental Matrix",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: 3D Reconstruction of Cameras and Structure",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Computation of the Fundamental Matrix F",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Structure Computation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Scene Planes and Homographies",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Affine Epipolar Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: The Trifocal Tensor",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Computation of the Trifocal Tensor T",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: N-Linearities and Multiple View Tensors",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: N-View Computational Methods",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Auto-Calibration",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: Duality",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: Cheirality",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Degenerate Configurations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 01: Tensor Notation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 02: Gaussian and Chi-square Distributions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 03: Parameter Estimation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 04: Matrix Properties and Decompositions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 05: Least-squares Minimization",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 06: Iterative Estimation Methods",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 07: Some Special Plane Projective Transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction: A Tour of Multiple View Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/chapter-01-introduction-a-tour-of-multiple-view-geometry/01-introduction-a-tour-of-multiple-view-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 02: Projective Geometry and Transformations of 2D",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-02-projective-geometry-and-transformations-of-2d/02-projective-geometry-and-transformations-of-2d.ipynb"
+        },
+        {
+          "title": "Chapter 03: Projective Geometry and Transformations of 3D",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-03-projective-geometry-and-transformations-of-3d/03-projective-geometry-and-transformations-of-3d.ipynb"
+        },
+        {
+          "title": "Chapter 04: Estimation: 2D Projective Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-04-estimation-2d-projective-transformations/04-estimation-2d-projective-transformations.ipynb"
+        },
+        {
+          "title": "Chapter 05: Algorithm Evaluation and Error Analysis",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/chapter-05-algorithm-evaluation-and-error-analysis/05-algorithm-evaluation-and-error-analysis.ipynb"
+        },
+        {
+          "title": "Chapter 06: Camera Models",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-06-camera-models/06-camera-models.ipynb"
+        },
+        {
+          "title": "Chapter 07: Computation of the Camera Matrix P",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-07-computation-of-the-camera-matrix-p/07-computation-of-the-camera-matrix-p.ipynb"
+        },
+        {
+          "title": "Chapter 08: More Single View Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/chapter-08-more-single-view-geometry/08-more-single-view-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 09: Epipolar Geometry and the Fundamental Matrix",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-09-epipolar-geometry-and-the-fundamental-matrix/09-epipolar-geometry-and-the-fundamental-matrix.ipynb"
+        },
+        {
+          "title": "Chapter 10: 3D Reconstruction of Cameras and Structure",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-10-3d-reconstruction-of-cameras-and-structure/10-3d-reconstruction-of-cameras-and-structure.ipynb"
+        },
+        {
+          "title": "Chapter 11: Computation of the Fundamental Matrix F",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-11-computation-of-the-fundamental-matrix-f/11-computation-of-the-fundamental-matrix-f.ipynb"
+        },
+        {
+          "title": "Chapter 12: Structure Computation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-12-structure-computation/12-structure-computation.ipynb"
+        },
+        {
+          "title": "Chapter 13: Scene Planes and Homographies",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-13-scene-planes-and-homographies/13-scene-planes-and-homographies.ipynb"
+        },
+        {
+          "title": "Chapter 14: Affine Epipolar Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/chapter-14-affine-epipolar-geometry/14-affine-epipolar-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 15: The Trifocal Tensor",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-15-the-trifocal-tensor/15-the-trifocal-tensor.ipynb"
+        },
+        {
+          "title": "Chapter 16: Computation of the Trifocal Tensor T",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/chapter-16-computation-of-the-trifocal-tensor-t/16-computation-of-the-trifocal-tensor-t.ipynb"
+        },
+        {
+          "title": "Chapter 17: N-Linearities and Multiple View Tensors",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-17-n-linearities-and-multiple-view-tensors/17-n-linearities-and-multiple-view-tensors.ipynb"
+        },
+        {
+          "title": "Chapter 18: N-View Computational Methods",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-18-n-view-computational-methods/18-n-view-computational-methods.ipynb"
+        },
+        {
+          "title": "Chapter 19: Auto-Calibration",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-19-auto-calibration/19-auto-calibration.ipynb"
+        },
+        {
+          "title": "Chapter 20: Duality",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-20-duality/20-duality.ipynb"
+        },
+        {
+          "title": "Chapter 21: Cheirality",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-21-cheirality/21-cheirality.ipynb"
+        },
+        {
+          "title": "Chapter 22: Degenerate Configurations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/chapter-22-degenerate-configurations/22-degenerate-configurations.ipynb"
+        },
+        {
+          "title": "Appendix 01: Tensor Notation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-01-tensor-notation/a01-tensor-notation.ipynb"
+        },
+        {
+          "title": "Appendix 02: Gaussian and Chi-square Distributions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-02-gaussian-normal-and-chi2-distributions/a02-gaussian-normal-and-chi2-distributions.ipynb"
+        },
+        {
+          "title": "Appendix 03: Parameter Estimation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-03-parameter-estimation/a03-parameter-estimation.ipynb"
+        },
+        {
+          "title": "Appendix 04: Matrix Properties and Decompositions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-04-matrix-properties-and-decompositions/a04-matrix-properties-and-decompositions.ipynb"
+        },
+        {
+          "title": "Appendix 05: Least-squares Minimization",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-05-least-squares-minimization/a05-least-squares-minimization.ipynb"
+        },
+        {
+          "title": "Appendix 06: Iterative Estimation Methods",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-06-iterative-estimation-methods/a06-iterative-estimation-methods.ipynb"
+        },
+        {
+          "title": "Appendix 07: Some Special Plane Projective Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/appendix-07-some-special-plane-projective-transformations/a07-some-special-plane-projective-transformations.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part 0: The Background: Projective Geometry, Transformations and Estimation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-00-background-projective-geometry-transformations-and-estimation/00-part-index.ipynb"
+        },
+        {
+          "title": "Part I: Camera Geometry and Single View Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-01-camera-geometry-and-single-view-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Two-View Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-02-two-view-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Three-View Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-03-three-view-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: N-View Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-04-n-view-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part V: Appendices",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/part-05-appendices/00-part-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "geometric-algebra-for-computer-science",
+      "courseDir": "Geometric-Algebra-for-Computer-Science",
+      "title": "Geometric Algebra for Computer Science",
+      "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "linear-algebra"
+      ],
+      "notebookCount": 61,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "fundamentals-of-computer-graphics",
+      "courseDir": "Fundamentals-of-Computer-Graphics",
+      "title": "Fundamentals of Computer Graphics",
+      "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics",
+        "ray-tracing",
+        "visualization"
+      ],
+      "notebookCount": 47,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "modern-robotics",
+      "courseDir": "Modern-Robotics",
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "robotics",
+      "runtimeTitle": "Robotics",
+      "estimatedHours": null,
+      "tags": [
+        "kinematics",
+        "lie-groups",
+        "robotics"
+      ],
+      "notebookCount": 40,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-tools-for-computer-graphics",
+      "courseDir": "Geometric-Tools-for-Computer-Graphics",
+      "title": "Geometric Tools for Computer Graphics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics"
+      ],
+      "notebookCount": 38,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

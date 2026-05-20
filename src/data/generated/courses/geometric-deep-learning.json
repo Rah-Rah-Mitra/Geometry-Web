@@ -1,0 +1,461 @@
+{
+  "slug": "geometric-deep-learning",
+  "courseDir": "Geometric-Deep-Learning",
+  "title": "Geometric Deep Learning",
+  "description": "This course is an original executable companion to *Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges*. It is designed to stand on its own: each chapter explains the concepts in fresh prose, generates its own visual artifacts, and checks the core invariants numerically.",
+  "descriptionPreview": "This course is an original executable companion to *Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges*. It is designed to stand on its own: each chapter explains the concepts in fresh prose, generate...",
+  "track": "geometry-data-statistics-ml",
+  "trackTitle": "Geometry for data, statistics, and machine learning",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "ml_geometry",
+  "runtimeTitle": "ML Geometry",
+  "runtimeDescription": "Geometry for data, statistics, optimal transport, and machine learning.",
+  "runtimeRequirements": "requirements/ml-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "equivariance",
+    "graphs",
+    "machine-learning"
+  ],
+  "notebookCount": 15,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometric-Deep-Learning/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometric Deep Learning",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometric-Deep-Learning/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 02: Learning in High Dimensions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Learning in High Dimensions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb"
+    },
+    {
+      "title": "Chapter 03: Geometric Priors",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Geometric Priors",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb"
+    },
+    {
+      "title": "Chapter 04: Geometric Domains: the 5 Gs",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Geometric Domains: the 5 Gs",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb"
+    },
+    {
+      "title": "Chapter 05: Geometric Deep Learning Models",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Geometric Deep Learning Models",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb"
+    },
+    {
+      "title": "Chapter 06: Problems and Applications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Problems and Applications",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb"
+    },
+    {
+      "title": "Chapter 07: Historic Perspective",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Historic Perspective",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometric Deep Learning",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometric-Deep-Learning/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Learning in High Dimensions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Geometric Priors",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-03-geometric-priors/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Geometric Domains: the 5 Gs",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Geometric Deep Learning Models",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Problems and Applications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Historic Perspective",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-07-historic-perspective/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 02: Learning in High Dimensions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-02-learning-in-high-dimensions/02-learning-in-high-dimensions.ipynb"
+        },
+        {
+          "title": "Chapter 03: Geometric Priors",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-03-geometric-priors/03-geometric-priors.ipynb"
+        },
+        {
+          "title": "Chapter 04: Geometric Domains: the 5 Gs",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-04-geometric-domains-the-5-gs/04-geometric-domains-the-5-gs.ipynb"
+        },
+        {
+          "title": "Chapter 05: Geometric Deep Learning Models",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-05-geometric-deep-learning-models/05-geometric-deep-learning-models.ipynb"
+        },
+        {
+          "title": "Chapter 06: Problems and Applications",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-06-problems-and-applications/06-problems-and-applications.ipynb"
+        },
+        {
+          "title": "Chapter 07: Historic Perspective",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Deep-Learning/chapter-07-historic-perspective/07-historic-perspective.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "optimal-transport-old-and-new",
+      "courseDir": "Optimal-Transport-Old-and-New",
+      "title": "Optimal Transport: Old and New",
+      "descriptionPreview": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "optimal-transport",
+        "wasserstein-geometry"
+      ],
+      "notebookCount": 70,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "directional-statistics",
+      "courseDir": "Directional-Statistics",
+      "title": "Directional Statistics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "shape-analysis",
+        "spherical-data",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "nonparametric-inference-on-manifolds-with-applications-to-shape-spaces",
+      "courseDir": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces",
+      "title": "Nonparametric Inference on Manifolds: visualization-first course",
+      "descriptionPreview": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "information-geometry-and-its-applications",
+      "courseDir": "Information-Geometry-and-Its-Applications",
+      "title": "Information Geometry and Its Applications",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "information-geometry",
+        "optimization",
+        "statistics"
+      ],
+      "notebookCount": 32,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

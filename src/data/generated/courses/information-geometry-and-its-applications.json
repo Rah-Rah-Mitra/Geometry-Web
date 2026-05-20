@@ -1,0 +1,772 @@
+{
+  "slug": "information-geometry-and-its-applications",
+  "courseDir": "Information-Geometry-and-Its-Applications",
+  "title": "Information Geometry and Its Applications",
+  "description": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is not reproduced in the notebooks.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+  "track": "geometry-data-statistics-ml",
+  "trackTitle": "Geometry for data, statistics, and machine learning",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "ml_geometry",
+  "runtimeTitle": "ML Geometry",
+  "runtimeDescription": "Geometry for data, statistics, optimal transport, and machine learning.",
+  "runtimeRequirements": "requirements/ml-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "information-geometry",
+    "optimization",
+    "statistics"
+  ],
+  "notebookCount": 32,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Information Geometry and Its Applications",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Invariant Geometry of Probability Distributions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb"
+    },
+    {
+      "title": "Part I: Geometry of Divergence Functions: Dually Flat Riemannian Structure",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Manifold, Divergence and Dually Flat Structure",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb"
+    },
+    {
+      "title": "01. Manifold, Divergence, and Dually Flat Structure",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb"
+    },
+    {
+      "title": "Chapter 02: Exponential Families and Mixture Families of Probability Distributions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2. Exponential and Mixture Families",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb"
+    },
+    {
+      "title": "Chapter 03: Invariant Geometry of Manifold of Probability Distributions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Invariant Geometry of Probability Distributions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb"
+    },
+    {
+      "title": "Chapter 04: Alpha-Geometry, Tsallis q-Entropy and Positive-Definite Matrices",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4 - Alpha Geometry, Tsallis Entropy, and Positive-Definite Matrices",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb"
+    },
+    {
+      "title": "Part II: Introduction to Dual Differential Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Elements of Differential Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5 - Elements of Differential Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 06: Dual Affine Connections and Dually Flat Manifold",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6 - Dual Affine Connections and Dually Flat Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb"
+    },
+    {
+      "title": "Part III: Information Geometry of Statistical Inference",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Asymptotic Theory of Statistical Inference",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7. Asymptotic Theory of Statistical Inference",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb"
+    },
+    {
+      "title": "Chapter 08: Estimation in the Presence of Hidden Variables",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Hidden Variables and EM",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb"
+    },
+    {
+      "title": "Chapter 09: Neyman-Scott Problem: Estimating Function and Semiparametric Statistical Model",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Neyman-Scott, Estimating Functions, and Semiparametric Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb"
+    },
+    {
+      "title": "Chapter 10: Linear Systems and Time Series",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Linear Systems and Time Series",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb"
+    },
+    {
+      "title": "Part IV: Applications of Information Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Machine Learning",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Machine Learning",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb"
+    },
+    {
+      "title": "Chapter 12: Natural Gradient Learning and Its Dynamics in Singular Regions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Natural Gradient Learning and Singular Learning",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb"
+    },
+    {
+      "title": "Chapter 13: Signal Processing and Optimization",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Signal Processing and Optimization",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Information Geometry and Its Applications",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 3: Invariant Geometry of Probability Distributions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/artifacts/chapter-03/03-invariant-geometry-of-probability-distributions.executed.ipynb"
+        },
+        {
+          "title": "01. Manifold, Divergence, and Dually Flat Structure",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/01-manifold-divergence-dually-flat-structure.ipynb"
+        },
+        {
+          "title": "Chapter 2. Exponential and Mixture Families",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/02-exponential-and-mixture-families.ipynb"
+        },
+        {
+          "title": "Chapter 3: Invariant Geometry of Probability Distributions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/03-invariant-geometry-of-probability-distributions.ipynb"
+        },
+        {
+          "title": "Chapter 4 - Alpha Geometry, Tsallis Entropy, and Positive-Definite Matrices",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/04-alpha-geometry-tsallis-entropy-positive-definite-matrices.ipynb"
+        },
+        {
+          "title": "Chapter 5 - Elements of Differential Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/05-elements-of-differential-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 6 - Dual Affine Connections and Dually Flat Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/06-dual-affine-connections-dually-flat-manifold.ipynb"
+        },
+        {
+          "title": "Chapter 7. Asymptotic Theory of Statistical Inference",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/07-asymptotic-theory-of-statistical-inference.ipynb"
+        },
+        {
+          "title": "Chapter 08: Hidden Variables and EM",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/08-hidden-variables-and-em.ipynb"
+        },
+        {
+          "title": "Chapter 09: Neyman-Scott, Estimating Functions, and Semiparametric Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/09-neyman-scott-estimating-functions-semiparametrics.ipynb"
+        },
+        {
+          "title": "Chapter 10: Linear Systems and Time Series",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/10-linear-systems-and-time-series.ipynb"
+        },
+        {
+          "title": "Chapter 11: Machine Learning",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/11-machine-learning.ipynb"
+        },
+        {
+          "title": "Chapter 12: Natural Gradient Learning and Singular Learning",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/12-natural-gradient-and-singular-learning.ipynb"
+        },
+        {
+          "title": "Chapter 13: Signal Processing and Optimization",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/13-signal-processing-and-optimization.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part I: Geometry of Divergence Functions: Dually Flat Riemannian Structure",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Introduction to Dual Differential Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Information Geometry of Statistical Inference",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: Applications of Information Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Manifold, Divergence and Dually Flat Structure",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-01-manifold-divergence-dually-flat-structure/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Exponential Families and Mixture Families of Probability Distributions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-02-exponential-and-mixture-families/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Invariant Geometry of Manifold of Probability Distributions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-03-invariant-geometry-of-probability-distributions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Alpha-Geometry, Tsallis q-Entropy and Positive-Definite Matrices",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-01-geometry-of-divergence-functions/chapter-04-alpha-geometry-tsallis-entropy-positive-definite-matrices/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Elements of Differential Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-05-elements-of-differential-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Dual Affine Connections and Dually Flat Manifold",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-02-dual-differential-geometry/chapter-06-dual-affine-connections-dually-flat-manifold/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Asymptotic Theory of Statistical Inference",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-07-asymptotic-theory-of-statistical-inference/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Estimation in the Presence of Hidden Variables",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-08-hidden-variables-and-em/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Neyman-Scott Problem: Estimating Function and Semiparametric Statistical Model",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-09-neyman-scott-estimating-functions-semiparametrics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Linear Systems and Time Series",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-03-statistical-inference/chapter-10-linear-systems-and-time-series/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Machine Learning",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-11-machine-learning/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Natural Gradient Learning and Its Dynamics in Singular Regions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-12-natural-gradient-and-singular-learning/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Signal Processing and Optimization",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/part-04-applications-of-information-geometry/chapter-13-signal-processing-and-optimization/00-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "optimal-transport-old-and-new",
+      "courseDir": "Optimal-Transport-Old-and-New",
+      "title": "Optimal Transport: Old and New",
+      "descriptionPreview": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "optimal-transport",
+        "wasserstein-geometry"
+      ],
+      "notebookCount": 70,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "directional-statistics",
+      "courseDir": "Directional-Statistics",
+      "title": "Directional Statistics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "shape-analysis",
+        "spherical-data",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "nonparametric-inference-on-manifolds-with-applications-to-shape-spaces",
+      "courseDir": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces",
+      "title": "Nonparametric Inference on Manifolds: visualization-first course",
+      "descriptionPreview": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "statistics-on-special-manifolds",
+      "courseDir": "Statistics-on-Special-Manifolds",
+      "title": "Statistics on Special Manifolds",
+      "descriptionPreview": "",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}
