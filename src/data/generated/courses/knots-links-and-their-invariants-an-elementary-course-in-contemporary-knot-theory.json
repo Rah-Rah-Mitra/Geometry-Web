@@ -1,0 +1,667 @@
+{
+  "slug": "knots-links-and-their-invariants-an-elementary-course-in-contemporary-knot-theory",
+  "courseDir": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory",
+  "title": "Knots, Links and Their Invariants",
+  "description": "Standalone visualization-first notebook course.",
+  "descriptionPreview": "Standalone visualization-first notebook course.",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 27,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Knots, Links and Their Invariants",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb"
+    },
+    {
+      "title": "Lecture 1: Knots and Links, Reidemeister Moves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 1: Knots and Links, Reidemeister Moves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb"
+    },
+    {
+      "title": "Lecture 2: The Conway Polynomial",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 2: The Conway Polynomial",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb"
+    },
+    {
+      "title": "Lecture 3: The Arithmetic of Knots",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 3: The Arithmetic of Knots",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb"
+    },
+    {
+      "title": "Lecture 4: Some Simple Knot Invariants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 4: Some Simple Knot Invariants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb"
+    },
+    {
+      "title": "Lecture 5: The Kauffman Bracket",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 5: The Kauffman Bracket",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb"
+    },
+    {
+      "title": "Lecture 6: The Jones Polynomial",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 6: The Jones Polynomial",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb"
+    },
+    {
+      "title": "Lecture 7: Braids",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 7: Braids",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb"
+    },
+    {
+      "title": "Lecture 8: Discriminants and Finite Type Invariants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 8: Discriminants and Finite Type Invariants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb"
+    },
+    {
+      "title": "Lecture 9: Vassiliev Invariants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 9: Vassiliev Invariants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb"
+    },
+    {
+      "title": "Lecture 10: Combinatorial Description of Vassiliev Invariants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 10: Combinatorial Description of Vassiliev Invariants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb"
+    },
+    {
+      "title": "Lecture 11: The Kontsevich Integrals",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 11: The Kontsevich Integrals",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb"
+    },
+    {
+      "title": "Lecture 12: Other Important Topics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 12: Other Important Topics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb"
+    },
+    {
+      "title": "Lecture 13: A Brief History of Knot Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb"
+    },
+    {
+      "title": "Lecture 13: A Brief History of Knot Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Knots, Links and Their Invariants",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Lecture 1: Knots and Links, Reidemeister Moves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 2: The Conway Polynomial",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 3: The Arithmetic of Knots",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 4: Some Simple Knot Invariants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 5: The Kauffman Bracket",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 6: The Jones Polynomial",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 7: Braids",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 8: Discriminants and Finite Type Invariants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 9: Vassiliev Invariants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 10: Combinatorial Description of Vassiliev Invariants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 11: The Kontsevich Integrals",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 12: Other Important Topics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/00-index.ipynb"
+        },
+        {
+          "title": "Lecture 13: A Brief History of Knot Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Lecture 1: Knots and Links, Reidemeister Moves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-01-knots-and-links-reidemeister-moves/01-knots-and-links-reidemeister-moves.ipynb"
+        },
+        {
+          "title": "Lecture 2: The Conway Polynomial",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-02-the-conway-polynomial/02-the-conway-polynomial.ipynb"
+        },
+        {
+          "title": "Lecture 3: The Arithmetic of Knots",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-03-the-arithmetic-of-knots/03-the-arithmetic-of-knots.ipynb"
+        },
+        {
+          "title": "Lecture 4: Some Simple Knot Invariants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-04-some-simple-knot-invariants/04-some-simple-knot-invariants.ipynb"
+        },
+        {
+          "title": "Lecture 5: The Kauffman Bracket",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-05-the-kauffman-bracket/05-the-kauffman-bracket.ipynb"
+        },
+        {
+          "title": "Lecture 6: The Jones Polynomial",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-06-the-jones-polynomial/06-the-jones-polynomial.ipynb"
+        },
+        {
+          "title": "Lecture 7: Braids",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-07-braids/07-braids.ipynb"
+        },
+        {
+          "title": "Lecture 8: Discriminants and Finite Type Invariants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-08-discriminants-and-finite-type-invariants/08-discriminants-and-finite-type-invariants.ipynb"
+        },
+        {
+          "title": "Lecture 9: Vassiliev Invariants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-09-vassiliev-invariants/09-vassiliev-invariants.ipynb"
+        },
+        {
+          "title": "Lecture 10: Combinatorial Description of Vassiliev Invariants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-10-combinatorial-description-of-vassiliev-invariants/10-combinatorial-description-of-vassiliev-invariants.ipynb"
+        },
+        {
+          "title": "Lecture 11: The Kontsevich Integrals",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-11-the-kontsevich-integrals/11-the-kontsevich-integrals.ipynb"
+        },
+        {
+          "title": "Lecture 12: Other Important Topics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-12-other-important-topics/12-other-important-topics.ipynb"
+        },
+        {
+          "title": "Lecture 13: A Brief History of Knot Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Knots-Links-and-Their-Invariants-An-Elementary-Course-in-Contemporary-Knot-Theory/lecture-13-a-brief-history-of-knot-theory/13-a-brief-history-of-knot-theory.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

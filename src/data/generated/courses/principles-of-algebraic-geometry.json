@@ -1,0 +1,454 @@
+{
+  "slug": "principles-of-algebraic-geometry",
+  "courseDir": "Principles-of-Algebraic-Geometry",
+  "title": "Principles of Algebraic Geometry",
+  "description": "Author: Phillip Griffiths and Joseph Harris",
+  "descriptionPreview": "Author: Phillip Griffiths and Joseph Harris",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "algebraic_geometry",
+  "runtimeTitle": "Algebraic Geometry",
+  "runtimeDescription": "Symbolic and computational algebraic geometry notebooks.",
+  "runtimeRequirements": "requirements/algebraic-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "algebraic-geometry"
+  ],
+  "notebookCount": 15,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Principles of Algebraic Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 00: Foundational Material",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb"
+    },
+    {
+      "title": "Chapter 00: Foundational Material",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Complex Algebraic Varieties",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Complex Algebraic Varieties",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb"
+    },
+    {
+      "title": "Chapter 02: Riemann Surfaces and Algebraic Curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Riemann Surfaces and Algebraic Curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb"
+    },
+    {
+      "title": "Chapter 03: Further Techniques",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Further Techniques",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb"
+    },
+    {
+      "title": "Chapter 04: Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 05: Residues",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Residues",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb"
+    },
+    {
+      "title": "Chapter 06: The Quadric Line Complex",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: The Quadric Line Complex",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Principles of Algebraic Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 00: Foundational Material",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-foundational-material.ipynb"
+        },
+        {
+          "title": "Chapter 01: Complex Algebraic Varieties",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/01-complex-algebraic-varieties.ipynb"
+        },
+        {
+          "title": "Chapter 02: Riemann Surfaces and Algebraic Curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/02-riemann-surfaces-and-algebraic-curves.ipynb"
+        },
+        {
+          "title": "Chapter 03: Further Techniques",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/03-further-techniques.ipynb"
+        },
+        {
+          "title": "Chapter 04: Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/04-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 05: Residues",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-05-residues/05-residues.ipynb"
+        },
+        {
+          "title": "Chapter 06: The Quadric Line Complex",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/06-the-quadric-line-complex.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 00: Foundational Material",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-00-foundational-material/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 01: Complex Algebraic Varieties",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-01-complex-algebraic-varieties/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Riemann Surfaces and Algebraic Curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-02-riemann-surfaces-and-algebraic-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Further Techniques",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-03-further-techniques/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-04-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Residues",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-05-residues/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: The Quadric Line Complex",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Principles-of-Algebraic-Geometry/chapter-06-the-quadric-line-complex/00-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "convex-analysis",
+      "courseDir": "Convex-Analysis",
+      "title": "Convex Analysis",
+      "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-symplectic-geometry",
+      "courseDir": "Lectures-on-Symplectic-Geometry",
+      "title": "Lectures on Symplectic Geometry",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "moment-maps",
+        "symplectic-geometry"
+      ],
+      "notebookCount": 72,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "hodge-theory-and-complex-algebraic-geometry",
+      "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry",
+        "complex-geometry",
+        "hodge-theory"
+      ],
+      "notebookCount": 62,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

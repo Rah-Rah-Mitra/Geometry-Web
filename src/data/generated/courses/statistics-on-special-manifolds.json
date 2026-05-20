@@ -1,0 +1,712 @@
+{
+  "slug": "statistics-on-special-manifolds",
+  "courseDir": "Statistics-on-Special-Manifolds",
+  "title": "Statistics on Special Manifolds",
+  "description": "",
+  "descriptionPreview": "",
+  "track": "geometry-data-statistics-ml",
+  "trackTitle": "Geometry for data, statistics, and machine learning",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "ml_geometry",
+  "runtimeTitle": "ML Geometry",
+  "runtimeDescription": "Geometry for data, statistics, optimal transport, and machine learning.",
+  "runtimeRequirements": "requirements/ml-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "manifolds",
+    "statistics"
+  ],
+  "notebookCount": 29,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Statistics-on-Special-Manifolds/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Statistics on Special Manifolds",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Statistics-on-Special-Manifolds/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix 12: Invariant Polynomials with Matrix Arguments",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 12: Invariant Polynomials with Matrix Arguments",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb"
+    },
+    {
+      "title": "Appendix 13: Generalized Hermite and Laguerre Polynomials",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 13: Generalized Hermite and Laguerre Polynomials",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb"
+    },
+    {
+      "title": "Appendix 14: Edgeworth and Saddle-Point Expansions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 14: Edgeworth and Saddle-Point Expansions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb"
+    },
+    {
+      "title": "Chapter 01: Preliminaries on Special Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Preliminaries on Special Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 02: Population Distributions on Special Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Population Distributions on Special Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 03: Decompositions and Jacobians",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Decompositions and Jacobians",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb"
+    },
+    {
+      "title": "Chapter 04: Distributional Problems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Distributional Problems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb"
+    },
+    {
+      "title": "Chapter 05: Inference on Parameters",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Inference on Parameters",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb"
+    },
+    {
+      "title": "Chapter 06: Large Sample Asymptotic Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Large Sample Asymptotic Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb"
+    },
+    {
+      "title": "Chapter 07: Concentrated Matrix Langevin Models",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Concentrated Matrix Langevin Models",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb"
+    },
+    {
+      "title": "Chapter 08: High-Dimensional Asymptotics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: High-Dimensional Asymptotics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb"
+    },
+    {
+      "title": "Chapter 09: Procrustes Methods and Shape Analysis",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Procrustes Methods and Shape Analysis",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb"
+    },
+    {
+      "title": "Chapter 10: Density Estimation on Special Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Density Estimation on Special Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 11: Orthogonal Association",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Orthogonal Association",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Statistics on Special Manifolds",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Statistics-on-Special-Manifolds/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix 12: Invariant Polynomials with Matrix Arguments",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 13: Generalized Hermite and Laguerre Polynomials",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 14: Edgeworth and Saddle-Point Expansions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 01: Preliminaries on Special Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Population Distributions on Special Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Decompositions and Jacobians",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Distributional Problems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Inference on Parameters",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Large Sample Asymptotic Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Concentrated Matrix Langevin Models",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: High-Dimensional Asymptotics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Procrustes Methods and Shape Analysis",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Density Estimation on Special Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Orthogonal Association",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix 12: Invariant Polynomials with Matrix Arguments",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-12-invariant-polynomials-with-matrix-arguments/appendix-12-invariant-polynomials-with-matrix-arguments.ipynb"
+        },
+        {
+          "title": "Appendix 13: Generalized Hermite and Laguerre Polynomials",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-13-generalized-hermite-and-laguerre-polynomials/appendix-13-generalized-hermite-and-laguerre-polynomials.ipynb"
+        },
+        {
+          "title": "Appendix 14: Edgeworth and Saddle-Point Expansions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/appendix-14-edgeworth-and-saddle-point-expansions/appendix-14-edgeworth-and-saddle-point-expansions.ipynb"
+        },
+        {
+          "title": "Chapter 01: Preliminaries on Special Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-01-preliminaries-on-special-manifolds/01-preliminaries-on-special-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 02: Population Distributions on Special Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-02-population-distributions-on-special-manifolds/02-population-distributions-on-special-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 03: Decompositions and Jacobians",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-03-decompositions-and-jacobians/03-decompositions-and-jacobians.ipynb"
+        },
+        {
+          "title": "Chapter 04: Distributional Problems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-04-distributional-problems/04-distributional-problems.ipynb"
+        },
+        {
+          "title": "Chapter 05: Inference on Parameters",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-05-inference-on-parameters/05-inference-on-parameters.ipynb"
+        },
+        {
+          "title": "Chapter 06: Large Sample Asymptotic Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-06-large-sample-asymptotic-theory/06-large-sample-asymptotic-theory.ipynb"
+        },
+        {
+          "title": "Chapter 07: Concentrated Matrix Langevin Models",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-07-concentrated-matrix-langevin-models/07-concentrated-matrix-langevin-models.ipynb"
+        },
+        {
+          "title": "Chapter 08: High-Dimensional Asymptotics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-08-high-dimensional-asymptotics/08-high-dimensional-asymptotics.ipynb"
+        },
+        {
+          "title": "Chapter 09: Procrustes Methods and Shape Analysis",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-09-procrustes-methods-and-shape-analysis/09-procrustes-methods-and-shape-analysis.ipynb"
+        },
+        {
+          "title": "Chapter 10: Density Estimation on Special Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-10-density-estimation-on-special-manifolds/10-density-estimation-on-special-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 11: Orthogonal Association",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/chapter-11-orthogonal-association/11-orthogonal-association.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "optimal-transport-old-and-new",
+      "courseDir": "Optimal-Transport-Old-and-New",
+      "title": "Optimal Transport: Old and New",
+      "descriptionPreview": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "optimal-transport",
+        "wasserstein-geometry"
+      ],
+      "notebookCount": 70,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "directional-statistics",
+      "courseDir": "Directional-Statistics",
+      "title": "Directional Statistics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "shape-analysis",
+        "spherical-data",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "nonparametric-inference-on-manifolds-with-applications-to-shape-spaces",
+      "courseDir": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces",
+      "title": "Nonparametric Inference on Manifolds: visualization-first course",
+      "descriptionPreview": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "information-geometry-and-its-applications",
+      "courseDir": "Information-Geometry-and-Its-Applications",
+      "title": "Information Geometry and Its Applications",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "information-geometry",
+        "optimization",
+        "statistics"
+      ],
+      "notebookCount": 32,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

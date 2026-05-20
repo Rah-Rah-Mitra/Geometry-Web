@@ -1,0 +1,527 @@
+{
+  "slug": "geometry-ii",
+  "courseDir": "Geometry-II",
+  "title": "Geometry II",
+  "description": "This original standalone course follows Volume II of Marcel Berger's *Geometry II* and covers Chapters 12-20. The notebooks are designed to teach without requiring the PDF open.",
+  "descriptionPreview": "This original standalone course follows Volume II of Marcel Berger's *Geometry II* and covers Chapters 12-20. The notebooks are designed to teach without requiring the PDF open.",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "hyperbolic-geometry",
+    "projective-geometry",
+    "quadrics"
+  ],
+  "notebookCount": 19,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometry-II/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometry II",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometry-II/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Polytopes; Compact Convex Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Polytopes; Compact Convex Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb"
+    },
+    {
+      "title": "Chapter 13: Quadratic Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-13-quadratic-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-13-quadratic-forms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Quadratic Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb"
+    },
+    {
+      "title": "Chapter 14: Projective Quadrics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-14-projective-quadrics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-14-projective-quadrics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Projective Quadrics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb"
+    },
+    {
+      "title": "Chapter 15: Affine Quadrics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-15-affine-quadrics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-15-affine-quadrics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15 - Affine Quadrics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb"
+    },
+    {
+      "title": "Chapter 16: Projective Conics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-16-projective-conics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-16-projective-conics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Projective Conics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb"
+    },
+    {
+      "title": "Chapter 17: Euclidean Conics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-17-euclidean-conics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-17-euclidean-conics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17: Euclidean Conics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb"
+    },
+    {
+      "title": "Chapter 18: The Sphere for Its Own Sake",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18: The Sphere for Its Own Sake",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb"
+    },
+    {
+      "title": "Chapter 19: Elliptic and Hyperbolic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19: Elliptic and Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 20: The Space of Spheres",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20: The Space of Spheres",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometry II",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometry-II/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 12: Polytopes; Compact Convex Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Quadratic Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-13-quadratic-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-13-quadratic-forms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Projective Quadrics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-14-projective-quadrics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-14-projective-quadrics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Affine Quadrics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-15-affine-quadrics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-15-affine-quadrics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Projective Conics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-16-projective-conics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-16-projective-conics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: Euclidean Conics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-17-euclidean-conics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-17-euclidean-conics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: The Sphere for Its Own Sake",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Elliptic and Hyperbolic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: The Space of Spheres",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-20-the-space-of-spheres/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 12: Polytopes; Compact Convex Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-12-polytopes-compact-convex-sets/12-polytopes-compact-convex-sets.ipynb"
+        },
+        {
+          "title": "Chapter 13: Quadratic Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-13-quadratic-forms/13-quadratic-forms.ipynb"
+        },
+        {
+          "title": "Chapter 14: Projective Quadrics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-14-projective-quadrics/14-projective-quadrics.ipynb"
+        },
+        {
+          "title": "Chapter 15 - Affine Quadrics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-15-affine-quadrics/15-affine-quadrics.ipynb"
+        },
+        {
+          "title": "Chapter 16: Projective Conics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-16-projective-conics/16-projective-conics.ipynb"
+        },
+        {
+          "title": "Chapter 17: Euclidean Conics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-17-euclidean-conics/17-euclidean-conics.ipynb"
+        },
+        {
+          "title": "Chapter 18: The Sphere for Its Own Sake",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-18-the-sphere-for-its-own-sake/18-the-sphere-for-its-own-sake.ipynb"
+        },
+        {
+          "title": "Chapter 19: Elliptic and Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-19-elliptic-and-hyperbolic-geometry/19-elliptic-and-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 20: The Space of Spheres",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-II/chapter-20-the-space-of-spheres/20-the-space-of-spheres.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

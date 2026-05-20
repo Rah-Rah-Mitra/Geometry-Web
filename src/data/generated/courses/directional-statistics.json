@@ -1,0 +1,934 @@
+{
+  "slug": "directional-statistics",
+  "courseDir": "Directional-Statistics",
+  "title": "Directional Statistics",
+  "description": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is not reproduced in the notebooks.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+  "track": "geometry-data-statistics-ml",
+  "trackTitle": "Geometry for data, statistics, and machine learning",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "ml_geometry",
+  "runtimeTitle": "ML Geometry",
+  "runtimeDescription": "Geometry for data, statistics, optimal transport, and machine learning.",
+  "runtimeRequirements": "requirements/ml-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "shape-analysis",
+    "spherical-data",
+    "statistics"
+  ],
+  "notebookCount": 41,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Directional-Statistics/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Directional Statistics",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Directional-Statistics/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb"
+    },
+    {
+      "title": "Part I: Circular Statistics",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Circular Data",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Circular Data",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb"
+    },
+    {
+      "title": "Chapter 02: Summary Statistics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Summary Statistics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb"
+    },
+    {
+      "title": "Chapter 03: Basic Concepts and Models",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Basic Concepts and Models",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb"
+    },
+    {
+      "title": "Chapter 04: Fundamental Theorems and Distribution Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Fundamental Theorems and Distribution Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb"
+    },
+    {
+      "title": "Chapter 05: Point Estimation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Point Estimation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb"
+    },
+    {
+      "title": "Chapter 06: Tests of Uniformity and Goodness-of-Fit",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Tests of Uniformity and Goodness-of-Fit",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb"
+    },
+    {
+      "title": "Chapter 07: Tests on von Mises Distributions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Tests on von Mises Distributions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb"
+    },
+    {
+      "title": "Chapter 08: Non-parametric Methods",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Non-parametric Methods",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb"
+    },
+    {
+      "title": "Part II: Spherical Statistics",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Distributions on Spheres",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Distributions on Spheres",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb"
+    },
+    {
+      "title": "Chapter 10: Inference on Spheres",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Inference on Spheres",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb"
+    },
+    {
+      "title": "Chapter 11: Correlation and Regression",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Correlation and Regression",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb"
+    },
+    {
+      "title": "Chapter 12: Modern Methodology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Modern Methodology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb"
+    },
+    {
+      "title": "Part III: General Sample Spaces and Shape",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: General Sample Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: General Sample Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 14: Shape Analysis",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Shape Analysis",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb"
+    },
+    {
+      "title": "Part IV: Computational Appendices",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Directional-Statistics/part-04-appendices/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/00-part-index.ipynb"
+    },
+    {
+      "title": "Appendix 01: Special Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 01: Special Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb"
+    },
+    {
+      "title": "Appendix 02: Circular Tables and Charts",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 02: Circular Tables And Charts",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb"
+    },
+    {
+      "title": "Appendix 03: Spherical Tables",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 03: Spherical Tables",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb"
+    },
+    {
+      "title": "Appendix 04: Notation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 04: Notation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Directional Statistics",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Directional-Statistics/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part I: Circular Statistics",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Spherical Statistics",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: General Sample Spaces and Shape",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: Computational Appendices",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Directional-Statistics/part-04-appendices/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Circular Data",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Summary Statistics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Basic Concepts and Models",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Fundamental Theorems and Distribution Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Point Estimation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Tests of Uniformity and Goodness-of-Fit",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Tests on von Mises Distributions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Non-parametric Methods",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Distributions on Spheres",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Inference on Spheres",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Correlation and Regression",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Modern Methodology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: General Sample Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Shape Analysis",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 01: Special Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 02: Circular Tables and Charts",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 03: Spherical Tables",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 04: Notation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-04-notation/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Circular Data",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-01-circular-data/01-circular-data.ipynb"
+        },
+        {
+          "title": "Chapter 02: Summary Statistics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-02-summary-statistics/02-summary-statistics.ipynb"
+        },
+        {
+          "title": "Chapter 03: Basic Concepts and Models",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-03-basic-concepts-and-models/03-basic-concepts-and-models.ipynb"
+        },
+        {
+          "title": "Chapter 04: Fundamental Theorems and Distribution Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-04-fundamental-theorems-and-distribution-theory/04-fundamental-theorems-and-distribution-theory.ipynb"
+        },
+        {
+          "title": "Chapter 05: Point Estimation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-05-point-estimation/05-point-estimation.ipynb"
+        },
+        {
+          "title": "Chapter 06: Tests of Uniformity and Goodness-of-Fit",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-06-tests-of-uniformity-and-goodness-of-fit/06-tests-of-uniformity-and-goodness-of-fit.ipynb"
+        },
+        {
+          "title": "Chapter 07: Tests on von Mises Distributions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-07-tests-on-von-mises-distributions/07-tests-on-von-mises-distributions.ipynb"
+        },
+        {
+          "title": "Chapter 08: Non-parametric Methods",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-01-circular-statistics/chapter-08-non-parametric-methods/08-non-parametric-methods.ipynb"
+        },
+        {
+          "title": "Chapter 09: Distributions on Spheres",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-09-distributions-on-spheres/09-distributions-on-spheres.ipynb"
+        },
+        {
+          "title": "Chapter 10: Inference on Spheres",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-10-inference-on-spheres/10-inference-on-spheres.ipynb"
+        },
+        {
+          "title": "Chapter 11: Correlation and Regression",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-11-correlation-and-regression/11-correlation-and-regression.ipynb"
+        },
+        {
+          "title": "Chapter 12: Modern Methodology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-02-spherical-statistics/chapter-12-modern-methodology/12-modern-methodology.ipynb"
+        },
+        {
+          "title": "Chapter 13: General Sample Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-13-general-sample-spaces/13-general-sample-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 14: Shape Analysis",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-03-general-sample-spaces-and-shape/chapter-14-shape-analysis/14-shape-analysis.ipynb"
+        },
+        {
+          "title": "Appendix 01: Special Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-01-special-functions/appendix-01-special-functions.ipynb"
+        },
+        {
+          "title": "Appendix 02: Circular Tables And Charts",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-02-circular-tables-and-charts/appendix-02-circular-tables-and-charts.ipynb"
+        },
+        {
+          "title": "Appendix 03: Spherical Tables",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-03-spherical-tables/appendix-03-spherical-tables.ipynb"
+        },
+        {
+          "title": "Appendix 04: Notation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/part-04-appendices/appendix-04-notation/appendix-04-notation.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "optimal-transport-old-and-new",
+      "courseDir": "Optimal-Transport-Old-and-New",
+      "title": "Optimal Transport: Old and New",
+      "descriptionPreview": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "optimal-transport",
+        "wasserstein-geometry"
+      ],
+      "notebookCount": 70,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "nonparametric-inference-on-manifolds-with-applications-to-shape-spaces",
+      "courseDir": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces",
+      "title": "Nonparametric Inference on Manifolds: visualization-first course",
+      "descriptionPreview": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "information-geometry-and-its-applications",
+      "courseDir": "Information-Geometry-and-Its-Applications",
+      "title": "Information Geometry and Its Applications",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "information-geometry",
+        "optimization",
+        "statistics"
+      ],
+      "notebookCount": 32,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "statistics-on-special-manifolds",
+      "courseDir": "Statistics-on-Special-Manifolds",
+      "title": "Statistics on Special Manifolds",
+      "descriptionPreview": "",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "slug": "computational-geometry-algorithms-and-applications",
+  "courseDir": "Computational-Geometry-Algorithms-and-Applications",
+  "title": "Computational Geometry Algorithms and Applications",
+  "description": "This original visualization-first course follows the 16-chapter structure of the third edition. Generated artifacts live under `artifacts/chapter-XX`.",
+  "descriptionPreview": "This original visualization-first course follows the 16-chapter structure of the third edition. Generated artifacts live under `artifacts/chapter-XX`.",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "graphics",
+  "runtimeTitle": "Graphics",
+  "runtimeDescription": "Classic stack plus mesh, vision, media, and 3D visualization packages.",
+  "runtimeRequirements": "requirements/graphics.txt",
+  "estimatedHours": null,
+  "tags": [
+    "algorithms",
+    "computational-geometry"
+  ],
+  "notebookCount": 33,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Computational Geometry Algorithms and Applications",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Computational Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb"
+    },
+    {
+      "title": "01 - Computational Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 02: Line Segment Intersection",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb"
+    },
+    {
+      "title": "02 - Line Segment Intersection",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb"
+    },
+    {
+      "title": "Chapter 03: Polygon Triangulation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb"
+    },
+    {
+      "title": "03 - Polygon Triangulation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb"
+    },
+    {
+      "title": "Chapter 04: Linear Programming",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb"
+    },
+    {
+      "title": "04 - Linear Programming",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb"
+    },
+    {
+      "title": "Chapter 05: Orthogonal Range Searching",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb"
+    },
+    {
+      "title": "05 - Orthogonal Range Searching",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb"
+    },
+    {
+      "title": "Chapter 06: Point Location",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb"
+    },
+    {
+      "title": "06 - Point Location",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb"
+    },
+    {
+      "title": "Chapter 07: Voronoi Diagrams",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb"
+    },
+    {
+      "title": "07 - Voronoi Diagrams",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb"
+    },
+    {
+      "title": "Chapter 08: Arrangements and Duality",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb"
+    },
+    {
+      "title": "08 - Arrangements and Duality",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb"
+    },
+    {
+      "title": "Chapter 09: Delaunay Triangulations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb"
+    },
+    {
+      "title": "09 - Delaunay Triangulations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb"
+    },
+    {
+      "title": "Chapter 10: More Geometric Data Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb"
+    },
+    {
+      "title": "10 - More Geometric Data Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb"
+    },
+    {
+      "title": "Chapter 11: Convex Hulls",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb"
+    },
+    {
+      "title": "11 - Convex Hulls",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb"
+    },
+    {
+      "title": "Chapter 12: Binary Space Partitions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb"
+    },
+    {
+      "title": "12 - Binary Space Partitions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb"
+    },
+    {
+      "title": "Chapter 13: Robot Motion Planning",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb"
+    },
+    {
+      "title": "13 - Robot Motion Planning",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb"
+    },
+    {
+      "title": "Chapter 14: Quadtrees",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb"
+    },
+    {
+      "title": "14 - Quadtrees",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb"
+    },
+    {
+      "title": "Chapter 15: Visibility Graphs",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb"
+    },
+    {
+      "title": "15 - Visibility Graphs",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb"
+    },
+    {
+      "title": "Chapter 16: Simplex Range Searching",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb"
+    },
+    {
+      "title": "16 - Simplex Range Searching",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Computational Geometry Algorithms and Applications",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Computational Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Line Segment Intersection",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Polygon Triangulation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Linear Programming",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Orthogonal Range Searching",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Point Location",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Voronoi Diagrams",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Arrangements and Duality",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Delaunay Triangulations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: More Geometric Data Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Convex Hulls",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Binary Space Partitions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Robot Motion Planning",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Quadtrees",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Visibility Graphs",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Simplex Range Searching",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "01 - Computational Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-01-computational-geometry/01-computational-geometry.ipynb"
+        },
+        {
+          "title": "02 - Line Segment Intersection",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-02-line-segment-intersection/02-line-segment-intersection.ipynb"
+        },
+        {
+          "title": "03 - Polygon Triangulation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-03-polygon-triangulation/03-polygon-triangulation.ipynb"
+        },
+        {
+          "title": "04 - Linear Programming",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-04-linear-programming/04-linear-programming.ipynb"
+        },
+        {
+          "title": "05 - Orthogonal Range Searching",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-05-orthogonal-range-searching/05-orthogonal-range-searching.ipynb"
+        },
+        {
+          "title": "06 - Point Location",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-06-point-location/06-point-location.ipynb"
+        },
+        {
+          "title": "07 - Voronoi Diagrams",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-07-voronoi-diagrams/07-voronoi-diagrams.ipynb"
+        },
+        {
+          "title": "08 - Arrangements and Duality",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-08-arrangements-and-duality/08-arrangements-and-duality.ipynb"
+        },
+        {
+          "title": "09 - Delaunay Triangulations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-09-delaunay-triangulations/09-delaunay-triangulations.ipynb"
+        },
+        {
+          "title": "10 - More Geometric Data Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-10-more-geometric-data-structures/10-more-geometric-data-structures.ipynb"
+        },
+        {
+          "title": "11 - Convex Hulls",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-11-convex-hulls/11-convex-hulls.ipynb"
+        },
+        {
+          "title": "12 - Binary Space Partitions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-12-binary-space-partitions/12-binary-space-partitions.ipynb"
+        },
+        {
+          "title": "13 - Robot Motion Planning",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-13-robot-motion-planning/13-robot-motion-planning.ipynb"
+        },
+        {
+          "title": "14 - Quadtrees",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-14-quadtrees/14-quadtrees.ipynb"
+        },
+        {
+          "title": "15 - Visibility Graphs",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-15-visibility-graphs/15-visibility-graphs.ipynb"
+        },
+        {
+          "title": "16 - Simplex Range Searching",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Geometry-Algorithms-and-Applications/chapter-16-simplex-range-searching/16-simplex-range-searching.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "multiple-view-geometry-in-computer-vision",
+      "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+      "title": "Multiple View Geometry in Computer Vision",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "cameras",
+        "projective-geometry",
+        "vision"
+      ],
+      "notebookCount": 65,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-algebra-for-computer-science",
+      "courseDir": "Geometric-Algebra-for-Computer-Science",
+      "title": "Geometric Algebra for Computer Science",
+      "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "linear-algebra"
+      ],
+      "notebookCount": 61,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "fundamentals-of-computer-graphics",
+      "courseDir": "Fundamentals-of-Computer-Graphics",
+      "title": "Fundamentals of Computer Graphics",
+      "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics",
+        "ray-tracing",
+        "visualization"
+      ],
+      "notebookCount": 47,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "modern-robotics",
+      "courseDir": "Modern-Robotics",
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "robotics",
+      "runtimeTitle": "Robotics",
+      "estimatedHours": null,
+      "tags": [
+        "kinematics",
+        "lie-groups",
+        "robotics"
+      ],
+      "notebookCount": 40,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

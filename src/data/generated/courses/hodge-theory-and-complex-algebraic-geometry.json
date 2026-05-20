@@ -1,0 +1,1304 @@
+{
+  "slug": "hodge-theory-and-complex-algebraic-geometry",
+  "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+  "title": "Hodge Theory and Complex Algebraic Geometry",
+  "description": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "algebraic_geometry",
+  "runtimeTitle": "Algebraic Geometry",
+  "runtimeDescription": "Symbolic and computational algebraic geometry notebooks.",
+  "runtimeRequirements": "requirements/algebraic-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "algebraic-geometry",
+    "complex-geometry",
+    "hodge-theory"
+  ],
+  "notebookCount": 62,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Volume I: Foundations on compact Kahler manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb"
+    },
+    {
+      "title": "Orientation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb"
+    },
+    {
+      "title": "0. Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb"
+    },
+    {
+      "title": "0. Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb"
+    },
+    {
+      "title": "Preliminaries",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb"
+    },
+    {
+      "title": "1. Holomorphic Functions of Many Variables",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb"
+    },
+    {
+      "title": "1. Holomorphic Functions of Many Variables",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb"
+    },
+    {
+      "title": "2. Complex Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "2. Complex Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb"
+    },
+    {
+      "title": "3. Kahler Metrics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb"
+    },
+    {
+      "title": "3. Kahler Metrics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb"
+    },
+    {
+      "title": "4. Sheaves and Cohomology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb"
+    },
+    {
+      "title": "4. Sheaves and Cohomology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb"
+    },
+    {
+      "title": "The Hodge Decomposition",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb"
+    },
+    {
+      "title": "5. Harmonic Forms and Cohomology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb"
+    },
+    {
+      "title": "5. Harmonic Forms and Cohomology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb"
+    },
+    {
+      "title": "6. The Case of Kahler Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "6. The Case of Kahler Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb"
+    },
+    {
+      "title": "7. Hodge Structures and Polarisations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb"
+    },
+    {
+      "title": "7. Hodge Structures and Polarisations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb"
+    },
+    {
+      "title": "8. Holomorphic de Rham Complexes and Spectral Sequences",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb"
+    },
+    {
+      "title": "8. Holomorphic de Rham Complexes and Spectral Sequences",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb"
+    },
+    {
+      "title": "Variations of Hodge Structure",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb"
+    },
+    {
+      "title": "9. Families and Deformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb"
+    },
+    {
+      "title": "9. Families and Deformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb"
+    },
+    {
+      "title": "10. Variations of Hodge Structure",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb"
+    },
+    {
+      "title": "10. Variations of Hodge Structure",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb"
+    },
+    {
+      "title": "Cycles and Cycle Classes",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb"
+    },
+    {
+      "title": "11. Hodge Classes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb"
+    },
+    {
+      "title": "11. Hodge Classes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb"
+    },
+    {
+      "title": "12. Deligne-Beilinson Cohomology and the Abel-Jacobi Map",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb"
+    },
+    {
+      "title": "12. Deligne-Beilinson Cohomology and the Abel-Jacobi Map",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb"
+    },
+    {
+      "title": "Volume II: Topology, variations, and algebraic cycles",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb"
+    },
+    {
+      "title": "Orientation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb"
+    },
+    {
+      "title": "0. Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb"
+    },
+    {
+      "title": "0. Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb"
+    },
+    {
+      "title": "The Topology of Algebraic Varieties",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb"
+    },
+    {
+      "title": "1. The Lefschetz Theorem on Hyperplane Sections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb"
+    },
+    {
+      "title": "1. The Lefschetz Theorem on Hyperplane Sections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb"
+    },
+    {
+      "title": "2. Lefschetz Pencils",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb"
+    },
+    {
+      "title": "2. Lefschetz Pencils",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb"
+    },
+    {
+      "title": "3. Monodromy",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb"
+    },
+    {
+      "title": "3. Monodromy",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb"
+    },
+    {
+      "title": "4. The Leray Spectral Sequence",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb"
+    },
+    {
+      "title": "4. The Leray Spectral Sequence",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb"
+    },
+    {
+      "title": "Variations of Hodge Structure",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb"
+    },
+    {
+      "title": "5. Transversality and Applications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb"
+    },
+    {
+      "title": "5. Transversality and Applications",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb"
+    },
+    {
+      "title": "6. Hodge Filtration of Hypersurfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb"
+    },
+    {
+      "title": "6. Hodge Filtration of Hypersurfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb"
+    },
+    {
+      "title": "7. Normal Functions and Infinitesimal Invariants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb"
+    },
+    {
+      "title": "7. Normal Functions and Infinitesimal Invariants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb"
+    },
+    {
+      "title": "8. Nori's Work",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb"
+    },
+    {
+      "title": "8. Nori's Work",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb"
+    },
+    {
+      "title": "Algebraic Cycles",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb"
+    },
+    {
+      "title": "9. Chow Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb"
+    },
+    {
+      "title": "9. Chow Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb"
+    },
+    {
+      "title": "10. Mumford's Theorem and its Generalisations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb"
+    },
+    {
+      "title": "10. Mumford's Theorem and its Generalisations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb"
+    },
+    {
+      "title": "11. The Bloch Conjecture and its Generalisations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb"
+    },
+    {
+      "title": "11. The Bloch Conjecture and its Generalisations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Hodge Theory and Complex Algebraic Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Volume I: Foundations on compact Kahler manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/00-volume-index.ipynb"
+        },
+        {
+          "title": "0. Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-introduction.ipynb"
+        },
+        {
+          "title": "1. Holomorphic Functions of Many Variables",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/01-holomorphic-functions-of-many-variables.ipynb"
+        },
+        {
+          "title": "2. Complex Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/02-complex-manifolds.ipynb"
+        },
+        {
+          "title": "3. Kahler Metrics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/03-kahler-metrics.ipynb"
+        },
+        {
+          "title": "4. Sheaves and Cohomology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/04-sheaves-and-cohomology.ipynb"
+        },
+        {
+          "title": "5. Harmonic Forms and Cohomology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/05-harmonic-forms-and-cohomology.ipynb"
+        },
+        {
+          "title": "6. The Case of Kahler Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/06-the-case-of-kahler-manifolds.ipynb"
+        },
+        {
+          "title": "7. Hodge Structures and Polarisations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/07-hodge-structures-and-polarisations.ipynb"
+        },
+        {
+          "title": "8. Holomorphic de Rham Complexes and Spectral Sequences",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/08-holomorphic-de-rham-complexes-and-spectral-sequences.ipynb"
+        },
+        {
+          "title": "9. Families and Deformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/09-families-and-deformations.ipynb"
+        },
+        {
+          "title": "10. Variations of Hodge Structure",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/10-variations-of-hodge-structure.ipynb"
+        },
+        {
+          "title": "11. Hodge Classes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/11-hodge-classes.ipynb"
+        },
+        {
+          "title": "12. Deligne-Beilinson Cohomology and the Abel-Jacobi Map",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/12-deligne-beilinson-cohomology-and-the-abel-jacobi-map.ipynb"
+        },
+        {
+          "title": "Volume II: Topology, variations, and algebraic cycles",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/00-volume-index.ipynb"
+        },
+        {
+          "title": "0. Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-introduction.ipynb"
+        },
+        {
+          "title": "1. The Lefschetz Theorem on Hyperplane Sections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/01-the-lefschetz-theorem-on-hyperplane-sections.ipynb"
+        },
+        {
+          "title": "2. Lefschetz Pencils",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/02-lefschetz-pencils.ipynb"
+        },
+        {
+          "title": "3. Monodromy",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/03-monodromy.ipynb"
+        },
+        {
+          "title": "4. The Leray Spectral Sequence",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/04-the-leray-spectral-sequence.ipynb"
+        },
+        {
+          "title": "5. Transversality and Applications",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/05-transversality-and-applications.ipynb"
+        },
+        {
+          "title": "6. Hodge Filtration of Hypersurfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/06-hodge-filtration-of-hypersurfaces.ipynb"
+        },
+        {
+          "title": "7. Normal Functions and Infinitesimal Invariants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/07-normal-functions-and-infinitesimal-invariants.ipynb"
+        },
+        {
+          "title": "8. Nori's Work",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/08-noris-work.ipynb"
+        },
+        {
+          "title": "9. Chow Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/09-chow-groups.ipynb"
+        },
+        {
+          "title": "10. Mumford's Theorem and its Generalisations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/10-mumfords-theorem-and-its-generalisations.ipynb"
+        },
+        {
+          "title": "11. The Bloch Conjecture and its Generalisations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/11-the-bloch-conjecture-and-its-generalisations.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Orientation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/00-part-index.ipynb"
+        },
+        {
+          "title": "Preliminaries",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/00-part-index.ipynb"
+        },
+        {
+          "title": "The Hodge Decomposition",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/00-part-index.ipynb"
+        },
+        {
+          "title": "Variations of Hodge Structure",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/00-part-index.ipynb"
+        },
+        {
+          "title": "Cycles and Cycle Classes",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/00-part-index.ipynb"
+        },
+        {
+          "title": "Orientation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/00-part-index.ipynb"
+        },
+        {
+          "title": "The Topology of Algebraic Varieties",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/00-part-index.ipynb"
+        },
+        {
+          "title": "Variations of Hodge Structure",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/00-part-index.ipynb"
+        },
+        {
+          "title": "Algebraic Cycles",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "0. Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-00-orientation/chapter-00-introduction/00-index.ipynb"
+        },
+        {
+          "title": "1. Holomorphic Functions of Many Variables",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-01-holomorphic-functions-of-many-variables/00-index.ipynb"
+        },
+        {
+          "title": "2. Complex Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-02-complex-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "3. Kahler Metrics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-03-kahler-metrics/00-index.ipynb"
+        },
+        {
+          "title": "4. Sheaves and Cohomology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-01-preliminaries/chapter-04-sheaves-and-cohomology/00-index.ipynb"
+        },
+        {
+          "title": "5. Harmonic Forms and Cohomology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-05-harmonic-forms-and-cohomology/00-index.ipynb"
+        },
+        {
+          "title": "6. The Case of Kahler Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-06-the-case-of-kahler-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "7. Hodge Structures and Polarisations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-07-hodge-structures-and-polarisations/00-index.ipynb"
+        },
+        {
+          "title": "8. Holomorphic de Rham Complexes and Spectral Sequences",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-02-hodge-decomposition/chapter-08-holomorphic-de-rham-complexes-and-spectral-sequences/00-index.ipynb"
+        },
+        {
+          "title": "9. Families and Deformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-09-families-and-deformations/00-index.ipynb"
+        },
+        {
+          "title": "10. Variations of Hodge Structure",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-03-variations-of-hodge-structure/chapter-10-variations-of-hodge-structure/00-index.ipynb"
+        },
+        {
+          "title": "11. Hodge Classes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-11-hodge-classes/00-index.ipynb"
+        },
+        {
+          "title": "12. Deligne-Beilinson Cohomology and the Abel-Jacobi Map",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-01-foundations/part-04-cycles-and-cycle-classes/chapter-12-deligne-beilinson-cohomology-and-the-abel-jacobi-map/00-index.ipynb"
+        },
+        {
+          "title": "0. Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-00-orientation/chapter-00-introduction/00-index.ipynb"
+        },
+        {
+          "title": "1. The Lefschetz Theorem on Hyperplane Sections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-01-the-lefschetz-theorem-on-hyperplane-sections/00-index.ipynb"
+        },
+        {
+          "title": "2. Lefschetz Pencils",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-02-lefschetz-pencils/00-index.ipynb"
+        },
+        {
+          "title": "3. Monodromy",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-03-monodromy/00-index.ipynb"
+        },
+        {
+          "title": "4. The Leray Spectral Sequence",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-01-topology-of-algebraic-varieties/chapter-04-the-leray-spectral-sequence/00-index.ipynb"
+        },
+        {
+          "title": "5. Transversality and Applications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-05-transversality-and-applications/00-index.ipynb"
+        },
+        {
+          "title": "6. Hodge Filtration of Hypersurfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-06-hodge-filtration-of-hypersurfaces/00-index.ipynb"
+        },
+        {
+          "title": "7. Normal Functions and Infinitesimal Invariants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-07-normal-functions-and-infinitesimal-invariants/00-index.ipynb"
+        },
+        {
+          "title": "8. Nori's Work",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-02-variations-of-hodge-structure/chapter-08-noris-work/00-index.ipynb"
+        },
+        {
+          "title": "9. Chow Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-09-chow-groups/00-index.ipynb"
+        },
+        {
+          "title": "10. Mumford's Theorem and its Generalisations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-10-mumfords-theorem-and-its-generalisations/00-index.ipynb"
+        },
+        {
+          "title": "11. The Bloch Conjecture and its Generalisations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/volume-02-applications/part-03-algebraic-cycles/chapter-11-the-bloch-conjecture-and-its-generalisations/00-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "convex-analysis",
+      "courseDir": "Convex-Analysis",
+      "title": "Convex Analysis",
+      "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-symplectic-geometry",
+      "courseDir": "Lectures-on-Symplectic-Geometry",
+      "title": "Lectures on Symplectic Geometry",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "moment-maps",
+        "symplectic-geometry"
+      ],
+      "notebookCount": 72,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-group-theory-an-introduction",
+      "courseDir": "Geometric-Group-Theory-An-Introduction",
+      "title": "Geometric Group Theory: An Introduction",
+      "descriptionPreview": "This is an original executable notebook course built from the local Clara Loeh PDF as a source map, not as copied text. The notebooks teach geometric group theory through generated Cayley graphs, quasi-isometry experime...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 26,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

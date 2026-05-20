@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "algebraic_geometry",
+    "title": "Algebraic Geometry",
+    "description": "Symbolic and computational algebraic geometry notebooks.",
+    "requirements": "requirements/algebraic-geometry.txt",
+    "jupyterliteDefault": false,
+    "packages": [
+      "sympy",
+      "scipy",
+      "networkx",
+      "plotly"
+    ],
+    "courseCount": 8
+  },
+  {
+    "slug": "classic",
+    "title": "Classic",
+    "description": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+    "requirements": "requirements/classic.txt",
+    "jupyterliteDefault": true,
+    "packages": [
+      "ipykernel",
+      "ipywidgets",
+      "numpy",
+      "scipy",
+      "sympy",
+      "pandas",
+      "matplotlib",
+      "plotly",
+      "networkx",
+      "pillow",
+      "scikit-image",
+      "scikit-learn",
+      "statsmodels"
+    ],
+    "courseCount": 13
+  },
+  {
+    "slug": "full",
+    "title": "Full",
+    "description": "The broad local lab stack from the root requirements file.",
+    "requirements": "requirements/full.txt",
+    "jupyterliteDefault": false,
+    "packages": [],
+    "courseCount": 0
+  },
+  {
+    "slug": "graphics",
+    "title": "Graphics",
+    "description": "Classic stack plus mesh, vision, media, and 3D visualization packages.",
+    "requirements": "requirements/graphics.txt",
+    "jupyterliteDefault": false,
+    "packages": [
+      "trimesh",
+      "opencv-python-headless",
+      "pyvista[jupyter]",
+      "jupyter-server-proxy",
+      "imageio",
+      "imageio-ffmpeg"
+    ],
+    "courseCount": 6
+  },
+  {
+    "slug": "ml_geometry",
+    "title": "ML Geometry",
+    "description": "Geometry for data, statistics, optimal transport, and machine learning.",
+    "requirements": "requirements/ml-geometry.txt",
+    "jupyterliteDefault": false,
+    "packages": [
+      "torch",
+      "torchvision",
+      "geomloss",
+      "POT",
+      "pyriemann",
+      "geomstats"
+    ],
+    "courseCount": 8
+  },
+  {
+    "slug": "robotics",
+    "title": "Robotics",
+    "description": "Robotics notebooks with rigid-motion helpers, visualizations, and numerical checks.",
+    "requirements": "requirements/robotics.txt",
+    "jupyterliteDefault": false,
+    "packages": [
+      "trimesh",
+      "pyvista[jupyter]",
+      "opencv-python-headless"
+    ],
+    "courseCount": 2
+  },
+  {
+    "slug": "topology",
+    "title": "Topology",
+    "description": "Classic stack plus computational topology and shape libraries.",
+    "requirements": "requirements/topology.txt",
+    "jupyterliteDefault": false,
+    "packages": [
+      "gudhi",
+      "ripser",
+      "persim",
+      "shapely"
+    ],
+    "courseCount": 28
+  }
+]

@@ -1,0 +1,671 @@
+{
+  "slug": "geometry-i",
+  "courseDir": "Geometry-I",
+  "title": "Geometry I - Standalone Visualization-First Notebook Course",
+  "description": "This course is an original executable notebook edition of Marcel Berger's *Geometry I*. The source PDF remains local and is used only for chapter orientation. The notebooks teach with fresh prose, equations, code, generated diagrams, computational checks, and artifacts.",
+  "descriptionPreview": "This course is an original executable notebook edition of Marcel Berger's *Geometry I*. The source PDF remains local and is used only for chapter orientation. The notebooks teach with fresh prose, equations, code, gener...",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "affine-geometry",
+    "convexity",
+    "projective-geometry"
+  ],
+  "notebookCount": 27,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometry-I/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometry I - Standalone Visualization-First Notebook Course",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometry-I/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 0: Notation and background",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-00-notation-and-background/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-00-notation-and-background/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 0: Notation and background",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb"
+    },
+    {
+      "title": "Chapter 1: Group actions: examples and applications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Group actions: examples and applications",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb"
+    },
+    {
+      "title": "Chapter 2: Affine spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-02-affine-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-02-affine-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Affine spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 3: Barycenters; the universal space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Barycenters; the universal space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb"
+    },
+    {
+      "title": "Chapter 4: Projective spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-04-projective-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-04-projective-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Projective spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 5: Affine-projective relationship: applications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Affine-projective relationship: applications",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb"
+    },
+    {
+      "title": "Chapter 6: Projective lines, cross-ratios, homographies",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Projective lines, cross-ratios, homographies",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb"
+    },
+    {
+      "title": "Chapter 7: Complexifications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-07-complexifications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-07-complexifications/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Complexifications",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-07-complexifications/07-complexifications.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/07-complexifications.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/07-complexifications.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-07-complexifications/07-complexifications.ipynb"
+    },
+    {
+      "title": "Chapter 8: Euclidean vector spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Euclidean vector spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 9: Euclidean affine spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Euclidean affine spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 10: Triangles, spheres and circles",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Triangles, spheres and circles",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb"
+    },
+    {
+      "title": "Chapter 11: Convex sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/chapter-11-convex-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-11-convex-sets/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Convex Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb"
+    },
+    {
+      "title": "Introduction: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-I/front-matter/introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/front-matter/introduction/00-index.ipynb"
+    },
+    {
+      "title": "Introduction: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-I/front-matter/introduction/introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/front-matter/introduction/introduction.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometry I - Standalone Visualization-First Notebook Course",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometry-I/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 0: Notation and background",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-00-notation-and-background/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-00-notation-and-background/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Group actions: examples and applications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-01-group-actions-examples-and-applications/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Affine spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-02-affine-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-02-affine-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Barycenters; the universal space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-03-barycenters-the-universal-space/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Projective spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-04-projective-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-04-projective-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Affine-projective relationship: applications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-05-affine-projective-relationship-applications/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Projective lines, cross-ratios, homographies",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Complexifications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-07-complexifications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-07-complexifications/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Euclidean vector spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-08-euclidean-vector-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Euclidean affine spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-09-euclidean-affine-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Triangles, spheres and circles",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-10-triangles-spheres-and-circles/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Convex sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/chapter-11-convex-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-11-convex-sets/00-index.ipynb"
+        },
+        {
+          "title": "Introduction: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-I/front-matter/introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/front-matter/introduction/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 0: Notation and background",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-00-notation-and-background/00-notation-and-background.ipynb"
+        },
+        {
+          "title": "Chapter 1: Group actions: examples and applications",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-01-group-actions-examples-and-applications/01-group-actions-examples-and-applications.ipynb"
+        },
+        {
+          "title": "Chapter 2: Affine spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-02-affine-spaces/02-affine-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 3: Barycenters; the universal space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-03-barycenters-the-universal-space/03-barycenters-the-universal-space.ipynb"
+        },
+        {
+          "title": "Chapter 4: Projective spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-04-projective-spaces/04-projective-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 5: Affine-projective relationship: applications",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-05-affine-projective-relationship-applications/05-affine-projective-relationship-applications.ipynb"
+        },
+        {
+          "title": "Chapter 6: Projective lines, cross-ratios, homographies",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-06-projective-lines-cross-ratios-homographies/06-projective-lines-cross-ratios-homographies.ipynb"
+        },
+        {
+          "title": "Chapter 7: Complexifications",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-07-complexifications/07-complexifications.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/07-complexifications.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-07-complexifications/07-complexifications.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-07-complexifications/07-complexifications.ipynb"
+        },
+        {
+          "title": "Chapter 8: Euclidean vector spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-08-euclidean-vector-spaces/08-euclidean-vector-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 9: Euclidean affine spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-09-euclidean-affine-spaces/09-euclidean-affine-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 10: Triangles, spheres and circles",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-10-triangles-spheres-and-circles/10-triangles-spheres-and-circles.ipynb"
+        },
+        {
+          "title": "Chapter 11: Convex Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/chapter-11-convex-sets/11-convex-sets.ipynb"
+        },
+        {
+          "title": "Introduction: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-I/front-matter/introduction/introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-I/front-matter/introduction/introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-I/front-matter/introduction/introduction.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

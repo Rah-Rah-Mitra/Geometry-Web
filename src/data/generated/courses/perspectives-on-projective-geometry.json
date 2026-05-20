@@ -1,0 +1,1233 @@
+{
+  "slug": "perspectives-on-projective-geometry",
+  "courseDir": "Perspectives-on-Projective-Geometry",
+  "title": "Perspectives on Projective Geometry",
+  "description": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+  "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "projective-geometry"
+  ],
+  "notebookCount": 58,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Perspectives on Projective Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Pappos's Theorem: Nine Proofs and Three Variations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Pappos's Theorem: Nine Proofs and Three Variations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb"
+    },
+    {
+      "title": "Part 1: Projective Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Projective Planes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Projective Planes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb"
+    },
+    {
+      "title": "Chapter 3: Homogeneous Coordinates",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Homogeneous Coordinates",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb"
+    },
+    {
+      "title": "Chapter 4: Lines and Cross-Ratios",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Lines and Cross-Ratios",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb"
+    },
+    {
+      "title": "Chapter 5: Calculating with Points on Lines",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Calculating with Points on Lines",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb"
+    },
+    {
+      "title": "Chapter 6: Determinants",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Determinants",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb"
+    },
+    {
+      "title": "Chapter 7: More on Bracket Algebra",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: More on Bracket Algebra",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb"
+    },
+    {
+      "title": "Part 2: Working and Playing with Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Quadrilateral Sets and Liftings",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Quadrilateral Sets and Liftings",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb"
+    },
+    {
+      "title": "Chapter 9: Conics and Their Duals",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Conics and Their Duals",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb"
+    },
+    {
+      "title": "Chapter 10: Conics and Perspectivity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Conics and Perspectivity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb"
+    },
+    {
+      "title": "Chapter 11: Calculating with Conics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Calculating with Conics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb"
+    },
+    {
+      "title": "Chapter 12: Projective d-space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Projective d-space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb"
+    },
+    {
+      "title": "Chapter 13: Diagram Techniques",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Diagram Techniques",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb"
+    },
+    {
+      "title": "Chapter 14: Working with Diagrams",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Working With Diagrams",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb"
+    },
+    {
+      "title": "Chapter 15: Configurations, Theorems, and Bracket Expressions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: Configurations, Theorems, and Bracket Expressions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb"
+    },
+    {
+      "title": "Part 3: Measurements",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Complex Numbers: A Primer",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Complex Numbers: A Primer",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb"
+    },
+    {
+      "title": "Chapter 17: The Complex Projective Line",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17: The Complex Projective Line",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb"
+    },
+    {
+      "title": "Chapter 18: Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18: Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 19: Euclidean Structures from a Projective Perspective",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19: Euclidean Structures from a Projective Perspective",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb"
+    },
+    {
+      "title": "Chapter 20: Cayley-Klein Geometries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20: Cayley-Klein Geometries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb"
+    },
+    {
+      "title": "Chapter 21: Measurements and Transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 21: Measurements and Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb"
+    },
+    {
+      "title": "Chapter 22: Cayley-Klein Geometries at Work",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 22: Cayley-Klein Geometries at Work",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb"
+    },
+    {
+      "title": "Chapter 23: Circles and Cycles",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 23: Circles and Cycles",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb"
+    },
+    {
+      "title": "Chapter 24: Non-Euclidean Geometry: A Historical Interlude",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 24: Non-Euclidean Geometry: A Historical Interlude",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb"
+    },
+    {
+      "title": "Chapter 25: Hyperbolic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 25: Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 26: Selected Topics in Hyperbolic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 26: Selected Topics in Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 27: What We Did Not Touch",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 27: What We Did Not Touch",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Perspectives on Projective Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Pappos's Theorem: Nine Proofs and Three Variations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Projective Planes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Homogeneous Coordinates",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Lines and Cross-Ratios",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Calculating with Points on Lines",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Determinants",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: More on Bracket Algebra",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Quadrilateral Sets and Liftings",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Conics and Their Duals",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Conics and Perspectivity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Calculating with Conics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Projective d-space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Diagram Techniques",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Working with Diagrams",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Configurations, Theorems, and Bracket Expressions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Complex Numbers: A Primer",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: The Complex Projective Line",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Euclidean Structures from a Projective Perspective",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: Cayley-Klein Geometries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: Measurements and Transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Cayley-Klein Geometries at Work",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 23: Circles and Cycles",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 24: Non-Euclidean Geometry: A Historical Interlude",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 25: Hyperbolic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 26: Selected Topics in Hyperbolic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 27: What We Did Not Touch",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Pappos's Theorem: Nine Proofs and Three Variations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/chapter-01-pappos-theorem-nine-proofs-and-three-variations/01-pappos-theorem-nine-proofs-and-three-variations.ipynb"
+        },
+        {
+          "title": "Chapter 2: Projective Planes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-02-projective-planes/02-projective-planes.ipynb"
+        },
+        {
+          "title": "Chapter 3: Homogeneous Coordinates",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-03-homogeneous-coordinates/03-homogeneous-coordinates.ipynb"
+        },
+        {
+          "title": "Chapter 4: Lines and Cross-Ratios",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-04-lines-and-cross-ratios/04-lines-and-cross-ratios.ipynb"
+        },
+        {
+          "title": "Chapter 5: Calculating with Points on Lines",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-05-calculating-with-points-on-lines/05-calculating-with-points-on-lines.ipynb"
+        },
+        {
+          "title": "Chapter 6: Determinants",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-06-determinants/06-determinants.ipynb"
+        },
+        {
+          "title": "Chapter 7: More on Bracket Algebra",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/chapter-07-more-on-bracket-algebra/07-more-on-bracket-algebra.ipynb"
+        },
+        {
+          "title": "Chapter 8: Quadrilateral Sets and Liftings",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-08-quadrilateral-sets-and-liftings/08-quadrilateral-sets-and-liftings.ipynb"
+        },
+        {
+          "title": "Chapter 9: Conics and Their Duals",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-09-conics-and-their-duals/09-conics-and-their-duals.ipynb"
+        },
+        {
+          "title": "Chapter 10: Conics and Perspectivity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-10-conics-and-perspectivity/10-conics-and-perspectivity.ipynb"
+        },
+        {
+          "title": "Chapter 11: Calculating with Conics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-11-calculating-with-conics/11-calculating-with-conics.ipynb"
+        },
+        {
+          "title": "Chapter 12: Projective d-space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-12-projective-d-space/12-projective-d-space.ipynb"
+        },
+        {
+          "title": "Chapter 13: Diagram Techniques",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-13-diagram-techniques/13-diagram-techniques.ipynb"
+        },
+        {
+          "title": "Chapter 14: Working With Diagrams",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-14-working-with-diagrams/14-working-with-diagrams.ipynb"
+        },
+        {
+          "title": "Chapter 15: Configurations, Theorems, and Bracket Expressions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/chapter-15-configurations-theorems-and-bracket-expressions/15-configurations-theorems-and-bracket-expressions.ipynb"
+        },
+        {
+          "title": "Chapter 16: Complex Numbers: A Primer",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-16-complex-numbers-a-primer/16-complex-numbers-a-primer.ipynb"
+        },
+        {
+          "title": "Chapter 17: The Complex Projective Line",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-17-the-complex-projective-line/17-the-complex-projective-line.ipynb"
+        },
+        {
+          "title": "Chapter 18: Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-18-euclidean-geometry/18-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 19: Euclidean Structures from a Projective Perspective",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-19-euclidean-structures-from-a-projective-perspective/19-euclidean-structures-from-a-projective-perspective.ipynb"
+        },
+        {
+          "title": "Chapter 20: Cayley-Klein Geometries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-20-cayley-klein-geometries/20-cayley-klein-geometries.ipynb"
+        },
+        {
+          "title": "Chapter 21: Measurements and Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-21-measurements-and-transformations/21-measurements-and-transformations.ipynb"
+        },
+        {
+          "title": "Chapter 22: Cayley-Klein Geometries at Work",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-22-cayley-klein-geometries-at-work/22-cayley-klein-geometries-at-work.ipynb"
+        },
+        {
+          "title": "Chapter 23: Circles and Cycles",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-23-circles-and-cycles/23-circles-and-cycles.ipynb"
+        },
+        {
+          "title": "Chapter 24: Non-Euclidean Geometry: A Historical Interlude",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-24-non-euclidean-geometry-a-historical-interlude/24-non-euclidean-geometry-a-historical-interlude.ipynb"
+        },
+        {
+          "title": "Chapter 25: Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-25-hyperbolic-geometry/25-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 26: Selected Topics in Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-26-selected-topics-in-hyperbolic-geometry/26-selected-topics-in-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 27: What We Did Not Touch",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/chapter-27-what-we-did-not-touch/27-what-we-did-not-touch.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part 1: Projective Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-01-projective-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 2: Working and Playing with Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-02-working-and-playing-with-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 3: Measurements",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/part-03-measurements/00-part-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "ideals-varieties-and-algorithms-an-introduction-to-computational-algebraic-geometry-and-commutative-algebra",
+      "courseDir": "Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra",
+      "title": "Ideals, Varieties, and Algorithms",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive HTML artifacts, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

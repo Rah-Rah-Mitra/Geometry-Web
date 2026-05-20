@@ -1,0 +1,1754 @@
+{
+  "slug": "convex-analysis",
+  "courseDir": "Convex-Analysis",
+  "title": "Convex Analysis",
+  "description": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figures.",
+  "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "algebraic_geometry",
+  "runtimeTitle": "Algebraic Geometry",
+  "runtimeDescription": "Symbolic and computational algebraic geometry notebooks.",
+  "runtimeRequirements": "requirements/algebraic-geometry.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 87,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Convex-Analysis/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Convex Analysis",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Convex-Analysis/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb"
+    },
+    {
+      "title": "Part 1: Basic Concepts",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 1: Affine Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb"
+    },
+    {
+      "title": "Section 1: Affine Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb"
+    },
+    {
+      "title": "Section 2: Convex Sets and Cones",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb"
+    },
+    {
+      "title": "Section 2: Convex Sets and Cones",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb"
+    },
+    {
+      "title": "Section 3: The Algebra of Convex Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb"
+    },
+    {
+      "title": "Section 3: The Algebra of Convex Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb"
+    },
+    {
+      "title": "Section 4: Convex Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 4: Convex Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb"
+    },
+    {
+      "title": "Section 5: Functional Operations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb"
+    },
+    {
+      "title": "Section 5: Functional Operations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb"
+    },
+    {
+      "title": "Part 2: Topological Properties",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-02-topological-properties/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 6: Relative Interiors of Convex Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb"
+    },
+    {
+      "title": "Section 6: Relative Interiors of Convex Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb"
+    },
+    {
+      "title": "Section 7: Closures of Convex Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 7: Closures of Convex Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb"
+    },
+    {
+      "title": "Section 8: Recession Cones and Unboundedness",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb"
+    },
+    {
+      "title": "Section 8: Recession Cones and Unboundedness",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb"
+    },
+    {
+      "title": "Section 9: Some Closedness Criteria",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb"
+    },
+    {
+      "title": "Section 9: Some Closedness Criteria",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb"
+    },
+    {
+      "title": "Section 10: Continuity of Convex Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 10: Continuity of Convex Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb"
+    },
+    {
+      "title": "Part 3: Duality Correspondences",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 11: Separation Theorems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb"
+    },
+    {
+      "title": "Section 11: Separation Theorems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb"
+    },
+    {
+      "title": "Section 12: Conjugates of Convex Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 12: Conjugates of Convex Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb"
+    },
+    {
+      "title": "Section 13: Support Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 13: Support Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb"
+    },
+    {
+      "title": "Section 14: Polars of Convex Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb"
+    },
+    {
+      "title": "Section 14: Polars of Convex Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb"
+    },
+    {
+      "title": "Section 15: Polars of Convex Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 15: Polars of Convex Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb"
+    },
+    {
+      "title": "Section 16: Dual Operations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb"
+    },
+    {
+      "title": "Section 16: Dual Operations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb"
+    },
+    {
+      "title": "Part 4: Representation and Inequalities",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 17: Caratheodory's Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Section 17: Caratheodory's Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb"
+    },
+    {
+      "title": "Section 18: Extreme Points and Faces of Convex Sets",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb"
+    },
+    {
+      "title": "Section 18: Extreme Points and Faces of Convex Sets",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb"
+    },
+    {
+      "title": "Section 19: Polyhedral Convex Sets and Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 19: Polyhedral Convex Sets and Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb"
+    },
+    {
+      "title": "Section 20: Some Applications of Polyhedral Convexity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb"
+    },
+    {
+      "title": "Section 20: Some Applications of Polyhedral Convexity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb"
+    },
+    {
+      "title": "Section 21: Helly's Theorem and Systems of Inequalities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb"
+    },
+    {
+      "title": "Section 21: Helly's Theorem and Systems of Inequalities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb"
+    },
+    {
+      "title": "Section 22: Linear Inequalities",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb"
+    },
+    {
+      "title": "Section 22: Linear Inequalities",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb"
+    },
+    {
+      "title": "Part 5: Differential Theory",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-05-differential-theory/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 23: Directional Derivatives and Subgradients",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb"
+    },
+    {
+      "title": "Section 23: Directional Derivatives and Subgradients",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb"
+    },
+    {
+      "title": "Section 24: Differential Continuity and Monotonicity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb"
+    },
+    {
+      "title": "Section 24: Differential Continuity and Monotonicity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb"
+    },
+    {
+      "title": "Section 25: Differentiability of Convex Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 25: Differentiability of Convex Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb"
+    },
+    {
+      "title": "Section 26: The Legendre Transformation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb"
+    },
+    {
+      "title": "Section 26: The Legendre Transformation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb"
+    },
+    {
+      "title": "Part 6: Constrained Extremum Problems",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 27: The Minimum of a Convex Function",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb"
+    },
+    {
+      "title": "Section 27: The Minimum of a Convex Function",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb"
+    },
+    {
+      "title": "Section 28: Ordinary Convex Programs and Lagrange Multipliers",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb"
+    },
+    {
+      "title": "Section 28: Ordinary Convex Programs and Lagrange Multipliers",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb"
+    },
+    {
+      "title": "Section 29: Bifunctions and Generalized Convex Programs",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb"
+    },
+    {
+      "title": "Section 29: Bifunctions and Generalized Convex Programs",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb"
+    },
+    {
+      "title": "Section 30: Adjoint Bifunctions and Dual Programs",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb"
+    },
+    {
+      "title": "Section 30: Adjoint Bifunctions and Dual Programs",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb"
+    },
+    {
+      "title": "Section 31: Fenchel's Duality Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Section 31: Fenchel's Duality Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb"
+    },
+    {
+      "title": "Section 32: The Maximum of a Convex Function",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb"
+    },
+    {
+      "title": "Section 32: The Maximum of a Convex Function",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb"
+    },
+    {
+      "title": "Part 7: Saddle-Functions and Minimax Theory",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 33: Saddle-Functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 33: Saddle-Functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb"
+    },
+    {
+      "title": "Section 34: Closures and Equivalence Classes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb"
+    },
+    {
+      "title": "Section 34: Closures and Equivalence Classes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb"
+    },
+    {
+      "title": "Section 35: Continuity and Differentiability of Saddle-functions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb"
+    },
+    {
+      "title": "Section 35: Continuity and Differentiability of Saddle-functions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb"
+    },
+    {
+      "title": "Section 36: Minimax Problems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb"
+    },
+    {
+      "title": "Section 36: Minimax Problems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb"
+    },
+    {
+      "title": "Section 37: Conjugate Saddle-functions and Minimax Theorems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb"
+    },
+    {
+      "title": "Section 37: Conjugate Saddle-functions and Minimax Theorems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb"
+    },
+    {
+      "title": "Part 8: Convex Algebra",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb"
+    },
+    {
+      "title": "Section 38: The Algebra of Bifunctions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb"
+    },
+    {
+      "title": "Section 38: The Algebra of Bifunctions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb"
+    },
+    {
+      "title": "Section 39: Convex Processes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb"
+    },
+    {
+      "title": "Section 39: Convex Processes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Convex Analysis",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Convex-Analysis/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part 1: Basic Concepts",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 2: Topological Properties",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-02-topological-properties/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 3: Duality Correspondences",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 4: Representation and Inequalities",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 5: Differential Theory",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-05-differential-theory/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 6: Constrained Extremum Problems",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 7: Saddle-Functions and Minimax Theory",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 8: Convex Algebra",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Section 1: Affine Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/00-index.ipynb"
+        },
+        {
+          "title": "Section 2: Convex Sets and Cones",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/00-index.ipynb"
+        },
+        {
+          "title": "Section 3: The Algebra of Convex Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/00-index.ipynb"
+        },
+        {
+          "title": "Section 4: Convex Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 5: Functional Operations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/00-index.ipynb"
+        },
+        {
+          "title": "Section 6: Relative Interiors of Convex Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/00-index.ipynb"
+        },
+        {
+          "title": "Section 7: Closures of Convex Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 8: Recession Cones and Unboundedness",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/00-index.ipynb"
+        },
+        {
+          "title": "Section 9: Some Closedness Criteria",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/00-index.ipynb"
+        },
+        {
+          "title": "Section 10: Continuity of Convex Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 11: Separation Theorems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/00-index.ipynb"
+        },
+        {
+          "title": "Section 12: Conjugates of Convex Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 13: Support Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 14: Polars of Convex Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/00-index.ipynb"
+        },
+        {
+          "title": "Section 15: Polars of Convex Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 16: Dual Operations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/00-index.ipynb"
+        },
+        {
+          "title": "Section 17: Caratheodory's Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Section 18: Extreme Points and Faces of Convex Sets",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/00-index.ipynb"
+        },
+        {
+          "title": "Section 19: Polyhedral Convex Sets and Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 20: Some Applications of Polyhedral Convexity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/00-index.ipynb"
+        },
+        {
+          "title": "Section 21: Helly's Theorem and Systems of Inequalities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/00-index.ipynb"
+        },
+        {
+          "title": "Section 22: Linear Inequalities",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/00-index.ipynb"
+        },
+        {
+          "title": "Section 23: Directional Derivatives and Subgradients",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/00-index.ipynb"
+        },
+        {
+          "title": "Section 24: Differential Continuity and Monotonicity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/00-index.ipynb"
+        },
+        {
+          "title": "Section 25: Differentiability of Convex Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 26: The Legendre Transformation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/00-index.ipynb"
+        },
+        {
+          "title": "Section 27: The Minimum of a Convex Function",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/00-index.ipynb"
+        },
+        {
+          "title": "Section 28: Ordinary Convex Programs and Lagrange Multipliers",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/00-index.ipynb"
+        },
+        {
+          "title": "Section 29: Bifunctions and Generalized Convex Programs",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/00-index.ipynb"
+        },
+        {
+          "title": "Section 30: Adjoint Bifunctions and Dual Programs",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/00-index.ipynb"
+        },
+        {
+          "title": "Section 31: Fenchel's Duality Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Section 32: The Maximum of a Convex Function",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/00-index.ipynb"
+        },
+        {
+          "title": "Section 33: Saddle-Functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 34: Closures and Equivalence Classes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/00-index.ipynb"
+        },
+        {
+          "title": "Section 35: Continuity and Differentiability of Saddle-functions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/00-index.ipynb"
+        },
+        {
+          "title": "Section 36: Minimax Problems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/00-index.ipynb"
+        },
+        {
+          "title": "Section 37: Conjugate Saddle-functions and Minimax Theorems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/00-index.ipynb"
+        },
+        {
+          "title": "Section 38: The Algebra of Bifunctions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/00-index.ipynb"
+        },
+        {
+          "title": "Section 39: Convex Processes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Section 1: Affine Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-01-affine-sets/01-affine-sets.ipynb"
+        },
+        {
+          "title": "Section 2: Convex Sets and Cones",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-02-convex-sets-and-cones/02-convex-sets-and-cones.ipynb"
+        },
+        {
+          "title": "Section 3: The Algebra of Convex Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-03-algebra-of-convex-sets/03-algebra-of-convex-sets.ipynb"
+        },
+        {
+          "title": "Section 4: Convex Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-04-convex-functions/04-convex-functions.ipynb"
+        },
+        {
+          "title": "Section 5: Functional Operations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-01-basic-concepts/section-05-functional-operations/05-functional-operations.ipynb"
+        },
+        {
+          "title": "Section 6: Relative Interiors of Convex Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-06-relative-interiors-of-convex-sets/06-relative-interiors-of-convex-sets.ipynb"
+        },
+        {
+          "title": "Section 7: Closures of Convex Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-07-closures-of-convex-functions/07-closures-of-convex-functions.ipynb"
+        },
+        {
+          "title": "Section 8: Recession Cones and Unboundedness",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-08-recession-cones-and-unboundedness/08-recession-cones-and-unboundedness.ipynb"
+        },
+        {
+          "title": "Section 9: Some Closedness Criteria",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-09-some-closedness-criteria/09-some-closedness-criteria.ipynb"
+        },
+        {
+          "title": "Section 10: Continuity of Convex Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-02-topological-properties/section-10-continuity-of-convex-functions/10-continuity-of-convex-functions.ipynb"
+        },
+        {
+          "title": "Section 11: Separation Theorems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-11-separation-theorems/11-separation-theorems.ipynb"
+        },
+        {
+          "title": "Section 12: Conjugates of Convex Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-12-conjugates-of-convex-functions/12-conjugates-of-convex-functions.ipynb"
+        },
+        {
+          "title": "Section 13: Support Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-13-support-functions/13-support-functions.ipynb"
+        },
+        {
+          "title": "Section 14: Polars of Convex Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-14-polars-of-convex-sets/14-polars-of-convex-sets.ipynb"
+        },
+        {
+          "title": "Section 15: Polars of Convex Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-15-polars-of-convex-functions/15-polars-of-convex-functions.ipynb"
+        },
+        {
+          "title": "Section 16: Dual Operations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-03-duality-correspondences/section-16-dual-operations/16-dual-operations.ipynb"
+        },
+        {
+          "title": "Section 17: Caratheodory's Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-17-caratheodorys-theorem/17-caratheodorys-theorem.ipynb"
+        },
+        {
+          "title": "Section 18: Extreme Points and Faces of Convex Sets",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-18-extreme-points-and-faces-of-convex-sets/18-extreme-points-and-faces-of-convex-sets.ipynb"
+        },
+        {
+          "title": "Section 19: Polyhedral Convex Sets and Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-19-polyhedral-convex-sets-and-functions/19-polyhedral-convex-sets-and-functions.ipynb"
+        },
+        {
+          "title": "Section 20: Some Applications of Polyhedral Convexity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-20-applications-of-polyhedral-convexity/20-applications-of-polyhedral-convexity.ipynb"
+        },
+        {
+          "title": "Section 21: Helly's Theorem and Systems of Inequalities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-21-hellys-theorem-and-systems-of-inequalities/21-hellys-theorem-and-systems-of-inequalities.ipynb"
+        },
+        {
+          "title": "Section 22: Linear Inequalities",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-04-representation-and-inequalities/section-22-linear-inequalities/22-linear-inequalities.ipynb"
+        },
+        {
+          "title": "Section 23: Directional Derivatives and Subgradients",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-23-directional-derivatives-and-subgradients/23-directional-derivatives-and-subgradients.ipynb"
+        },
+        {
+          "title": "Section 24: Differential Continuity and Monotonicity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-24-differential-continuity-and-monotonicity/24-differential-continuity-and-monotonicity.ipynb"
+        },
+        {
+          "title": "Section 25: Differentiability of Convex Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-25-differentiability-of-convex-functions/25-differentiability-of-convex-functions.ipynb"
+        },
+        {
+          "title": "Section 26: The Legendre Transformation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-05-differential-theory/section-26-legendre-transformation/26-legendre-transformation.ipynb"
+        },
+        {
+          "title": "Section 27: The Minimum of a Convex Function",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-27-minimum-of-a-convex-function/27-minimum-of-a-convex-function.ipynb"
+        },
+        {
+          "title": "Section 28: Ordinary Convex Programs and Lagrange Multipliers",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-28-ordinary-convex-programs-and-lagrange-multipliers/28-ordinary-convex-programs-and-lagrange-multipliers.ipynb"
+        },
+        {
+          "title": "Section 29: Bifunctions and Generalized Convex Programs",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-29-bifunctions-and-generalized-convex-programs/29-bifunctions-and-generalized-convex-programs.ipynb"
+        },
+        {
+          "title": "Section 30: Adjoint Bifunctions and Dual Programs",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-30-adjoint-bifunctions-and-dual-programs/30-adjoint-bifunctions-and-dual-programs.ipynb"
+        },
+        {
+          "title": "Section 31: Fenchel's Duality Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-31-fenchels-duality-theorem/31-fenchels-duality-theorem.ipynb"
+        },
+        {
+          "title": "Section 32: The Maximum of a Convex Function",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-06-constrained-extremum-problems/section-32-maximum-of-a-convex-function/32-maximum-of-a-convex-function.ipynb"
+        },
+        {
+          "title": "Section 33: Saddle-Functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-33-saddle-functions/33-saddle-functions.ipynb"
+        },
+        {
+          "title": "Section 34: Closures and Equivalence Classes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-34-closures-and-equivalence-classes/34-closures-and-equivalence-classes.ipynb"
+        },
+        {
+          "title": "Section 35: Continuity and Differentiability of Saddle-functions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-35-continuity-and-differentiability-of-saddle-functions/35-continuity-and-differentiability-of-saddle-functions.ipynb"
+        },
+        {
+          "title": "Section 36: Minimax Problems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-36-minimax-problems/36-minimax-problems.ipynb"
+        },
+        {
+          "title": "Section 37: Conjugate Saddle-functions and Minimax Theorems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-07-saddle-functions-and-minimax-theory/section-37-conjugate-saddle-functions-and-minimax-theorems/37-conjugate-saddle-functions-and-minimax-theorems.ipynb"
+        },
+        {
+          "title": "Section 38: The Algebra of Bifunctions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-38-algebra-of-bifunctions/38-algebra-of-bifunctions.ipynb"
+        },
+        {
+          "title": "Section 39: Convex Processes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/part-08-convex-algebra/section-39-convex-processes/39-convex-processes.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "lectures-on-symplectic-geometry",
+      "courseDir": "Lectures-on-Symplectic-Geometry",
+      "title": "Lectures on Symplectic Geometry",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "moment-maps",
+        "symplectic-geometry"
+      ],
+      "notebookCount": 72,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "hodge-theory-and-complex-algebraic-geometry",
+      "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry",
+        "complex-geometry",
+        "hodge-theory"
+      ],
+      "notebookCount": 62,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-group-theory-an-introduction",
+      "courseDir": "Geometric-Group-Theory-An-Introduction",
+      "title": "Geometric Group Theory: An Introduction",
+      "descriptionPreview": "This is an original executable notebook course built from the local Clara Loeh PDF as a source map, not as copied text. The notebooks teach geometric group theory through generated Cayley graphs, quasi-isometry experime...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 26,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Group-Theory-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

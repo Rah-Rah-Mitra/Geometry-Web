@@ -1,0 +1,656 @@
+{
+  "slug": "elementary-differential-geometry-barrett-oneill",
+  "courseDir": "Elementary-Differential-Geometry-Barrett-ONeill",
+  "title": "Elementary Differential Geometry: Barrett O'Neill",
+  "description": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is not reproduced in the notebooks.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 26,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Elementary Differential Geometry: Barrett O'Neill",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb"
+    },
+    {
+      "title": "Part 0: Orientation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb"
+    },
+    {
+      "title": "Introduction: How to Use This Visualization Course",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb"
+    },
+    {
+      "title": "Introduction: How to Use This Visualization Course",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb"
+    },
+    {
+      "title": "Part I: Foundations",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Calculus on Euclidean Space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Calculus on Euclidean Space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb"
+    },
+    {
+      "title": "Chapter 02: Frame Fields",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Frame Fields",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb"
+    },
+    {
+      "title": "Chapter 03: Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Part II: Surfaces in R3",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Calculus on a Surface",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Calculus on a Surface",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb"
+    },
+    {
+      "title": "Chapter 05: Shape Operators",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Shape Operators",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb"
+    },
+    {
+      "title": "Chapter 06: Geometry of Surfaces in R3",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Geometry of Surfaces in R3",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb"
+    },
+    {
+      "title": "Part III: Intrinsic and Global Geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Riemannian Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Riemannian Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 08: Global Structure of Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Global Structure of Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb"
+    },
+    {
+      "title": "Part IV: Computer Appendix",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Computer Formulas in Python",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Computer Formulas in Python",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Elementary Differential Geometry: Barrett O'Neill",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part 0: Orientation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/00-part-index.ipynb"
+        },
+        {
+          "title": "Part I: Foundations",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Surfaces in R3",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Intrinsic and Global Geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: Computer Appendix",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Introduction: How to Use This Visualization Course",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-how-to-use-this-course.ipynb"
+        },
+        {
+          "title": "Chapter 01: Calculus on Euclidean Space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/01-calculus-on-euclidean-space.ipynb"
+        },
+        {
+          "title": "Chapter 02: Frame Fields",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/02-frame-fields.ipynb"
+        },
+        {
+          "title": "Chapter 03: Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/03-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 04: Calculus on a Surface",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/04-calculus-on-a-surface.ipynb"
+        },
+        {
+          "title": "Chapter 05: Shape Operators",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/05-shape-operators.ipynb"
+        },
+        {
+          "title": "Chapter 06: Geometry of Surfaces in R3",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/06-geometry-of-surfaces-in-r3.ipynb"
+        },
+        {
+          "title": "Chapter 07: Riemannian Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/07-riemannian-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 08: Global Structure of Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/08-global-structure-of-surfaces.ipynb"
+        },
+        {
+          "title": "Appendix A: Computer Formulas in Python",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/appendix-a-computer-formulas.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Introduction: How to Use This Visualization Course",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-00-orientation/introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 01: Calculus on Euclidean Space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-01-calculus-on-euclidean-space/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Frame Fields",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-02-frame-fields/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-01-foundations/chapter-03-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Calculus on a Surface",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-04-calculus-on-a-surface/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Shape Operators",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-05-shape-operators/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Geometry of Surfaces in R3",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-02-surfaces-in-r3/chapter-06-geometry-of-surfaces-in-r3/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Riemannian Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-07-riemannian-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Global Structure of Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-03-intrinsic-and-global-geometry/chapter-08-global-structure-of-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A: Computer Formulas in Python",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Elementary-Differential-Geometry-Barrett-ONeill/part-04-computer-appendix/appendix-a-computer-formulas/00-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

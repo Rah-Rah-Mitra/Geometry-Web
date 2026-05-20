@@ -1,0 +1,569 @@
+{
+  "slug": "the-four-pillars-of-geometry",
+  "courseDir": "The-Four-Pillars-of-Geometry",
+  "title": "The Four Pillars of Geometry",
+  "description": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+  "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": 12,
+  "tags": [
+    "euclidean",
+    "linear-algebra",
+    "projective-geometry"
+  ],
+  "notebookCount": 21,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "The Four Pillars of Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Part 1: Euclidean construction and axioms",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Straightedge and compass",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Straightedge and compass",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb"
+    },
+    {
+      "title": "Chapter 2: Euclid's approach to geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Euclid's approach to geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb"
+    },
+    {
+      "title": "Part 2: Linear algebra",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Coordinates",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Coordinates",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb"
+    },
+    {
+      "title": "Chapter 4: Vectors and Euclidean spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Vectors and Euclidean spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb"
+    },
+    {
+      "title": "Part 3: Projective geometry",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Perspective",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Perspective",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb"
+    },
+    {
+      "title": "Chapter 6: Projective planes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Projective planes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb"
+    },
+    {
+      "title": "Part 4: Transformation groups",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb"
+    },
+    {
+      "title": "Chapter 8: Non-Euclidean geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Non-Euclidean geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "The Four Pillars of Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part 1: Euclidean construction and axioms",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 2: Linear algebra",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 3: Projective geometry",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/00-part-index.ipynb"
+        },
+        {
+          "title": "Part 4: Transformation groups",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Straightedge and compass",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Euclid's approach to geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Coordinates",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Vectors and Euclidean spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Perspective",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Projective planes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Non-Euclidean geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Straightedge and compass",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-01-straightedge-and-compass/straightedge-and-compass.ipynb"
+        },
+        {
+          "title": "Chapter 2: Euclid's approach to geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-01-euclidean-construction-and-axioms/chapter-02-euclids-approach-to-geometry/euclids-approach-to-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 3: Coordinates",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-03-coordinates/coordinates.ipynb"
+        },
+        {
+          "title": "Chapter 4: Vectors and Euclidean spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-02-linear-algebra/chapter-04-vectors-and-euclidean-spaces/vectors-and-euclidean-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 5: Perspective",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-05-perspective/perspective.ipynb"
+        },
+        {
+          "title": "Chapter 6: Projective planes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-03-projective-geometry/chapter-06-projective-planes/projective-planes.ipynb"
+        },
+        {
+          "title": "Chapter 7: Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-07-transformations/transformations.ipynb"
+        },
+        {
+          "title": "Chapter 8: Non-Euclidean geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/The-Four-Pillars-of-Geometry/part-04-transformation-groups/chapter-08-non-euclidean-geometry/non-euclidean-geometry.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

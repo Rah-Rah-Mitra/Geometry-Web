@@ -1,0 +1,1138 @@
+{
+  "slug": "introduction-to-smooth-manifolds",
+  "courseDir": "Introduction-to-Smooth-Manifolds",
+  "title": "Introduction to Smooth Manifolds",
+  "description": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "differential-geometry",
+    "manifolds"
+  ],
+  "notebookCount": 53,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Introduction to Smooth Manifolds",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Review of Topology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Review of Topology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb"
+    },
+    {
+      "title": "Appendix B: Review of Linear Algebra",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: Review of Linear Algebra",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb"
+    },
+    {
+      "title": "Appendix C: Review of Calculus",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb"
+    },
+    {
+      "title": "Appendix C: Review of Calculus",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb"
+    },
+    {
+      "title": "Appendix D: Review of Differential Equations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb"
+    },
+    {
+      "title": "Appendix D: Review of Differential Equations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb"
+    },
+    {
+      "title": "Chapter 1: Smooth Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Smooth Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 2: Smooth Maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Smooth Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb"
+    },
+    {
+      "title": "Chapter 3: Tangent Vectors",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Tangent Vectors",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb"
+    },
+    {
+      "title": "Chapter 4: Submersions, Immersions, and Embeddings",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Submersions, Immersions, and Embeddings",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb"
+    },
+    {
+      "title": "Chapter 5: Submanifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Submanifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb"
+    },
+    {
+      "title": "Chapter 6: Sard's Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Sard's Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 7: Lie Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Lie Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb"
+    },
+    {
+      "title": "Chapter 8: Vector Fields",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Vector Fields",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb"
+    },
+    {
+      "title": "Chapter 9: Integral Curves and Flows",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Integral Curves and Flows",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb"
+    },
+    {
+      "title": "Chapter 10: Vector Bundles",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Vector Bundles",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Cotangent Bundle",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Cotangent Bundle",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb"
+    },
+    {
+      "title": "Chapter 12: Tensors",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Tensors",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb"
+    },
+    {
+      "title": "Chapter 13: Riemannian Metrics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Riemannian Metrics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb"
+    },
+    {
+      "title": "Chapter 14: Differential Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Differential Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb"
+    },
+    {
+      "title": "Chapter 15: Orientations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: Orientations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb"
+    },
+    {
+      "title": "Chapter 16: Integration on Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Integration on Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 17: De Rham Cohomology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17 - De Rham Cohomology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb"
+    },
+    {
+      "title": "Chapter 18: The de Rham Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18 - The de Rham Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 19: Distributions and Foliations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19 - Distributions and Foliations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb"
+    },
+    {
+      "title": "Chapter 20: The Exponential Map",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20 - The Exponential Map",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb"
+    },
+    {
+      "title": "Chapter 21: Quotient Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 21: Quotient Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 22: Symplectic Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 22: Symplectic Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Introduction to Smooth Manifolds",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Review of Topology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: Review of Linear Algebra",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/00-index.ipynb"
+        },
+        {
+          "title": "Appendix C: Review of Calculus",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/00-index.ipynb"
+        },
+        {
+          "title": "Appendix D: Review of Differential Equations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Smooth Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Smooth Maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Tangent Vectors",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Submersions, Immersions, and Embeddings",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Submanifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Sard's Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Lie Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Vector Fields",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Integral Curves and Flows",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Vector Bundles",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Cotangent Bundle",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Tensors",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Riemannian Metrics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Differential Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Orientations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Integration on Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: De Rham Cohomology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: The de Rham Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Distributions and Foliations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: The Exponential Map",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: Quotient Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Symplectic Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Review of Topology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-a-review-of-topology/appendix-a-review-of-topology.ipynb"
+        },
+        {
+          "title": "Appendix B: Review of Linear Algebra",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-b-review-of-linear-algebra/appendix-b-review-of-linear-algebra.ipynb"
+        },
+        {
+          "title": "Appendix C: Review of Calculus",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-c-review-of-calculus/appendix-c-review-of-calculus.ipynb"
+        },
+        {
+          "title": "Appendix D: Review of Differential Equations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/appendix-d-review-of-differential-equations/appendix-d-review-of-differential-equations.ipynb"
+        },
+        {
+          "title": "Chapter 1: Smooth Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-01-smooth-manifolds/01-smooth-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 2: Smooth Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-02-smooth-maps/02-smooth-maps.ipynb"
+        },
+        {
+          "title": "Chapter 3: Tangent Vectors",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-03-tangent-vectors/03-tangent-vectors.ipynb"
+        },
+        {
+          "title": "Chapter 4: Submersions, Immersions, and Embeddings",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-04-submersions-immersions-and-embeddings/04-submersions-immersions-and-embeddings.ipynb"
+        },
+        {
+          "title": "Chapter 5: Submanifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-05-submanifolds/05-submanifolds.ipynb"
+        },
+        {
+          "title": "Chapter 6: Sard's Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-06-sard-s-theorem/06-sard-s-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 7: Lie Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-07-lie-groups/07-lie-groups.ipynb"
+        },
+        {
+          "title": "Chapter 8: Vector Fields",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-08-vector-fields/08-vector-fields.ipynb"
+        },
+        {
+          "title": "Chapter 9: Integral Curves and Flows",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-09-integral-curves-and-flows/09-integral-curves-and-flows.ipynb"
+        },
+        {
+          "title": "Chapter 10: Vector Bundles",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-10-vector-bundles/10-vector-bundles.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Cotangent Bundle",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-11-the-cotangent-bundle/11-the-cotangent-bundle.ipynb"
+        },
+        {
+          "title": "Chapter 12: Tensors",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-12-tensors/12-tensors.ipynb"
+        },
+        {
+          "title": "Chapter 13: Riemannian Metrics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-13-riemannian-metrics/13-riemannian-metrics.ipynb"
+        },
+        {
+          "title": "Chapter 14: Differential Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-14-differential-forms/14-differential-forms.ipynb"
+        },
+        {
+          "title": "Chapter 15: Orientations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-15-orientations/15-orientations.ipynb"
+        },
+        {
+          "title": "Chapter 16: Integration on Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-16-integration-on-manifolds/16-integration-on-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 17 - De Rham Cohomology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-17-de-rham-cohomology/17-de-rham-cohomology.ipynb"
+        },
+        {
+          "title": "Chapter 18 - The de Rham Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-18-the-de-rham-theorem/18-the-de-rham-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 19 - Distributions and Foliations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-19-distributions-and-foliations/19-distributions-and-foliations.ipynb"
+        },
+        {
+          "title": "Chapter 20 - The Exponential Map",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-20-the-exponential-map/20-the-exponential-map.ipynb"
+        },
+        {
+          "title": "Chapter 21: Quotient Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-21-quotient-manifolds/21-quotient-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 22: Symplectic Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/chapter-22-symplectic-manifolds/22-symplectic-manifolds.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "einstein-manifolds",
+      "courseDir": "Einstein-Manifolds",
+      "title": "Einstein Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds"
+      ],
+      "notebookCount": 39,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

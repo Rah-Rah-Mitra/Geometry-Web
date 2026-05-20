@@ -1,0 +1,563 @@
+{
+  "slug": "euclid-and-beyond",
+  "courseDir": "Euclid-and-Beyond",
+  "title": "Geometry: Euclid and Beyond",
+  "description": "This course is an original executable notebook edition of Robin Hartshorne's *Geometry: Euclid and Beyond*. It uses the local PDF only for source orientation and replaces passive reading with generated diagrams, plots, model checks, and computational labs.",
+  "descriptionPreview": "This course is an original executable notebook edition of Robin Hartshorne's *Geometry: Euclid and Beyond*. It uses the local PDF only for source orientation and replaces passive reading with generated diagrams, plots,...",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "axioms",
+    "construction",
+    "euclidean"
+  ],
+  "notebookCount": 21,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Euclid-and-Beyond/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometry: Euclid and Beyond",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Euclid-and-Beyond/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix: Brief Euclid",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb"
+    },
+    {
+      "title": "Appendix: Brief Euclid",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb"
+    },
+    {
+      "title": "Chapter 1: Euclid's Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Euclid's Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 2: Hilbert's Axioms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Hilbert's Axioms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb"
+    },
+    {
+      "title": "Chapter 3: Geometry over Fields",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Geometry over Fields",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb"
+    },
+    {
+      "title": "Chapter 4: Segment Arithmetic",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Segment Arithmetic",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb"
+    },
+    {
+      "title": "Chapter 5: Area",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-05-area/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-05-area/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Area",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-05-area/05-area.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/05-area.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/05-area.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-05-area/05-area.ipynb"
+    },
+    {
+      "title": "Chapter 6: Construction Problems and Field Extensions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Construction Problems and Field Extensions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb"
+    },
+    {
+      "title": "Chapter 7: Non-Euclidean Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Non-Euclidean Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 8: Polyhedra",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Polyhedra",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb"
+    },
+    {
+      "title": "Introduction: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Euclid-and-Beyond/introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/introduction/00-index.ipynb"
+    },
+    {
+      "title": "Introduction: Euclid as a Route Into Modern Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Euclid-and-Beyond/introduction/introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/introduction/introduction.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometry: Euclid and Beyond",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Euclid-and-Beyond/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix: Brief Euclid",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/appendix-brief-euclid/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Euclid's Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-01-euclids-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Hilbert's Axioms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Geometry over Fields",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Segment Arithmetic",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Area",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-05-area/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-05-area/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Construction Problems and Field Extensions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Non-Euclidean Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Polyhedra",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-08-polyhedra/00-index.ipynb"
+        },
+        {
+          "title": "Introduction: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Euclid-and-Beyond/introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/introduction/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix: Brief Euclid",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/appendix-brief-euclid/appendix-brief-euclid.ipynb"
+        },
+        {
+          "title": "Chapter 1: Euclid's Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-01-euclids-geometry/01-euclids-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 2: Hilbert's Axioms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-02-hilberts-axioms/02-hilberts-axioms.ipynb"
+        },
+        {
+          "title": "Chapter 3: Geometry over Fields",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-03-geometry-over-fields/03-geometry-over-fields.ipynb"
+        },
+        {
+          "title": "Chapter 4: Segment Arithmetic",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-04-segment-arithmetic/04-segment-arithmetic.ipynb"
+        },
+        {
+          "title": "Chapter 5: Area",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-05-area/05-area.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/05-area.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-05-area/05-area.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-05-area/05-area.ipynb"
+        },
+        {
+          "title": "Chapter 6: Construction Problems and Field Extensions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-06-construction-problems-and-field-extensions/06-construction-problems-and-field-extensions.ipynb"
+        },
+        {
+          "title": "Chapter 7: Non-Euclidean Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-07-non-euclidean-geometry/07-non-euclidean-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 8: Polyhedra",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/chapter-08-polyhedra/08-polyhedra.ipynb"
+        },
+        {
+          "title": "Introduction: Euclid as a Route Into Modern Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Euclid-and-Beyond/introduction/introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Euclid-and-Beyond/introduction/introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Euclid-and-Beyond/introduction/introduction.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-geometry",
+      "courseDir": "Introduction-to-Geometry",
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "euclidean",
+        "projective-geometry",
+        "topology"
+      ],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

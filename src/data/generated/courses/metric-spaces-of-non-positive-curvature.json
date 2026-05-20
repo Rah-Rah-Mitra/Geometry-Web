@@ -1,0 +1,1246 @@
+{
+  "slug": "metric-spaces-of-non-positive-curvature",
+  "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+  "title": "Metric Spaces of Non-Positive Curvature",
+  "description": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+  "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "riemannian-geometry"
+  ],
+  "notebookCount": 59,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb"
+    },
+    {
+      "title": "I.7 Appendix Metrizing Abstract Simplicial Complexes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb"
+    },
+    {
+      "title": "I.7 Appendix Metrizing Abstract Simplicial Complexes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb"
+    },
+    {
+      "title": "I.8 Appendix Combinatorial 2-Complexes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb"
+    },
+    {
+      "title": "I.8 Appendix Combinatorial 2-Complexes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb"
+    },
+    {
+      "title": "I.1 Basic Concepts",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb"
+    },
+    {
+      "title": "I.1 Basic Concepts",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb"
+    },
+    {
+      "title": "I.2 The Model Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb"
+    },
+    {
+      "title": "I.2 The Model Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb"
+    },
+    {
+      "title": "I.3 Length Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb"
+    },
+    {
+      "title": "I.3 Length Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb"
+    },
+    {
+      "title": "I.4 Normed Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb"
+    },
+    {
+      "title": "I.4 Normed Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb"
+    },
+    {
+      "title": "I.5 Some Basic Constructions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb"
+    },
+    {
+      "title": "I.5 Some Basic Constructions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb"
+    },
+    {
+      "title": "I.6 More on the Geometry of H^n",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "I.6 More on the Geometry of H^n",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "I.7 M_k-Polyhedral Complexes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb"
+    },
+    {
+      "title": "I.7 M_k-Polyhedral Complexes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb"
+    },
+    {
+      "title": "I.8 Group Actions and Quasi-Isometries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb"
+    },
+    {
+      "title": "I.8 Group Actions and Quasi-Isometries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb"
+    },
+    {
+      "title": "II.1 Appendix The Curvature of Riemannian Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb"
+    },
+    {
+      "title": "II.1 Appendix The Curvature of Riemannian Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb"
+    },
+    {
+      "title": "II.10 Appendix Spherical and Euclidean Buildings",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb"
+    },
+    {
+      "title": "II.10 Appendix Spherical and Euclidean Buildings",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb"
+    },
+    {
+      "title": "II.1 Definitions and Characterizations of CAT(k) Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb"
+    },
+    {
+      "title": "II.1 Definitions and Characterizations of CAT(k) Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb"
+    },
+    {
+      "title": "II.2 Convexity and Its Consequences",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb"
+    },
+    {
+      "title": "II.2 Convexity and Its Consequences",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb"
+    },
+    {
+      "title": "II.3 Angles, Limits, Cones and Joins",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb"
+    },
+    {
+      "title": "II.3 Angles, Limits, Cones and Joins",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb"
+    },
+    {
+      "title": "II.4 The Cartan-Hadamard Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb"
+    },
+    {
+      "title": "II.4 The Cartan-Hadamard Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb"
+    },
+    {
+      "title": "II.5 M_k-Polyhedral Complexes of Bounded Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb"
+    },
+    {
+      "title": "II.5 M_k-Polyhedral Complexes of Bounded Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb"
+    },
+    {
+      "title": "II.6 Isometries of CAT(0) Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb"
+    },
+    {
+      "title": "II.6 Isometries of CAT(0) Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb"
+    },
+    {
+      "title": "II.7 The Flat Torus Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb"
+    },
+    {
+      "title": "II.7 The Flat Torus Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb"
+    },
+    {
+      "title": "II.8 The Boundary at Infinity of a CAT(0) Space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb"
+    },
+    {
+      "title": "II.8 The Boundary at Infinity of a CAT(0) Space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb"
+    },
+    {
+      "title": "II.9 The Tits Metric and Visibility Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb"
+    },
+    {
+      "title": "II.9 The Tits Metric and Visibility Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb"
+    },
+    {
+      "title": "II.10 Symmetric Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb"
+    },
+    {
+      "title": "II.10 Symmetric Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb"
+    },
+    {
+      "title": "II.11 Gluing Constructions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb"
+    },
+    {
+      "title": "II.11 Gluing Constructions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb"
+    },
+    {
+      "title": "II.12 Simple Complexes of Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb"
+    },
+    {
+      "title": "II.12 Simple Complexes of Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb"
+    },
+    {
+      "title": "III.C Appendix Fundamental Groups and Coverings of Small Categories",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb"
+    },
+    {
+      "title": "III.C Appendix Fundamental Groups and Coverings of Small Categories",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb"
+    },
+    {
+      "title": "III.C Complexes of Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb"
+    },
+    {
+      "title": "III.C Complexes of Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb"
+    },
+    {
+      "title": "III.Gamma Non-Positive Curvature and Group Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb"
+    },
+    {
+      "title": "III.Gamma Non-Positive Curvature and Group Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb"
+    },
+    {
+      "title": "III.H delta-Hyperbolic Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb"
+    },
+    {
+      "title": "III.H delta-Hyperbolic Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb"
+    },
+    {
+      "title": "III.Q Groupoids of Local Isometries",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb"
+    },
+    {
+      "title": "III.Q Groupoids of Local Isometries",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Metric Spaces of Non-Positive Curvature",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "I.7 Appendix Metrizing Abstract Simplicial Complexes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/00-index.ipynb"
+        },
+        {
+          "title": "I.8 Appendix Combinatorial 2-Complexes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/00-index.ipynb"
+        },
+        {
+          "title": "I.1 Basic Concepts",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/00-index.ipynb"
+        },
+        {
+          "title": "I.2 The Model Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/00-index.ipynb"
+        },
+        {
+          "title": "I.3 Length Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/00-index.ipynb"
+        },
+        {
+          "title": "I.4 Normed Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/00-index.ipynb"
+        },
+        {
+          "title": "I.5 Some Basic Constructions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/00-index.ipynb"
+        },
+        {
+          "title": "I.6 More on the Geometry of H^n",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "I.7 M_k-Polyhedral Complexes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/00-index.ipynb"
+        },
+        {
+          "title": "I.8 Group Actions and Quasi-Isometries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/00-index.ipynb"
+        },
+        {
+          "title": "II.1 Appendix The Curvature of Riemannian Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/00-index.ipynb"
+        },
+        {
+          "title": "II.10 Appendix Spherical and Euclidean Buildings",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/00-index.ipynb"
+        },
+        {
+          "title": "II.1 Definitions and Characterizations of CAT(k) Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/00-index.ipynb"
+        },
+        {
+          "title": "II.2 Convexity and Its Consequences",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/00-index.ipynb"
+        },
+        {
+          "title": "II.3 Angles, Limits, Cones and Joins",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/00-index.ipynb"
+        },
+        {
+          "title": "II.4 The Cartan-Hadamard Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/00-index.ipynb"
+        },
+        {
+          "title": "II.5 M_k-Polyhedral Complexes of Bounded Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/00-index.ipynb"
+        },
+        {
+          "title": "II.6 Isometries of CAT(0) Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/00-index.ipynb"
+        },
+        {
+          "title": "II.7 The Flat Torus Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/00-index.ipynb"
+        },
+        {
+          "title": "II.8 The Boundary at Infinity of a CAT(0) Space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/00-index.ipynb"
+        },
+        {
+          "title": "II.9 The Tits Metric and Visibility Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/00-index.ipynb"
+        },
+        {
+          "title": "II.10 Symmetric Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/00-index.ipynb"
+        },
+        {
+          "title": "II.11 Gluing Constructions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/00-index.ipynb"
+        },
+        {
+          "title": "II.12 Simple Complexes of Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/00-index.ipynb"
+        },
+        {
+          "title": "III.C Appendix Fundamental Groups and Coverings of Small Categories",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/00-index.ipynb"
+        },
+        {
+          "title": "III.C Complexes of Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/00-index.ipynb"
+        },
+        {
+          "title": "III.Gamma Non-Positive Curvature and Group Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/00-index.ipynb"
+        },
+        {
+          "title": "III.H delta-Hyperbolic Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/00-index.ipynb"
+        },
+        {
+          "title": "III.Q Groupoids of Local Isometries",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "I.7 Appendix Metrizing Abstract Simplicial Complexes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-07-metrizing-abstract-simplicial-complexes/appendix-i-07-metrizing-abstract-simplicial-complexes.ipynb"
+        },
+        {
+          "title": "I.8 Appendix Combinatorial 2-Complexes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/appendix-i-08-combinatorial-2-complexes/appendix-i-08-combinatorial-2-complexes.ipynb"
+        },
+        {
+          "title": "I.1 Basic Concepts",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-01-basic-concepts/i-01-basic-concepts.ipynb"
+        },
+        {
+          "title": "I.2 The Model Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-02-the-model-spaces/i-02-the-model-spaces.ipynb"
+        },
+        {
+          "title": "I.3 Length Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-03-length-spaces/i-03-length-spaces.ipynb"
+        },
+        {
+          "title": "I.4 Normed Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-04-normed-spaces/i-04-normed-spaces.ipynb"
+        },
+        {
+          "title": "I.5 Some Basic Constructions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-05-some-basic-constructions/i-05-some-basic-constructions.ipynb"
+        },
+        {
+          "title": "I.6 More on the Geometry of H^n",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-06-more-on-hyperbolic-geometry/i-06-more-on-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "I.7 M_k-Polyhedral Complexes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-07-mk-polyhedral-complexes/i-07-mk-polyhedral-complexes.ipynb"
+        },
+        {
+          "title": "I.8 Group Actions and Quasi-Isometries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-01-geodesic-metric-spaces/chapter-i-08-group-actions-and-quasi-isometries/i-08-group-actions-and-quasi-isometries.ipynb"
+        },
+        {
+          "title": "II.1 Appendix The Curvature of Riemannian Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-01-riemannian-curvature/appendix-ii-01-riemannian-curvature.ipynb"
+        },
+        {
+          "title": "II.10 Appendix Spherical and Euclidean Buildings",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/appendix-ii-10-spherical-and-euclidean-buildings/appendix-ii-10-spherical-and-euclidean-buildings.ipynb"
+        },
+        {
+          "title": "II.1 Definitions and Characterizations of CAT(k) Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-01-definitions-and-characterizations/ii-01-definitions-and-characterizations.ipynb"
+        },
+        {
+          "title": "II.2 Convexity and Its Consequences",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-02-convexity-and-consequences/ii-02-convexity-and-consequences.ipynb"
+        },
+        {
+          "title": "II.3 Angles, Limits, Cones and Joins",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-03-angles-limits-cones-and-joins/ii-03-angles-limits-cones-and-joins.ipynb"
+        },
+        {
+          "title": "II.4 The Cartan-Hadamard Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-04-cartan-hadamard-theorem/ii-04-cartan-hadamard-theorem.ipynb"
+        },
+        {
+          "title": "II.5 M_k-Polyhedral Complexes of Bounded Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-05-polyhedral-complexes-bounded-curvature/ii-05-polyhedral-complexes-bounded-curvature.ipynb"
+        },
+        {
+          "title": "II.6 Isometries of CAT(0) Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-06-isometries-of-cat0-spaces/ii-06-isometries-of-cat0-spaces.ipynb"
+        },
+        {
+          "title": "II.7 The Flat Torus Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-07-flat-torus-theorem/ii-07-flat-torus-theorem.ipynb"
+        },
+        {
+          "title": "II.8 The Boundary at Infinity of a CAT(0) Space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-08-boundary-at-infinity/ii-08-boundary-at-infinity.ipynb"
+        },
+        {
+          "title": "II.9 The Tits Metric and Visibility Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-09-tits-metric-and-visibility/ii-09-tits-metric-and-visibility.ipynb"
+        },
+        {
+          "title": "II.10 Symmetric Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-10-symmetric-spaces/ii-10-symmetric-spaces.ipynb"
+        },
+        {
+          "title": "II.11 Gluing Constructions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-11-gluing-constructions/ii-11-gluing-constructions.ipynb"
+        },
+        {
+          "title": "II.12 Simple Complexes of Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-02-cat-k-spaces/chapter-ii-12-simple-complexes-of-groups/ii-12-simple-complexes-of-groups.ipynb"
+        },
+        {
+          "title": "III.C Appendix Fundamental Groups and Coverings of Small Categories",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/appendix-iii-c-small-categories-coverings/appendix-iii-c-small-categories-coverings.ipynb"
+        },
+        {
+          "title": "III.C Complexes of Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-c-complexes-of-groups/iii-c-complexes-of-groups.ipynb"
+        },
+        {
+          "title": "III.Gamma Non-Positive Curvature and Group Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-g-non-positive-curvature-and-group-theory/iii-g-non-positive-curvature-and-group-theory.ipynb"
+        },
+        {
+          "title": "III.H delta-Hyperbolic Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-h-delta-hyperbolic-spaces/iii-h-delta-hyperbolic-spaces.ipynb"
+        },
+        {
+          "title": "III.Q Groupoids of Local Isometries",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/part-03-geometry-of-group-actions/chapter-iii-q-groupoids-of-local-isometries/iii-q-groupoids-of-local-isometries.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "einstein-manifolds",
+      "courseDir": "Einstein-Manifolds",
+      "title": "Einstein Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds"
+      ],
+      "notebookCount": 39,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

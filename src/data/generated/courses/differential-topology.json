@@ -1,0 +1,418 @@
+{
+  "slug": "differential-topology",
+  "courseDir": "Differential-Topology",
+  "title": "Differential Topology",
+  "description": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "topology"
+  ],
+  "notebookCount": 13,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Differential-Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Differential Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Differential-Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix 1: Measure Zero and Sard's Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 1: Measure Zero and Sard's Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb"
+    },
+    {
+      "title": "Appendix 2: Classification of Compact One-Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 2: Classification of Compact One-Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 1: Manifolds and Smooth Maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Manifolds and Smooth Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb"
+    },
+    {
+      "title": "Chapter 2: Transversality and Intersection",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Transversality and Intersection",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb"
+    },
+    {
+      "title": "Chapter 3: Oriented Intersection Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Oriented Intersection Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb"
+    },
+    {
+      "title": "Chapter 4: Integration on Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Integration on Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Differential Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Differential-Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix 1: Measure Zero and Sard's Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 2: Classification of Compact One-Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Manifolds and Smooth Maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Transversality and Intersection",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-02-transversality-and-intersection/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Oriented Intersection Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-03-oriented-intersection-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Integration on Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-04-integration-on-manifolds/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix 1: Measure Zero and Sard's Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-1-measure-zero-and-sard-s-theorem/appendix-1-measure-zero-and-sard-s.ipynb"
+        },
+        {
+          "title": "Appendix 2: Classification of Compact One-Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/appendix-2-classification-of-compact-one-manifolds/appendix-2-classification-of-compact-one-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 1: Manifolds and Smooth Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-01-manifolds-and-smooth-maps/01-manifolds-and-smooth-maps.ipynb"
+        },
+        {
+          "title": "Chapter 2: Transversality and Intersection",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-02-transversality-and-intersection/02-transversality-and-intersection.ipynb"
+        },
+        {
+          "title": "Chapter 3: Oriented Intersection Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-03-oriented-intersection-theory/03-oriented-intersection-theory.ipynb"
+        },
+        {
+          "title": "Chapter 4: Integration on Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Differential-Topology/chapter-04-integration-on-manifolds/04-integration-on-manifolds.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1035 @@
+{
+  "slug": "fundamentals-of-computer-graphics",
+  "courseDir": "Fundamentals-of-Computer-Graphics",
+  "title": "Fundamentals of Computer Graphics",
+  "description": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifacts.",
+  "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "graphics",
+  "runtimeTitle": "Graphics",
+  "runtimeDescription": "Classic stack plus mesh, vision, media, and 3D visualization packages.",
+  "runtimeRequirements": "requirements/graphics.txt",
+  "estimatedHours": null,
+  "tags": [
+    "graphics",
+    "ray-tracing",
+    "visualization"
+  ],
+  "notebookCount": 47,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Fundamentals of Computer Graphics",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 02: Miscellaneous Math",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Miscellaneous Math",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb"
+    },
+    {
+      "title": "Chapter 03: Raster Images",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Raster Images",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb"
+    },
+    {
+      "title": "Chapter 04: Ray Tracing",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Ray Tracing",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb"
+    },
+    {
+      "title": "Chapter 05: Surface Shading",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Surface Shading",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb"
+    },
+    {
+      "title": "Chapter 06: Linear Algebra",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Linear Algebra",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb"
+    },
+    {
+      "title": "Chapter 07: Transformation Matrices",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Transformation Matrices",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb"
+    },
+    {
+      "title": "Chapter 08: Viewing",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Viewing",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb"
+    },
+    {
+      "title": "Chapter 09: The Graphics Pipeline",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: The Graphics Pipeline",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb"
+    },
+    {
+      "title": "Chapter 10: Signal Processing",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Signal Processing",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb"
+    },
+    {
+      "title": "Chapter 11: Texture Mapping",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Texture Mapping",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb"
+    },
+    {
+      "title": "Chapter 12: Data Structures for Graphics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Data Structures for Graphics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb"
+    },
+    {
+      "title": "Chapter 13: Sampling",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Sampling",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb"
+    },
+    {
+      "title": "Chapter 14: Physics-Based Rendering",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Physics-Based Rendering",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb"
+    },
+    {
+      "title": "Chapter 15: Curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: Curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb"
+    },
+    {
+      "title": "Chapter 16: Computer Animation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Computer Animation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb"
+    },
+    {
+      "title": "Chapter 17: Using Graphics Hardware",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17: Using Graphics Hardware",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb"
+    },
+    {
+      "title": "Chapter 18: Color",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18: Color",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb"
+    },
+    {
+      "title": "Chapter 19: Visual Perception",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19: Visual Perception",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb"
+    },
+    {
+      "title": "Chapter 20: Tone Reproduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20: Tone Reproduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb"
+    },
+    {
+      "title": "Chapter 21: Implicit Modeling",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 21: Implicit Modeling",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb"
+    },
+    {
+      "title": "Chapter 22: Computer Graphics in Games",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 22: Computer Graphics in Games",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb"
+    },
+    {
+      "title": "Chapter 23: Visualization",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 23: Visualization",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Fundamentals of Computer Graphics",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Miscellaneous Math",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Raster Images",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Ray Tracing",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Surface Shading",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Linear Algebra",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Transformation Matrices",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Viewing",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: The Graphics Pipeline",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Signal Processing",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Texture Mapping",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Data Structures for Graphics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Sampling",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Physics-Based Rendering",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Computer Animation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: Using Graphics Hardware",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: Color",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-18-color/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Visual Perception",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: Tone Reproduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: Implicit Modeling",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Computer Graphics in Games",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 23: Visualization",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 02: Miscellaneous Math",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-02-miscellaneous-math/02-miscellaneous-math.ipynb"
+        },
+        {
+          "title": "Chapter 03: Raster Images",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-03-raster-images/03-raster-images.ipynb"
+        },
+        {
+          "title": "Chapter 04: Ray Tracing",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-04-ray-tracing/04-ray-tracing.ipynb"
+        },
+        {
+          "title": "Chapter 05: Surface Shading",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-05-surface-shading/05-surface-shading.ipynb"
+        },
+        {
+          "title": "Chapter 06: Linear Algebra",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-06-linear-algebra/06-linear-algebra.ipynb"
+        },
+        {
+          "title": "Chapter 07: Transformation Matrices",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-07-transformation-matrices/07-transformation-matrices.ipynb"
+        },
+        {
+          "title": "Chapter 08: Viewing",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-08-viewing/08-viewing.ipynb"
+        },
+        {
+          "title": "Chapter 09: The Graphics Pipeline",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-09-graphics-pipeline/09-graphics-pipeline.ipynb"
+        },
+        {
+          "title": "Chapter 10: Signal Processing",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-10-signal-processing/10-signal-processing.ipynb"
+        },
+        {
+          "title": "Chapter 11: Texture Mapping",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-11-texture-mapping/11-texture-mapping.ipynb"
+        },
+        {
+          "title": "Chapter 12: Data Structures for Graphics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-12-data-structures-for-graphics/12-data-structures-for-graphics.ipynb"
+        },
+        {
+          "title": "Chapter 13: Sampling",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-13-sampling/13-sampling.ipynb"
+        },
+        {
+          "title": "Chapter 14: Physics-Based Rendering",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-14-physics-based-rendering/14-physics-based-rendering.ipynb"
+        },
+        {
+          "title": "Chapter 15: Curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-15-curves/15-curves.ipynb"
+        },
+        {
+          "title": "Chapter 16: Computer Animation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-16-computer-animation/16-computer-animation.ipynb"
+        },
+        {
+          "title": "Chapter 17: Using Graphics Hardware",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-17-using-graphics-hardware/17-using-graphics-hardware.ipynb"
+        },
+        {
+          "title": "Chapter 18: Color",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-18-color/18-color.ipynb"
+        },
+        {
+          "title": "Chapter 19: Visual Perception",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-19-visual-perception/19-visual-perception.ipynb"
+        },
+        {
+          "title": "Chapter 20: Tone Reproduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-20-tone-reproduction/20-tone-reproduction.ipynb"
+        },
+        {
+          "title": "Chapter 21: Implicit Modeling",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-21-implicit-modeling/21-implicit-modeling.ipynb"
+        },
+        {
+          "title": "Chapter 22: Computer Graphics in Games",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-22-computer-graphics-in-games/22-computer-graphics-in-games.ipynb"
+        },
+        {
+          "title": "Chapter 23: Visualization",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/chapter-23-visualization/23-visualization.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "multiple-view-geometry-in-computer-vision",
+      "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+      "title": "Multiple View Geometry in Computer Vision",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "cameras",
+        "projective-geometry",
+        "vision"
+      ],
+      "notebookCount": 65,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-algebra-for-computer-science",
+      "courseDir": "Geometric-Algebra-for-Computer-Science",
+      "title": "Geometric Algebra for Computer Science",
+      "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "linear-algebra"
+      ],
+      "notebookCount": 61,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "modern-robotics",
+      "courseDir": "Modern-Robotics",
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "robotics",
+      "runtimeTitle": "Robotics",
+      "estimatedHours": null,
+      "tags": [
+        "kinematics",
+        "lie-groups",
+        "robotics"
+      ],
+      "notebookCount": 40,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-tools-for-computer-graphics",
+      "courseDir": "Geometric-Tools-for-Computer-Graphics",
+      "title": "Geometric Tools for Computer Graphics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics"
+      ],
+      "notebookCount": 38,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Tools-for-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

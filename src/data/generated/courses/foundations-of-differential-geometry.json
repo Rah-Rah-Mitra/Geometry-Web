@@ -1,0 +1,994 @@
+{
+  "slug": "foundations-of-differential-geometry",
+  "courseDir": "Foundations-of-Differential-Geometry",
+  "title": "Foundations of Differential Geometry",
+  "description": "Standalone visualization-first notebook course.",
+  "descriptionPreview": "Standalone visualization-first notebook course.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 45,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Foundations-of-Differential-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Foundations of Differential Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Foundations-of-Differential-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Volume 01",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 1: Ordinary Linear Differential Equations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 1: Ordinary Linear Differential Equations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb"
+    },
+    {
+      "title": "Appendix 2: Connected Locally Compact Metric Spaces are Separable",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 2: Connected Locally Compact Metric Spaces are Separable",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb"
+    },
+    {
+      "title": "Appendix 3: Partition of Unity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 3: Partition of Unity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb"
+    },
+    {
+      "title": "Appendix 4: Arcwise Connected Subgroups of Lie Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 4: Arcwise Connected Subgroups of Lie Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb"
+    },
+    {
+      "title": "Appendix 5: Irreducible Subgroups of O(n)",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 5: Irreducible Subgroups of O(n)",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb"
+    },
+    {
+      "title": "Appendix 6: Green's Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 6: Green's Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb"
+    },
+    {
+      "title": "Appendix 7: Factorization Lemma",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 7: Factorization Lemma",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb"
+    },
+    {
+      "title": "Chapter 1: Differentiable Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Differentiable Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 2: Theory of Connections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Theory of Connections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb"
+    },
+    {
+      "title": "Chapter 3: Linear and Affine Connections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Linear and Affine Connections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb"
+    },
+    {
+      "title": "Chapter 4: Riemannian Connections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Riemannian Connections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb"
+    },
+    {
+      "title": "Chapter 5: Curvature and Space Forms",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Curvature and Space Forms",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb"
+    },
+    {
+      "title": "Chapter 6: Transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb"
+    },
+    {
+      "title": "Volume 02",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 8: Integrable Real Analytic Almost Complex Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 8: Integrable Real Analytic Almost Complex Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb"
+    },
+    {
+      "title": "Appendix 9: Definitions and Facts on Lie Algebras",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb"
+    },
+    {
+      "title": "Appendix 9: Definitions and Facts on Lie Algebras",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb"
+    },
+    {
+      "title": "Chapter 7: Submanifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Submanifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb"
+    },
+    {
+      "title": "Chapter 8: Variations of the Length Integral",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Variations of the Length Integral",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb"
+    },
+    {
+      "title": "Chapter 9: Complex Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Complex Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 10: Homogeneous Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Homogeneous Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 11: Symmetric Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Symmetric Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 12: Characteristic Classes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Characteristic Classes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Foundations of Differential Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Foundations-of-Differential-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Volume 01",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 1: Ordinary Linear Differential Equations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 2: Connected Locally Compact Metric Spaces are Separable",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 3: Partition of Unity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 4: Arcwise Connected Subgroups of Lie Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 5: Irreducible Subgroups of O(n)",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 6: Green's Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 7: Factorization Lemma",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Differentiable Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Theory of Connections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Linear and Affine Connections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Riemannian Connections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Curvature and Space Forms",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/00-index.ipynb"
+        },
+        {
+          "title": "Volume 02",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 8: Integrable Real Analytic Almost Complex Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/00-index.ipynb"
+        },
+        {
+          "title": "Appendix 9: Definitions and Facts on Lie Algebras",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Submanifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Variations of the Length Integral",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Complex Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Homogeneous Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Symmetric Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Characteristic Classes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix 1: Ordinary Linear Differential Equations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-1-ordinary-linear-differential-equations/appendix-1-ordinary-linear-differential-equations.ipynb"
+        },
+        {
+          "title": "Appendix 2: Connected Locally Compact Metric Spaces are Separable",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-2-connected-locally-compact-metric-spaces-are-separable/appendix-2-connected-locally-compact-metric-spaces.ipynb"
+        },
+        {
+          "title": "Appendix 3: Partition of Unity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-3-partition-of-unity/appendix-3-partition-of-unity.ipynb"
+        },
+        {
+          "title": "Appendix 4: Arcwise Connected Subgroups of Lie Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-4-arcwise-connected-subgroups-of-lie-groups/appendix-4-arcwise-connected-subgroups-of-lie.ipynb"
+        },
+        {
+          "title": "Appendix 5: Irreducible Subgroups of O(n)",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-5-irreducible-subgroups-of-o-n/appendix-5-irreducible-subgroups-of-o-n.ipynb"
+        },
+        {
+          "title": "Appendix 6: Green's Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-6-green-s-theorem/appendix-6-green-s-theorem.ipynb"
+        },
+        {
+          "title": "Appendix 7: Factorization Lemma",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/appendix-7-factorization-lemma/appendix-7-factorization-lemma.ipynb"
+        },
+        {
+          "title": "Chapter 1: Differentiable Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-01-differentiable-manifolds/01-differentiable-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 2: Theory of Connections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-02-theory-of-connections/02-theory-of-connections.ipynb"
+        },
+        {
+          "title": "Chapter 3: Linear and Affine Connections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-03-linear-and-affine-connections/03-linear-and-affine-connections.ipynb"
+        },
+        {
+          "title": "Chapter 4: Riemannian Connections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-04-riemannian-connections/04-riemannian-connections.ipynb"
+        },
+        {
+          "title": "Chapter 5: Curvature and Space Forms",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-05-curvature-and-space-forms/05-curvature-and-space-forms.ipynb"
+        },
+        {
+          "title": "Chapter 6: Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-01/chapter-06-transformations/06-transformations.ipynb"
+        },
+        {
+          "title": "Appendix 8: Integrable Real Analytic Almost Complex Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-8-integrable-real-analytic-almost-complex-structures/appendix-8-integrable-real-analytic-almost-complex.ipynb"
+        },
+        {
+          "title": "Appendix 9: Definitions and Facts on Lie Algebras",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/appendix-9-definitions-and-facts-on-lie-algebras/appendix-9-definitions-and-facts-on-lie.ipynb"
+        },
+        {
+          "title": "Chapter 7: Submanifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-07-submanifolds/07-submanifolds.ipynb"
+        },
+        {
+          "title": "Chapter 8: Variations of the Length Integral",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-08-variations-of-the-length-integral/08-variations-of-the-length-integral.ipynb"
+        },
+        {
+          "title": "Chapter 9: Complex Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-09-complex-manifolds/09-complex-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 10: Homogeneous Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-10-homogeneous-spaces/10-homogeneous-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 11: Symmetric Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-11-symmetric-spaces/11-symmetric-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 12: Characteristic Classes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/volume-02/chapter-12-characteristic-classes/12-characteristic-classes.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "einstein-manifolds",
+      "courseDir": "Einstein-Manifolds",
+      "title": "Einstein Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds"
+      ],
+      "notebookCount": 39,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

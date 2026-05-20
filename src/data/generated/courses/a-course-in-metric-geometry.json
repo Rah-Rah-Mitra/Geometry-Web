@@ -1,0 +1,560 @@
+{
+  "slug": "a-course-in-metric-geometry",
+  "courseDir": "A-Course-in-Metric-Geometry",
+  "title": "A Course in Metric Geometry",
+  "description": "This is a standalone visualization-first notebook course for Dmitri Burago, Yuri Burago, and Sergei Ivanov's *A Course in Metric Geometry*. The PDF is used only for source orientation: title, author list, chapter order, page spans, terminology, and concept coverage. The notebooks use original prose, original computational examples, and generated visual artifacts.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course for Dmitri Burago, Yuri Burago, and Sergei Ivanov's *A Course in Metric Geometry*. The PDF is used only for source orientation: title, author list, chapter order,...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 21,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "A-Course-in-Metric-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "A Course in Metric Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "A-Course-in-Metric-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Metric Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Metric Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 2: Length Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Length Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 3: Constructions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Constructions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb"
+    },
+    {
+      "title": "Chapter 4: Spaces of Bounded Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Spaces of Bounded Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 5: Smooth Length Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Smooth Length Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb"
+    },
+    {
+      "title": "Chapter 6: Curvature of Riemannian Metrics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Curvature of Riemannian Metrics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb"
+    },
+    {
+      "title": "Chapter 7: Space of Metric Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Space of Metric Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 8: Large-scale Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Large-scale Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 9: Spaces of Curvature Bounded Above",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Spaces of Curvature Bounded Above",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb"
+    },
+    {
+      "title": "Chapter 10: Spaces of Curvature Bounded Below",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Spaces of Curvature Bounded Below",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "A Course in Metric Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "A-Course-in-Metric-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Metric Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Length Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Constructions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-03-constructions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Spaces of Bounded Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Smooth Length Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Curvature of Riemannian Metrics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Space of Metric Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Large-scale Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Spaces of Curvature Bounded Above",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Spaces of Curvature Bounded Below",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1: Metric Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-01-metric-spaces/01-metric-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 02: Length Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-02-length-spaces/02-length-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 3: Constructions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-03-constructions/03-constructions.ipynb"
+        },
+        {
+          "title": "Chapter 04: Spaces of Bounded Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-04-spaces-of-bounded-curvature/04-spaces-of-bounded-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 05: Smooth Length Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-05-smooth-length-structures/05-smooth-length-structures.ipynb"
+        },
+        {
+          "title": "Chapter 06: Curvature of Riemannian Metrics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-06-curvature-of-riemannian-metrics/06-curvature-of-riemannian-metrics.ipynb"
+        },
+        {
+          "title": "Chapter 7: Space of Metric Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-07-space-of-metric-spaces/07-space-of-metric-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 08: Large-scale Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-08-large-scale-geometry/08-large-scale-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 09: Spaces of Curvature Bounded Above",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-09-spaces-of-curvature-bounded-above/09-spaces-of-curvature-bounded-above.ipynb"
+        },
+        {
+          "title": "Chapter 10: Spaces of Curvature Bounded Below",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Course-in-Metric-Geometry/chapter-10-spaces-of-curvature-bounded-below/10-spaces-of-curvature-bounded-below.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "slug": "discrete-and-computational-geometry",
+  "courseDir": "Discrete-and-Computational-Geometry",
+  "title": "Discrete and Computational Geometry",
+  "description": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "computational-geometry",
+    "discrete-geometry"
+  ],
+  "notebookCount": 17,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Discrete-and-Computational-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Discrete and Computational Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Discrete-and-Computational-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Computational Complexity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Computational Complexity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb"
+    },
+    {
+      "title": "Chapter 1: Polygons",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Polygons",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb"
+    },
+    {
+      "title": "Chapter 2: Convex Hulls",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Convex Hulls",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb"
+    },
+    {
+      "title": "Chapter 3: Triangulations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Triangulations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb"
+    },
+    {
+      "title": "Chapter 4: Voronoi Diagrams",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Voronoi Diagrams",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb"
+    },
+    {
+      "title": "Chapter 5: Shape Recovery",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Shape Recovery",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb"
+    },
+    {
+      "title": "Chapter 6: Polygonal Chains",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Polygonal Chains",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb"
+    },
+    {
+      "title": "Chapter 7: Polyhedra",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Polyhedra",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Discrete and Computational Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Discrete-and-Computational-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Computational Complexity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Polygons",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-01-polygons/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Convex Hulls",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Triangulations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Voronoi Diagrams",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Shape Recovery",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Polygonal Chains",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Polyhedra",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Computational Complexity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/appendix-a-computational-complexity/appendix-a-computational-complexity.ipynb"
+        },
+        {
+          "title": "Chapter 1: Polygons",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-01-polygons/01-polygons.ipynb"
+        },
+        {
+          "title": "Chapter 2: Convex Hulls",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-02-convex-hulls/02-convex-hulls.ipynb"
+        },
+        {
+          "title": "Chapter 3: Triangulations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-03-triangulations/03-triangulations.ipynb"
+        },
+        {
+          "title": "Chapter 4: Voronoi Diagrams",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-04-voronoi-diagrams/04-voronoi-diagrams.ipynb"
+        },
+        {
+          "title": "Chapter 5: Shape Recovery",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-05-shape-recovery/05-shape-recovery.ipynb"
+        },
+        {
+          "title": "Chapter 6: Polygonal Chains",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-06-polygonal-chains/06-polygonal-chains.ipynb"
+        },
+        {
+          "title": "Chapter 7: Polyhedra",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Discrete-and-Computational-Geometry/chapter-07-polyhedra/07-polyhedra.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "multiple-view-geometry-in-computer-vision",
+      "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+      "title": "Multiple View Geometry in Computer Vision",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "cameras",
+        "projective-geometry",
+        "vision"
+      ],
+      "notebookCount": 65,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-algebra-for-computer-science",
+      "courseDir": "Geometric-Algebra-for-Computer-Science",
+      "title": "Geometric Algebra for Computer Science",
+      "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "linear-algebra"
+      ],
+      "notebookCount": 61,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "fundamentals-of-computer-graphics",
+      "courseDir": "Fundamentals-of-Computer-Graphics",
+      "title": "Fundamentals of Computer Graphics",
+      "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics",
+        "ray-tracing",
+        "visualization"
+      ],
+      "notebookCount": 47,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "modern-robotics",
+      "courseDir": "Modern-Robotics",
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "robotics",
+      "runtimeTitle": "Robotics",
+      "estimatedHours": null,
+      "tags": [
+        "kinematics",
+        "lie-groups",
+        "robotics"
+      ],
+      "notebookCount": 40,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

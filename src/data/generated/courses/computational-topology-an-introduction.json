@@ -1,0 +1,526 @@
+{
+  "slug": "computational-topology-an-introduction",
+  "courseDir": "Computational-Topology-An-Introduction",
+  "title": "Computational Topology: An Introduction",
+  "description": "",
+  "descriptionPreview": "",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "topology"
+  ],
+  "notebookCount": 19,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Computational-Topology-An-Introduction/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Computational Topology: An Introduction",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Computational-Topology-An-Introduction/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Graphs",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Graphs",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb"
+    },
+    {
+      "title": "Chapter 02: Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 03: Complexes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Complexes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb"
+    },
+    {
+      "title": "Chapter 04: Homology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Homology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb"
+    },
+    {
+      "title": "Chapter 05: Duality",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Duality",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb"
+    },
+    {
+      "title": "Chapter 06: Morse Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Morse Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb"
+    },
+    {
+      "title": "Chapter 07: Topological Persistence",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Topological Persistence",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb"
+    },
+    {
+      "title": "Chapter 08: Stability",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Stability",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb"
+    },
+    {
+      "title": "Chapter 09: Applications",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Applications",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Computational Topology: An Introduction",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Computational-Topology-An-Introduction/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Graphs",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-01-graphs/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-02-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Complexes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-03-complexes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Homology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-04-homology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Duality",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-05-duality/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Morse Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Topological Persistence",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Stability",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-08-stability/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Applications",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-09-applications/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Graphs",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-01-graphs/01-graphs.ipynb"
+        },
+        {
+          "title": "Chapter 02: Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-02-surfaces/02-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 03: Complexes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-03-complexes/03-complexes.ipynb"
+        },
+        {
+          "title": "Chapter 04: Homology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-04-homology/04-homology.ipynb"
+        },
+        {
+          "title": "Chapter 05: Duality",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-05-duality/05-duality.ipynb"
+        },
+        {
+          "title": "Chapter 06: Morse Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-06-morse-theory/06-morse-theory.ipynb"
+        },
+        {
+          "title": "Chapter 07: Topological Persistence",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-07-topological-persistence/07-topological-persistence.ipynb"
+        },
+        {
+          "title": "Chapter 08: Stability",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-08-stability/08-stability.ipynb"
+        },
+        {
+          "title": "Chapter 09: Applications",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Computational-Topology-An-Introduction/chapter-09-applications/09-applications.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

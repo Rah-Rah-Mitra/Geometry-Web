@@ -1,0 +1,346 @@
+{
+  "slug": "three-dimensional-geometry-and-topology",
+  "courseDir": "Three-Dimensional-Geometry-and-Topology",
+  "title": "Three-Dimensional Geometry and Topology",
+  "description": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "topology"
+  ],
+  "notebookCount": 9,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Three-Dimensional Geometry and Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: What Is a Manifold",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: What Is a Manifold?",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb"
+    },
+    {
+      "title": "Chapter 2: Hyperbolic Geometry and Its Friends",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Hyperbolic Geometry And Its Friends",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb"
+    },
+    {
+      "title": "Chapter 3: Geometric Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Geometric Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 4: The Structure of Discrete Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: The Structure Of Discrete Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Three-Dimensional Geometry and Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 1: What Is a Manifold",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Hyperbolic Geometry and Its Friends",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Geometric Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: The Structure of Discrete Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 1: What Is a Manifold?",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-01-what-is-a-manifold/01-what-is-a-manifold.ipynb"
+        },
+        {
+          "title": "Chapter 2: Hyperbolic Geometry And Its Friends",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-02-hyperbolic-geometry-and-its-friends/02-hyperbolic-geometry-and-its-friends.ipynb"
+        },
+        {
+          "title": "Chapter 3: Geometric Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-03-geometric-manifolds/03-geometric-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 4: The Structure Of Discrete Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Three-Dimensional-Geometry-and-Topology/chapter-04-the-structure-of-discrete-groups/04-the-structure-of-discrete-groups.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

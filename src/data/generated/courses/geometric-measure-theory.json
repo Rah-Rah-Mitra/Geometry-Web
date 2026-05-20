@@ -1,0 +1,416 @@
+{
+  "slug": "geometric-measure-theory",
+  "courseDir": "Geometric-Measure-Theory",
+  "title": "Geometric Measure Theory",
+  "description": "",
+  "descriptionPreview": "",
+  "track": "graduate-geometry-branches",
+  "trackTitle": "Graduate geometry branches",
+  "difficulty": "graduate",
+  "difficultyLabel": "Graduate",
+  "runtimeProfile": "algebraic_geometry",
+  "runtimeTitle": "Algebraic Geometry",
+  "runtimeDescription": "Symbolic and computational algebraic geometry notebooks.",
+  "runtimeRequirements": "requirements/algebraic-geometry.txt",
+  "estimatedHours": null,
+  "tags": [],
+  "notebookCount": 13,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometric-Measure-Theory/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometric Measure Theory",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometric-Measure-Theory/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 00: Introduction to Geometric Measure Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 00: Introduction to Geometric Measure Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb"
+    },
+    {
+      "title": "Chapter 01: Multilinear Algebra",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Multilinear Algebra",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb"
+    },
+    {
+      "title": "Chapter 02: Measure and Integration",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Measure and Integration",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb"
+    },
+    {
+      "title": "Chapter 03: Differentiation Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Differentiation Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb"
+    },
+    {
+      "title": "Chapter 04: Rectifiability",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Rectifiability",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb"
+    },
+    {
+      "title": "Chapter 05: Currents",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Currents",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometric Measure Theory",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometric-Measure-Theory/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 00: Introduction to Geometric Measure Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 01: Multilinear Algebra",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Measure and Integration",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Differentiation Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Rectifiability",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-04-rectifiability/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Currents",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-05-currents/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 00: Introduction to Geometric Measure Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-00-introduction-to-geometric-measure-theory/00-introduction-to-geometric-measure-theory.ipynb"
+        },
+        {
+          "title": "Chapter 01: Multilinear Algebra",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-01-multilinear-algebra/01-multilinear-algebra.ipynb"
+        },
+        {
+          "title": "Chapter 02: Measure and Integration",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-02-measure-and-integration/02-measure-and-integration.ipynb"
+        },
+        {
+          "title": "Chapter 03: Differentiation Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-03-differentiation-theory/03-differentiation-theory.ipynb"
+        },
+        {
+          "title": "Chapter 04: Rectifiability",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-04-rectifiability/04-rectifiability.ipynb"
+        },
+        {
+          "title": "Chapter 05: Currents",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Measure-Theory/chapter-05-currents/05-currents.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "convex-analysis",
+      "courseDir": "Convex-Analysis",
+      "title": "Convex Analysis",
+      "descriptionPreview": "This standalone course follows the numbered-section structure of Rockafellar's local PDF. It uses original exposition, synthetic diagrams, numerical checks, and proof-state maps; it does not copy textbook prose or figur...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Convex-Analysis/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Convex-Analysis/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-symplectic-geometry",
+      "courseDir": "Lectures-on-Symplectic-Geometry",
+      "title": "Lectures on Symplectic Geometry",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the thirty lecture chapters in Ana Cannas da Silva's local PDF. It uses fresh prose, generated diagrams, computational checks, and book-local artif...",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "moment-maps",
+        "symplectic-geometry"
+      ],
+      "notebookCount": 72,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Symplectic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "hodge-theory-and-complex-algebraic-geometry",
+      "courseDir": "Hodge-Theory-and-Complex-Algebraic-Geometry",
+      "title": "Hodge Theory and Complex Algebraic Geometry",
+      "descriptionPreview": "This is a standalone visualization-first notebook course for Claire Voisin's two-volume Hodge theory sequence.",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry",
+        "complex-geometry",
+        "hodge-theory"
+      ],
+      "notebookCount": 62,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Hodge-Theory-and-Complex-Algebraic-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "complex-geometry-an-introduction",
+      "courseDir": "Complex-Geometry-An-Introduction",
+      "title": "Complex Geometry: An Introduction",
+      "descriptionPreview": "",
+      "track": "graduate-geometry-branches",
+      "trackTitle": "Graduate geometry branches",
+      "difficulty": "graduate",
+      "difficultyLabel": "Graduate",
+      "runtimeProfile": "algebraic_geometry",
+      "runtimeTitle": "Algebraic Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 27,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Complex-Geometry-An-Introduction/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

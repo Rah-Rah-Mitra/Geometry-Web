@@ -1,0 +1,683 @@
+{
+  "slug": "a-mathematical-introduction-to-robotic-manipulation",
+  "courseDir": "A-Mathematical-Introduction-to-Robotic-Manipulation",
+  "title": "A Mathematical Introduction to Robotic Manipulation",
+  "description": "This original executable course follows the textbook structure while replacing passive reading with generated diagrams, robotics computations, applied labs, and sanity checks. The source PDF is used only for orientation and page spans; the notebooks do not reproduce textbook prose, photos, screenshots, or long exercise text.",
+  "descriptionPreview": "This original executable course follows the textbook structure while replacing passive reading with generated diagrams, robotics computations, applied labs, and sanity checks. The source PDF is used only for orientation...",
+  "track": "computational-geometry-graphics-vision-robotics",
+  "trackTitle": "Computational geometry, graphics, vision, and robotics",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "robotics",
+  "runtimeTitle": "Robotics",
+  "runtimeDescription": "Robotics notebooks with rigid-motion helpers, visualizations, and numerical checks.",
+  "runtimeRequirements": "requirements/robotics.txt",
+  "estimatedHours": null,
+  "tags": [
+    "lie-groups",
+    "manipulation",
+    "robotics"
+  ],
+  "notebookCount": 27,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "A Mathematical Introduction to Robotic Manipulation",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb"
+    },
+    {
+      "title": "Part I: Foundations and Single-Robot Manipulation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 02: Rigid Body Motion",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Rigid Body Motion",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb"
+    },
+    {
+      "title": "Chapter 03: Manipulator Kinematics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Manipulator Kinematics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb"
+    },
+    {
+      "title": "Chapter 04: Robot Dynamics and Control",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Robot Dynamics and Control",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb"
+    },
+    {
+      "title": "Part II: Multifingered Manipulation",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Multifingered Hand Kinematics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Multifingered Hand Kinematics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb"
+    },
+    {
+      "title": "Chapter 06: Hand Dynamics and Control",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Hand Dynamics and Control",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb"
+    },
+    {
+      "title": "Part III: Nonholonomic Systems",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Nonholonomic Behavior in Robotic Systems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Nonholonomic Behavior in Robotic Systems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb"
+    },
+    {
+      "title": "Chapter 08: Nonholonomic Motion Planning",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Nonholonomic Motion Planning",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb"
+    },
+    {
+      "title": "Part IV: Outlook and Appendices",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Lie Groups and Robot Kinematics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Lie Groups and Robot Kinematics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb"
+    },
+    {
+      "title": "Appendix B: A Mathematica Package for Screw Calculus",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: A Mathematica Package for Screw Calculus",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb"
+    },
+    {
+      "title": "Chapter 09: Future Prospects",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Future Prospects",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "A Mathematical Introduction to Robotic Manipulation",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Part I: Foundations and Single-Robot Manipulation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/00-part-index.ipynb"
+        },
+        {
+          "title": "Part II: Multifingered Manipulation",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/00-part-index.ipynb"
+        },
+        {
+          "title": "Part III: Nonholonomic Systems",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/00-part-index.ipynb"
+        },
+        {
+          "title": "Part IV: Outlook and Appendices",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Rigid Body Motion",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Manipulator Kinematics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Robot Dynamics and Control",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Multifingered Hand Kinematics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Hand Dynamics and Control",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Nonholonomic Behavior in Robotic Systems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Nonholonomic Motion Planning",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A: Lie Groups and Robot Kinematics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: A Mathematica Package for Screw Calculus",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Future Prospects",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 02: Rigid Body Motion",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-02-rigid-body-motion/02-rigid-body-motion.ipynb"
+        },
+        {
+          "title": "Chapter 03: Manipulator Kinematics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-03-manipulator-kinematics/03-manipulator-kinematics.ipynb"
+        },
+        {
+          "title": "Chapter 04: Robot Dynamics and Control",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-01-foundations-and-single-robot-manipulation/chapter-04-robot-dynamics-and-control/04-robot-dynamics-and-control.ipynb"
+        },
+        {
+          "title": "Chapter 05: Multifingered Hand Kinematics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-05-multifingered-hand-kinematics/05-multifingered-hand-kinematics.ipynb"
+        },
+        {
+          "title": "Chapter 06: Hand Dynamics and Control",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-02-multifingered-manipulation/chapter-06-hand-dynamics-and-control/06-hand-dynamics-and-control.ipynb"
+        },
+        {
+          "title": "Chapter 07: Nonholonomic Behavior in Robotic Systems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-07-nonholonomic-behavior-in-robotic-systems/07-nonholonomic-behavior-in-robotic-systems.ipynb"
+        },
+        {
+          "title": "Chapter 08: Nonholonomic Motion Planning",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-03-nonholonomic-systems/chapter-08-nonholonomic-motion-planning/08-nonholonomic-motion-planning.ipynb"
+        },
+        {
+          "title": "Appendix A: Lie Groups and Robot Kinematics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-a-lie-groups-and-robot-kinematics/appendix-a-lie-groups-and-robot-kinematics.ipynb"
+        },
+        {
+          "title": "Appendix B: A Mathematica Package for Screw Calculus",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/appendix-b-a-mathematica-package-for-screw-calculus/appendix-b-a-mathematica-package-for-screw-calculus.ipynb"
+        },
+        {
+          "title": "Chapter 09: Future Prospects",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/A-Mathematical-Introduction-to-Robotic-Manipulation/part-04-outlook-and-appendices/chapter-09-future-prospects/09-future-prospects.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "multiple-view-geometry-in-computer-vision",
+      "courseDir": "Multiple-View-Geometry-in-Computer-Vision",
+      "title": "Multiple View Geometry in Computer Vision",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, computational experiments, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "cameras",
+        "projective-geometry",
+        "vision"
+      ],
+      "notebookCount": 65,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Multiple-View-Geometry-in-Computer-Vision/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "geometric-algebra-for-computer-science",
+      "courseDir": "Geometric-Algebra-for-Computer-Science",
+      "title": "Geometric Algebra for Computer Science",
+      "descriptionPreview": "This is an original, executable notebook course organized around the textbook's 23 chapters and four appendices. It is written as a study replacement in the practical sense: the notebooks explain the concepts in fresh p...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "linear-algebra"
+      ],
+      "notebookCount": 61,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometric-Algebra-for-Computer-Science/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "fundamentals-of-computer-graphics",
+      "courseDir": "Fundamentals-of-Computer-Graphics",
+      "title": "Fundamentals of Computer Graphics",
+      "descriptionPreview": "This is a standalone notebook course built from the chapter structure of *Fundamentals of Computer Graphics*, Fifth Edition. The notebooks use original prose, generated diagrams, executable checks, and book-local artifa...",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "graphics",
+      "runtimeTitle": "Graphics",
+      "estimatedHours": null,
+      "tags": [
+        "graphics",
+        "ray-tracing",
+        "visualization"
+      ],
+      "notebookCount": 47,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Fundamentals-of-Computer-Graphics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "modern-robotics",
+      "courseDir": "Modern-Robotics",
+      "title": "Modern Robotics: Mechanics, Planning, and Control",
+      "descriptionPreview": "Standalone visualization-first notebook course based on source orientation from Kevin M. Lynch and Frank C. Park.",
+      "track": "computational-geometry-graphics-vision-robotics",
+      "trackTitle": "Computational geometry, graphics, vision, and robotics",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "robotics",
+      "runtimeTitle": "Robotics",
+      "estimatedHours": null,
+      "tags": [
+        "kinematics",
+        "lie-groups",
+        "robotics"
+      ],
+      "notebookCount": 40,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Modern-Robotics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Modern-Robotics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

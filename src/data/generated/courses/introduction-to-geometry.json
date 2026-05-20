@@ -1,0 +1,993 @@
+{
+  "slug": "introduction-to-geometry",
+  "courseDir": "Introduction-to-Geometry",
+  "title": "Introduction to Geometry: visualization-first notebook course",
+  "description": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+  "descriptionPreview": "Standalone computational companion to Coxeter's *Introduction to Geometry*, Second Edition.",
+  "track": "foundations-classical-geometry",
+  "trackTitle": "Foundations and classical geometry",
+  "difficulty": "undergraduate",
+  "difficultyLabel": "Undergraduate",
+  "runtimeProfile": "classic",
+  "runtimeTitle": "Classic",
+  "runtimeDescription": "Lightweight numerical, symbolic, plotting, and graph notebooks.",
+  "runtimeRequirements": "requirements/classic.txt",
+  "estimatedHours": null,
+  "tags": [
+    "euclidean",
+    "projective-geometry",
+    "topology"
+  ],
+  "notebookCount": 45,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Introduction-to-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Introduction to Geometry: visualization-first notebook course",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Introduction-to-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Triangles",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 01: Triangles",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb"
+    },
+    {
+      "title": "Chapter 02: Regular Polygons",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 02: Regular Polygons",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb"
+    },
+    {
+      "title": "Chapter 03: Isometry in the Euclidean Plane",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 03: Isometry in the Euclidean Plane",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb"
+    },
+    {
+      "title": "Chapter 04: Two-Dimensional Crystallography",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 04: Two-Dimensional Crystallography",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb"
+    },
+    {
+      "title": "Chapter 05: Similarity in the Euclidean Plane",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 05: Similarity in the Euclidean Plane",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb"
+    },
+    {
+      "title": "Chapter 06: Circles and Spheres",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 06: Circles and Spheres",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb"
+    },
+    {
+      "title": "Chapter 07: Isometry and Similarity in Euclidean Space",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 07: Isometry and Similarity in Euclidean Space",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb"
+    },
+    {
+      "title": "Chapter 08: Coordinates",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 08: Coordinates",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb"
+    },
+    {
+      "title": "Chapter 09: Complex Numbers",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 09: Complex Numbers",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Five Platonic Solids",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Five Platonic Solids",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Golden Section and Phyllotaxis",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Golden Section and Phyllotaxis",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb"
+    },
+    {
+      "title": "Chapter 12: Ordered Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Ordered Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 13: Affine Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Affine Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 14: Projective Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Projective Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 15: Absolute Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: Absolute Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 16: Hyperbolic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 17: Differential Geometry of Curves",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 17: Differential Geometry Of Curves",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb"
+    },
+    {
+      "title": "Chapter 18: The Tensor Notation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 18: The Tensor Notation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb"
+    },
+    {
+      "title": "Chapter 19: Differential Geometry of Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 19: Differential Geometry of Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 20: Geodesics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 20: Geodesics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb"
+    },
+    {
+      "title": "Chapter 21: Topology of Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 21: Topology of Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 22: Four-Dimensional Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 22: Four-Dimensional Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Introduction to Geometry: visualization-first notebook course",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Introduction-to-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Triangles",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-01-triangles/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 02: Regular Polygons",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-02-regular-polygons/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 03: Isometry in the Euclidean Plane",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 04: Two-Dimensional Crystallography",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 05: Similarity in the Euclidean Plane",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 06: Circles and Spheres",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 07: Isometry and Similarity in Euclidean Space",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 08: Coordinates",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-08-coordinates/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 09: Complex Numbers",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-09-complex-numbers/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Five Platonic Solids",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Golden Section and Phyllotaxis",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Ordered Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-12-ordered-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Affine Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-13-affine-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Projective Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-14-projective-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: Absolute Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-15-absolute-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Hyperbolic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 17: Differential Geometry of Curves",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 18: The Tensor Notation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 19: Differential Geometry of Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 20: Geodesics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-20-geodesics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 21: Topology of Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 22: Four-Dimensional Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 01: Triangles",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-01-triangles/01-triangles.ipynb"
+        },
+        {
+          "title": "Chapter 02: Regular Polygons",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-02-regular-polygons/02-regular-polygons.ipynb"
+        },
+        {
+          "title": "Chapter 03: Isometry in the Euclidean Plane",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-03-isometry-in-the-euclidean-plane/03-isometry-in-the-euclidean-plane.ipynb"
+        },
+        {
+          "title": "Chapter 04: Two-Dimensional Crystallography",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-04-two-dimensional-crystallography/04-two-dimensional-crystallography.ipynb"
+        },
+        {
+          "title": "Chapter 05: Similarity in the Euclidean Plane",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-05-similarity-in-the-euclidean-plane/05-similarity-in-the-euclidean-plane.ipynb"
+        },
+        {
+          "title": "Chapter 06: Circles and Spheres",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-06-circles-and-spheres/06-circles-and-spheres.ipynb"
+        },
+        {
+          "title": "Chapter 07: Isometry and Similarity in Euclidean Space",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-07-isometry-and-similarity-in-euclidean-space/07-isometry-and-similarity-in-euclidean-space.ipynb"
+        },
+        {
+          "title": "Chapter 08: Coordinates",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-08-coordinates/08-coordinates.ipynb"
+        },
+        {
+          "title": "Chapter 09: Complex Numbers",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-09-complex-numbers/09-complex-numbers.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Five Platonic Solids",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-10-the-five-platonic-solids/10-the-five-platonic-solids.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Golden Section and Phyllotaxis",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-11-the-golden-section-and-phyllotaxis/11-the-golden-section-and-phyllotaxis.ipynb"
+        },
+        {
+          "title": "Chapter 12: Ordered Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-12-ordered-geometry/12-ordered-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 13: Affine Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-13-affine-geometry/13-affine-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 14: Projective Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-14-projective-geometry/14-projective-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 15: Absolute Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-15-absolute-geometry/15-absolute-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 16: Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-16-hyperbolic-geometry/16-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 17: Differential Geometry Of Curves",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-17-differential-geometry-of-curves/17-differential-geometry-of-curves.ipynb"
+        },
+        {
+          "title": "Chapter 18: The Tensor Notation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-18-the-tensor-notation/18-the-tensor-notation.ipynb"
+        },
+        {
+          "title": "Chapter 19: Differential Geometry of Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-19-differential-geometry-of-surfaces/19-differential-geometry-of-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 20: Geodesics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-20-geodesics/20-geodesics.ipynb"
+        },
+        {
+          "title": "Chapter 21: Topology of Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-21-topology-of-surfaces/21-topology-of-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 22: Four-Dimensional Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Geometry/chapter-22-four-dimensional-geometry/22-four-dimensional-geometry.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "perspectives-on-projective-geometry",
+      "courseDir": "Perspectives-on-Projective-Geometry",
+      "title": "Perspectives on Projective Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course. The local PDF is source orientation only.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "projective-geometry"
+      ],
+      "notebookCount": 58,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Perspectives-on-Projective-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "mathematical-methods-of-classical-mechanics",
+      "courseDir": "Mathematical-Methods-of-Classical-Mechanics",
+      "title": "Mathematical Methods of Classical Mechanics",
+      "descriptionPreview": "",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Mathematical-Methods-of-Classical-Mechanics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "lectures-on-discrete-geometry",
+      "courseDir": "Lectures-on-Discrete-Geometry",
+      "title": "Lectures on Discrete Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "computational-geometry"
+      ],
+      "notebookCount": 31,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Lectures-on-Discrete-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "ideals-varieties-and-algorithms-an-introduction-to-computational-algebraic-geometry-and-commutative-algebra",
+      "courseDir": "Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra",
+      "title": "Ideals, Varieties, and Algorithms",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive HTML artifacts, and sanity checks. The local PDF is used only for source orientation and...",
+      "track": "foundations-classical-geometry",
+      "trackTitle": "Foundations and classical geometry",
+      "difficulty": "undergraduate",
+      "difficultyLabel": "Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Ideals-Varieties-and-Algorithms-An-Introduction-to-Computational-Algebraic-Geometry-and-Commutative-Algebra/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

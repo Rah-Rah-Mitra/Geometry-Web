@@ -1,0 +1,779 @@
+{
+  "slug": "introduction-to-topological-manifolds",
+  "courseDir": "Introduction-to-Topological-Manifolds",
+  "title": "Introduction to Topological Manifolds",
+  "description": "Standalone visualization-first notebook course.",
+  "descriptionPreview": "Standalone visualization-first notebook course.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "manifolds",
+    "topology"
+  ],
+  "notebookCount": 33,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Introduction to Topological Manifolds",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Review of Set Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Review of Set Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb"
+    },
+    {
+      "title": "Appendix B: Review of Metric Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Appendix B: Review of Metric Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb"
+    },
+    {
+      "title": "Appendix C: Review of Group Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb"
+    },
+    {
+      "title": "Appendix C: Review of Group Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb"
+    },
+    {
+      "title": "Chapter 1: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 2: Topological Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2 - Topological Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 3: New Spaces from Old",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: New Spaces from Old",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb"
+    },
+    {
+      "title": "Chapter 4: Connectedness and Compactness",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4 - Connectedness and Compactness",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb"
+    },
+    {
+      "title": "Chapter 5: Cell Complexes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Cell Complexes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb"
+    },
+    {
+      "title": "Chapter 6: Compact Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Compact Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 7: Homotopy and the Fundamental Group",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Homotopy and the Fundamental Group",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb"
+    },
+    {
+      "title": "Chapter 8: The Circle",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: The Circle",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb"
+    },
+    {
+      "title": "Chapter 9: Some Group Theory",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Some Group Theory",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Seifert-Van Kampen Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Seifert-Van Kampen Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 11: Covering Maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Covering Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb"
+    },
+    {
+      "title": "Chapter 12: Group Actions and Covering Maps",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: Group Actions and Covering Maps",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb"
+    },
+    {
+      "title": "Chapter 13: Homology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13 - Homology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Introduction to Topological Manifolds",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Review of Set Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/00-index.ipynb"
+        },
+        {
+          "title": "Appendix B: Review of Metric Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Appendix C: Review of Group Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Topological Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: New Spaces from Old",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Connectedness and Compactness",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Cell Complexes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Compact Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Homotopy and the Fundamental Group",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: The Circle",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Some Group Theory",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Seifert-Van Kampen Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Covering Maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: Group Actions and Covering Maps",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Homology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-13-homology/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Review of Set Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-a-review-of-set-theory/appendix-a-review-of-set-theory.ipynb"
+        },
+        {
+          "title": "Appendix B: Review of Metric Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-b-review-of-metric-spaces/appendix-b-review-of-metric-spaces.ipynb"
+        },
+        {
+          "title": "Appendix C: Review of Group Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/appendix-c-review-of-group-theory/appendix-c-review-of-group-theory.ipynb"
+        },
+        {
+          "title": "Chapter 1: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 2 - Topological Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-02-topological-spaces/02-topological-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 3: New Spaces from Old",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-03-new-spaces-from-old/03-new-spaces-from-old.ipynb"
+        },
+        {
+          "title": "Chapter 4 - Connectedness and Compactness",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-04-connectedness-and-compactness/04-connectedness-and-compactness.ipynb"
+        },
+        {
+          "title": "Chapter 5: Cell Complexes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-05-cell-complexes/05-cell-complexes.ipynb"
+        },
+        {
+          "title": "Chapter 6: Compact Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-06-compact-surfaces/06-compact-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 7: Homotopy and the Fundamental Group",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-07-homotopy-and-the-fundamental-group/07-homotopy-and-the-fundamental-group.ipynb"
+        },
+        {
+          "title": "Chapter 8: The Circle",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-08-the-circle/08-the-circle.ipynb"
+        },
+        {
+          "title": "Chapter 9: Some Group Theory",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-09-some-group-theory/09-some-group-theory.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Seifert-Van Kampen Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-10-the-seifert-van-kampen-theorem/10-the-seifert-van-kampen-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 11: Covering Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-11-covering-maps/11-covering-maps.ipynb"
+        },
+        {
+          "title": "Chapter 12: Group Actions and Covering Maps",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-12-group-actions-and-covering-maps/12-group-actions-and-covering-maps.ipynb"
+        },
+        {
+          "title": "Chapter 13 - Homology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Topological-Manifolds/chapter-13-homology/13-homology.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

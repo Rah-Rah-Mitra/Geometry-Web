@@ -1,0 +1,526 @@
+{
+  "slug": "geometry-with-an-introduction-to-cosmic-topology",
+  "courseDir": "Geometry-with-an-Introduction-to-Cosmic-Topology",
+  "title": "Geometry with an Introduction to Cosmic Topology",
+  "description": "This is a standalone visualization-first notebook course. The notebooks use the local PDF only as source orientation for structure and concepts; the teaching prose, diagrams, computations, and artifacts are original.",
+  "descriptionPreview": "This is a standalone visualization-first notebook course. The notebooks use the local PDF only as source orientation for structure and concepts; the teaching prose, diagrams, computations, and artifacts are original.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "topology"
+  ],
+  "notebookCount": 19,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Geometry with an Introduction to Cosmic Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Appendix A: List of Symbols",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Appendix A: List of Symbols",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb"
+    },
+    {
+      "title": "Chapter 1: An Invitation to Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: An Invitation to Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 2: The Complex Plane",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: The Complex Plane",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb"
+    },
+    {
+      "title": "Chapter 3: Transformations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Transformations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb"
+    },
+    {
+      "title": "Chapter 4: Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 5: Hyperbolic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Hyperbolic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 6: Elliptic Geometry",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Elliptic Geometry",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb"
+    },
+    {
+      "title": "Chapter 7: Geometry on Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Geometry on Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 8: Cosmic Topology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Cosmic Topology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Geometry with an Introduction to Cosmic Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix A: Appendix A: List of Symbols",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: An Invitation to Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: The Complex Plane",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Transformations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Hyperbolic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Elliptic Geometry",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Geometry on Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Cosmic Topology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix A: Appendix A: List of Symbols",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/appendix-a-list-of-symbols/appendix-a-list-of-symbols.ipynb"
+        },
+        {
+          "title": "Chapter 1: An Invitation to Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-01-an-invitation-to-geometry/01-an-invitation-to-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 2: The Complex Plane",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-02-the-complex-plane/02-the-complex-plane.ipynb"
+        },
+        {
+          "title": "Chapter 3: Transformations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-03-transformations/03-transformations.ipynb"
+        },
+        {
+          "title": "Chapter 4: Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-04-geometry/04-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 5: Hyperbolic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-05-hyperbolic-geometry/05-hyperbolic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 6: Elliptic Geometry",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-06-elliptic-geometry/06-elliptic-geometry.ipynb"
+        },
+        {
+          "title": "Chapter 7: Geometry on Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-07-geometry-on-surfaces/07-geometry-on-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 8: Cosmic Topology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Geometry-with-an-Introduction-to-Cosmic-Topology/chapter-08-cosmic-topology/08-cosmic-topology.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

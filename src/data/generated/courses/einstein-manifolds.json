@@ -1,0 +1,886 @@
+{
+  "slug": "einstein-manifolds",
+  "courseDir": "Einstein-Manifolds",
+  "title": "Einstein Manifolds",
+  "description": "Standalone visualization-first notebook course.",
+  "descriptionPreview": "Standalone visualization-first notebook course.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "manifolds"
+  ],
+  "notebookCount": 39,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Einstein-Manifolds/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Einstein Manifolds",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Einstein-Manifolds/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/00-book-index.ipynb"
+    },
+    {
+      "title": "Addendum: Addendum",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/addendum-addendum/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/addendum-addendum/00-index.ipynb"
+    },
+    {
+      "title": "Addendum: Addendum",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb"
+    },
+    {
+      "title": "Appendix A: Sobolev Spaces and Elliptic Operators",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb"
+    },
+    {
+      "title": "Appendix A: Sobolev Spaces and Elliptic Operators",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb"
+    },
+    {
+      "title": "Chapter 0: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-00-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-00-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 0: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 1: Basic Material",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Basic Material",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb"
+    },
+    {
+      "title": "Chapter 2: Basic Material Continued: Kahler Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Basic Material Continued: Kahler Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 3: Relativity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-03-relativity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-03-relativity/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Relativity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb"
+    },
+    {
+      "title": "Chapter 4: Riemannian Functionals",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Riemannian Functionals",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb"
+    },
+    {
+      "title": "Chapter 5: Ricci Curvature as a Partial Differential Equation",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Ricci Curvature as a Partial Differential Equation",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb"
+    },
+    {
+      "title": "Chapter 6: Einstein Manifolds and Topology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Einstein Manifolds and Topology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb"
+    },
+    {
+      "title": "Chapter 7: Homogeneous Riemannian Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Homogeneous Riemannian Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 8: Compact Homogeneous Kahler Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Compact Homogeneous Kahler Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 9: Riemannian Submersions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Riemannian Submersions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb"
+    },
+    {
+      "title": "Chapter 10: Holonomy Groups",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Holonomy Groups",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb"
+    },
+    {
+      "title": "Chapter 11: Kahler-Einstein Metrics and the Calabi Conjecture",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: Kahler-Einstein Metrics and the Calabi Conjecture",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb"
+    },
+    {
+      "title": "Chapter 12: The Moduli Space of Einstein Structures",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: The Moduli Space of Einstein Structures",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb"
+    },
+    {
+      "title": "Chapter 13: Self-Duality",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: Self-Duality",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb"
+    },
+    {
+      "title": "Chapter 14: Quaternion-Kahler Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 14: Quaternion-Kahler Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 15: A Report on the Non-Compact Case",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 15: A Report on the Non-Compact Case",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb"
+    },
+    {
+      "title": "Chapter 16: Generalizations of the Einstein Condition",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 16: Generalizations of the Einstein Condition",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Einstein Manifolds",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Einstein-Manifolds/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Addendum: Addendum",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/addendum-addendum/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/addendum-addendum/00-index.ipynb"
+        },
+        {
+          "title": "Appendix A: Sobolev Spaces and Elliptic Operators",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 0: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-00-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-00-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Basic Material",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-01-basic-material/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Basic Material Continued: Kahler Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Relativity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-03-relativity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-03-relativity/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Riemannian Functionals",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-04-riemannian-functionals/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Ricci Curvature as a Partial Differential Equation",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Einstein Manifolds and Topology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Homogeneous Riemannian Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Compact Homogeneous Kahler Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Riemannian Submersions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-09-riemannian-submersions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Holonomy Groups",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-10-holonomy-groups/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: Kahler-Einstein Metrics and the Calabi Conjecture",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: The Moduli Space of Einstein Structures",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: Self-Duality",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-13-self-duality/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 14: Quaternion-Kahler Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 15: A Report on the Non-Compact Case",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 16: Generalizations of the Einstein Condition",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Addendum: Addendum",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/addendum-addendum/addendum-addendum.ipynb"
+        },
+        {
+          "title": "Appendix A: Sobolev Spaces and Elliptic Operators",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/appendix-a-sobolev-spaces-and-elliptic-operators/appendix-a-sobolev-spaces-and-elliptic-operators.ipynb"
+        },
+        {
+          "title": "Chapter 0: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-00-introduction/00-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 1: Basic Material",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-01-basic-material/01-basic-material.ipynb"
+        },
+        {
+          "title": "Chapter 2: Basic Material Continued: Kahler Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-02-basic-material-continued-kahler-manifolds/02-basic-material-continued-kahler-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 3: Relativity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-03-relativity/03-relativity.ipynb"
+        },
+        {
+          "title": "Chapter 4: Riemannian Functionals",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-04-riemannian-functionals/04-riemannian-functionals.ipynb"
+        },
+        {
+          "title": "Chapter 5: Ricci Curvature as a Partial Differential Equation",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-05-ricci-curvature-as-a-partial-differential-equation/05-ricci-curvature-as-a-partial-differential.ipynb"
+        },
+        {
+          "title": "Chapter 6: Einstein Manifolds and Topology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-06-einstein-manifolds-and-topology/06-einstein-manifolds-and-topology.ipynb"
+        },
+        {
+          "title": "Chapter 7: Homogeneous Riemannian Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-07-homogeneous-riemannian-manifolds/07-homogeneous-riemannian-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 8: Compact Homogeneous Kahler Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-08-compact-homogeneous-kahler-manifolds/08-compact-homogeneous-kahler-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 9: Riemannian Submersions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-09-riemannian-submersions/09-riemannian-submersions.ipynb"
+        },
+        {
+          "title": "Chapter 10: Holonomy Groups",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-10-holonomy-groups/10-holonomy-groups.ipynb"
+        },
+        {
+          "title": "Chapter 11: Kahler-Einstein Metrics and the Calabi Conjecture",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-11-kahler-einstein-metrics-and-the-calabi-conjecture/11-kahler-einstein-metrics-and-the-calabi.ipynb"
+        },
+        {
+          "title": "Chapter 12: The Moduli Space of Einstein Structures",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-12-the-moduli-space-of-einstein-structures/12-the-moduli-space-of-einstein-structures.ipynb"
+        },
+        {
+          "title": "Chapter 13: Self-Duality",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-13-self-duality/13-self-duality.ipynb"
+        },
+        {
+          "title": "Chapter 14: Quaternion-Kahler Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-14-quaternion-kahler-manifolds/14-quaternion-kahler-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 15: A Report on the Non-Compact Case",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-15-a-report-on-the-non-compact-case/15-a-report-on-the-non-compact.ipynb"
+        },
+        {
+          "title": "Chapter 16: Generalizations of the Einstein Condition",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Einstein-Manifolds/chapter-16-generalizations-of-the-einstein-condition/16-generalizations-of-the-einstein-condition.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

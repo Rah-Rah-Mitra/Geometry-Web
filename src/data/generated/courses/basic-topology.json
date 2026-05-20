@@ -1,0 +1,600 @@
+{
+  "slug": "basic-topology",
+  "courseDir": "Basic-Topology",
+  "title": "Basic Topology",
+  "description": "This course is an original executable notebook edition of M. A. Armstrong's *Basic Topology*. It uses the local PDFs only for source orientation and replaces passive reading with generated diagrams, plots, algebra checks, and computational labs.",
+  "descriptionPreview": "This course is an original executable notebook edition of M. A. Armstrong's *Basic Topology*. It uses the local PDFs only for source orientation and replaces passive reading with generated diagrams, plots, algebra check...",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "fundamental-groups",
+    "homology",
+    "topology"
+  ],
+  "notebookCount": 23,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Basic-Topology/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Basic Topology",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Basic-Topology/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/00-book-index.ipynb"
+    },
+    {
+      "title": "Appendix: Generators and Relations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/appendix-generators-and-relations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/appendix-generators-and-relations/00-index.ipynb"
+    },
+    {
+      "title": "Appendix: Generators and Relations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb"
+    },
+    {
+      "title": "Chapter 1: Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "Chapter 2: Continuity",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-02-continuity/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-02-continuity/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Continuity",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-02-continuity/02-continuity.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/02-continuity.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/02-continuity.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-02-continuity/02-continuity.ipynb"
+    },
+    {
+      "title": "Chapter 3: Compactness and Connectedness",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Compactness and Connectedness",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb"
+    },
+    {
+      "title": "Chapter 4: Identification Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-04-identification-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-04-identification-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Identification Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb"
+    },
+    {
+      "title": "Chapter 5: The Fundamental Group",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: The Fundamental Group",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb"
+    },
+    {
+      "title": "Chapter 6: Triangulations",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-06-triangulations/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-06-triangulations/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Triangulations",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb"
+    },
+    {
+      "title": "Chapter 7: Surfaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-07-surfaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-07-surfaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Surfaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb"
+    },
+    {
+      "title": "Chapter 8: Simplicial Homology",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Simplicial Homology",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb"
+    },
+    {
+      "title": "Chapter 9: Degree and Lefschetz Number",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Degree and Lefschetz Number",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb"
+    },
+    {
+      "title": "Chapter 10: Knots and Covering Spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: Knots and Covering Spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Basic Topology",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Basic-Topology/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Appendix: Generators and Relations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/appendix-generators-and-relations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/appendix-generators-and-relations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Continuity",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-02-continuity/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-02-continuity/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Compactness and Connectedness",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-03-compactness-and-connectedness/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Identification Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-04-identification-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-04-identification-spaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: The Fundamental Group",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-05-the-fundamental-group/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Triangulations",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-06-triangulations/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-06-triangulations/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Surfaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-07-surfaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-07-surfaces/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Simplicial Homology",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-08-simplicial-homology/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Degree and Lefschetz Number",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: Knots and Covering Spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-10-knots-and-covering-spaces/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Appendix: Generators and Relations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/appendix-generators-and-relations/appendix-generators-and-relations.ipynb"
+        },
+        {
+          "title": "Chapter 1: Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "Chapter 2: Continuity",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-02-continuity/02-continuity.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/02-continuity.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-02-continuity/02-continuity.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-02-continuity/02-continuity.ipynb"
+        },
+        {
+          "title": "Chapter 3: Compactness and Connectedness",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-03-compactness-and-connectedness/03-compactness-and-connectedness.ipynb"
+        },
+        {
+          "title": "Chapter 4: Identification Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-04-identification-spaces/04-identification-spaces.ipynb"
+        },
+        {
+          "title": "Chapter 5: The Fundamental Group",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-05-the-fundamental-group/05-the-fundamental-group.ipynb"
+        },
+        {
+          "title": "Chapter 6: Triangulations",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-06-triangulations/06-triangulations.ipynb"
+        },
+        {
+          "title": "Chapter 7: Surfaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-07-surfaces/07-surfaces.ipynb"
+        },
+        {
+          "title": "Chapter 8: Simplicial Homology",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-08-simplicial-homology/08-simplicial-homology.ipynb"
+        },
+        {
+          "title": "Chapter 9: Degree and Lefschetz Number",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-09-degree-and-lefschetz-number/09-degree-and-lefschetz-number.ipynb"
+        },
+        {
+          "title": "Chapter 10: Knots and Covering Spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Basic-Topology/chapter-10-knots-and-covering-spaces/10-knots-and-covering-spaces.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

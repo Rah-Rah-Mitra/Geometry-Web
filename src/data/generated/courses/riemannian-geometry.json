@@ -1,0 +1,706 @@
+{
+  "slug": "riemannian-geometry",
+  "courseDir": "Riemannian-Geometry",
+  "title": "Riemannian Geometry",
+  "description": "Standalone visualization-first notebook course.",
+  "descriptionPreview": "Standalone visualization-first notebook course.",
+  "track": "topology-manifolds-curvature",
+  "trackTitle": "Topology, manifolds, and curvature",
+  "difficulty": "advanced-undergraduate",
+  "difficultyLabel": "Advanced Undergraduate",
+  "runtimeProfile": "topology",
+  "runtimeTitle": "Topology",
+  "runtimeDescription": "Classic stack plus computational topology and shape libraries.",
+  "runtimeRequirements": "requirements/topology.txt",
+  "estimatedHours": null,
+  "tags": [
+    "riemannian-geometry"
+  ],
+  "notebookCount": 29,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Riemannian-Geometry/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Riemannian Geometry",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Riemannian-Geometry/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/00-book-index.ipynb"
+    },
+    {
+      "title": "Chapter 0: Differentiable Manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb"
+    },
+    {
+      "title": "Chapter 0: Differentiable Manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Riemannian Metrics",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 1: Riemannian Metrics",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb"
+    },
+    {
+      "title": "Chapter 2: Affine Connections; Riemannian Connections",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 2: Affine Connections; Riemannian Connections",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb"
+    },
+    {
+      "title": "Chapter 3: Geodesics; Convex Neighborhoods",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 3: Geodesics; Convex Neighborhoods",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb"
+    },
+    {
+      "title": "Chapter 4: Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-04-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-04-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 4: Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 5: Jacobi Fields",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 5: Jacobi Fields",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb"
+    },
+    {
+      "title": "Chapter 6: Isometric Immersions",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 6: Isometric Immersions",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb"
+    },
+    {
+      "title": "Chapter 7: Complete Manifolds; Hopf-Rinow and Hadamard Theorems",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 7: Complete Manifolds; Hopf-Rinow and Hadamard Theorems",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb"
+    },
+    {
+      "title": "Chapter 8: Spaces of Constant Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 8: Spaces of Constant Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb"
+    },
+    {
+      "title": "Chapter 9: Variations of Energy",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 9: Variations of Energy",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Rauch Comparison Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 10: The Rauch Comparison Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Morse Index Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 11: The Morse Index Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb"
+    },
+    {
+      "title": "Chapter 12: The Fundamental Group of Manifolds of Negative Curvature",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 12: The Fundamental Group of Manifolds of Negative Curvature",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb"
+    },
+    {
+      "title": "Chapter 13: The Sphere Theorem",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb"
+    },
+    {
+      "title": "Chapter 13: The Sphere Theorem",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Riemannian Geometry",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Riemannian-Geometry/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "Chapter 0: Differentiable Manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-differentiable-manifolds.ipynb"
+        },
+        {
+          "title": "Chapter 1: Riemannian Metrics",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-01-riemannian-metrics/01-riemannian-metrics.ipynb"
+        },
+        {
+          "title": "Chapter 2: Affine Connections; Riemannian Connections",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/02-affine-connections-riemannian-connections.ipynb"
+        },
+        {
+          "title": "Chapter 3: Geodesics; Convex Neighborhoods",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/03-geodesics-convex-neighborhoods.ipynb"
+        },
+        {
+          "title": "Chapter 4: Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-04-curvature/04-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 5: Jacobi Fields",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-05-jacobi-fields/05-jacobi-fields.ipynb"
+        },
+        {
+          "title": "Chapter 6: Isometric Immersions",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-06-isometric-immersions/06-isometric-immersions.ipynb"
+        },
+        {
+          "title": "Chapter 7: Complete Manifolds; Hopf-Rinow and Hadamard Theorems",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/07-complete-manifolds-hopf-rinow-and-hadamard.ipynb"
+        },
+        {
+          "title": "Chapter 8: Spaces of Constant Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/08-spaces-of-constant-curvature.ipynb"
+        },
+        {
+          "title": "Chapter 9: Variations of Energy",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-09-variations-of-energy/09-variations-of-energy.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Rauch Comparison Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/10-the-rauch-comparison-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Morse Index Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/11-the-morse-index-theorem.ipynb"
+        },
+        {
+          "title": "Chapter 12: The Fundamental Group of Manifolds of Negative Curvature",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/12-the-fundamental-group-of-manifolds-of.ipynb"
+        },
+        {
+          "title": "Chapter 13: The Sphere Theorem",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/13-the-sphere-theorem.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "Chapter 0: Differentiable Manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-00-differentiable-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 1: Riemannian Metrics",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-01-riemannian-metrics/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 2: Affine Connections; Riemannian Connections",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-02-affine-connections-riemannian-connections/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 3: Geodesics; Convex Neighborhoods",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-03-geodesics-convex-neighborhoods/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 4: Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-04-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-04-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-04-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 5: Jacobi Fields",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-05-jacobi-fields/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 6: Isometric Immersions",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-06-isometric-immersions/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 7: Complete Manifolds; Hopf-Rinow and Hadamard Theorems",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-07-complete-manifolds-hopf-rinow-and-hadamard-theorems/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 8: Spaces of Constant Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-08-spaces-of-constant-curvature/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 9: Variations of Energy",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-09-variations-of-energy/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 10: The Rauch Comparison Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-10-the-rauch-comparison-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 11: The Morse Index Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-11-the-morse-index-theorem/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 12: The Fundamental Group of Manifolds of Negative Curvature",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-12-the-fundamental-group-of-manifolds-of-negative/00-index.ipynb"
+        },
+        {
+          "title": "Chapter 13: The Sphere Theorem",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Riemannian-Geometry/chapter-13-the-sphere-theorem/00-index.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "visual-differential-geometry-and-forms",
+      "courseDir": "Visual-Differential-Geometry-and-Forms",
+      "title": "Visual Differential Geometry and Forms",
+      "descriptionPreview": "This course is an original executable notebook edition organized around the book's prologue, five acts, and 39 chapters. The notebooks teach the mathematical ideas with fresh prose, derivations, code, generated artifact...",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "classic",
+      "runtimeTitle": "Classic",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "forms",
+        "riemannian-geometry"
+      ],
+      "notebookCount": 87,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Visual-Differential-Geometry-and-Forms/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "metric-spaces-of-non-positive-curvature",
+      "courseDir": "Metric-Spaces-of-Non-Positive-Curvature",
+      "title": "Metric Spaces of Non-Positive Curvature",
+      "descriptionPreview": "A standalone visualization-first notebook course from the local Bridson-Haefliger PDF. All prose, figures, code, and checks are original.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "riemannian-geometry"
+      ],
+      "notebookCount": 59,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Metric-Spaces-of-Non-Positive-Curvature/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "introduction-to-smooth-manifolds",
+      "courseDir": "Introduction-to-Smooth-Manifolds",
+      "title": "Introduction to Smooth Manifolds",
+      "descriptionPreview": "Standalone visualization-first notebook course. Source method: pdftotext table-of-contents extraction.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [
+        "differential-geometry",
+        "manifolds"
+      ],
+      "notebookCount": 53,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Introduction-to-Smooth-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "foundations-of-differential-geometry",
+      "courseDir": "Foundations-of-Differential-Geometry",
+      "title": "Foundations of Differential Geometry",
+      "descriptionPreview": "Standalone visualization-first notebook course.",
+      "track": "topology-manifolds-curvature",
+      "trackTitle": "Topology, manifolds, and curvature",
+      "difficulty": "advanced-undergraduate",
+      "difficultyLabel": "Advanced Undergraduate",
+      "runtimeProfile": "topology",
+      "runtimeTitle": "Topology",
+      "estimatedHours": null,
+      "tags": [],
+      "notebookCount": 45,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Foundations-of-Differential-Geometry/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}

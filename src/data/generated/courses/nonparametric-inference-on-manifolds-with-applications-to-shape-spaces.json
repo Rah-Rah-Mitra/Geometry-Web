@@ -1,0 +1,934 @@
+{
+  "slug": "nonparametric-inference-on-manifolds-with-applications-to-shape-spaces",
+  "courseDir": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces",
+  "title": "Nonparametric Inference on Manifolds: visualization-first course",
+  "description": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than copied prose or page images.",
+  "descriptionPreview": "This standalone notebook edition is built from the local PDF as an original computational course. It follows the book's order but teaches through synthetic data, executable geometry, and generated artifacts rather than...",
+  "track": "geometry-data-statistics-ml",
+  "trackTitle": "Geometry for data, statistics, and machine learning",
+  "difficulty": "undergraduate-to-graduate",
+  "difficultyLabel": "Undergraduate To Graduate",
+  "runtimeProfile": "ml_geometry",
+  "runtimeTitle": "ML Geometry",
+  "runtimeDescription": "Geometry for data, statistics, optimal transport, and machine learning.",
+  "runtimeRequirements": "requirements/ml-geometry.txt",
+  "estimatedHours": null,
+  "tags": [
+    "manifolds",
+    "statistics"
+  ],
+  "notebookCount": 41,
+  "links": {
+    "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+    "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+    "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+    "jupyterlite": null,
+    "binder": null
+  },
+  "availability": {
+    "colab": true,
+    "github": true,
+    "download": true,
+    "jupyterlite": false,
+    "binder": false
+  },
+  "firstNotebookPath": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+  "notebooks": [
+    {
+      "title": "Nonparametric Inference on Manifolds: visualization-first course",
+      "kind": "book-index",
+      "kindLabel": "Book index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb"
+    },
+    {
+      "title": "Foundations, examples, and Frechet inference",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb"
+    },
+    {
+      "title": "01. Introduction",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb"
+    },
+    {
+      "title": "01. Introduction",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb"
+    },
+    {
+      "title": "02. Examples",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb"
+    },
+    {
+      "title": "02. Examples",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb"
+    },
+    {
+      "title": "03. Location and spread on metric spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb"
+    },
+    {
+      "title": "03. Location and spread on metric spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb"
+    },
+    {
+      "title": "04. Extrinsic analysis on manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb"
+    },
+    {
+      "title": "04. Extrinsic analysis on manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb"
+    },
+    {
+      "title": "05. Intrinsic analysis on manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb"
+    },
+    {
+      "title": "05. Intrinsic analysis on manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb"
+    },
+    {
+      "title": "Landmark, Kendall, Stiefel, affine, and projective shape spaces",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb"
+    },
+    {
+      "title": "06. Landmark-based shape spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb"
+    },
+    {
+      "title": "06. Landmark-based shape spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb"
+    },
+    {
+      "title": "07. Kendall similarity shape spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb"
+    },
+    {
+      "title": "07. Kendall similarity shape spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb"
+    },
+    {
+      "title": "08. The planar shape space Sigma_k2",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb"
+    },
+    {
+      "title": "08. The planar shape space Sigma_k2",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb"
+    },
+    {
+      "title": "09. Reflection similarity shape spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb"
+    },
+    {
+      "title": "09. Reflection similarity shape spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb"
+    },
+    {
+      "title": "10. Stiefel manifolds V_k,m",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "10. Stiefel manifolds V_k,m",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb"
+    },
+    {
+      "title": "11. Affine shape spaces A Sigma_km",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb"
+    },
+    {
+      "title": "11. Affine shape spaces A Sigma_km",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb"
+    },
+    {
+      "title": "12. Real projective spaces and projective shape spaces",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb"
+    },
+    {
+      "title": "12. Real projective spaces and projective shape spaces",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb"
+    },
+    {
+      "title": "Nonparametric Bayes methods on manifolds",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb"
+    },
+    {
+      "title": "13. Nonparametric Bayes inference on manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb"
+    },
+    {
+      "title": "13. Nonparametric Bayes inference on manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb"
+    },
+    {
+      "title": "14. Nonparametric Bayes regression, classification, and testing",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb"
+    },
+    {
+      "title": "14. Nonparametric Bayes regression, classification, and testing",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb"
+    },
+    {
+      "title": "Differentiable, Riemannian, Dirichlet, and parametric background",
+      "kind": "part-index",
+      "kindLabel": "Part Index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb"
+    },
+    {
+      "title": "A. Differentiable manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "A. Differentiable manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb"
+    },
+    {
+      "title": "B. Riemannian manifolds",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb"
+    },
+    {
+      "title": "B. Riemannian manifolds",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb"
+    },
+    {
+      "title": "C. Dirichlet processes",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb"
+    },
+    {
+      "title": "C. Dirichlet processes",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb"
+    },
+    {
+      "title": "D. Parametric models on S_d and Sigma_k2",
+      "kind": "unit-index",
+      "kindLabel": "Unit index",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb"
+    },
+    {
+      "title": "D. Parametric models on S_d and Sigma_k2",
+      "kind": "lesson",
+      "kindLabel": "Lessons",
+      "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb",
+      "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb",
+      "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb",
+      "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb"
+    }
+  ],
+  "notebookGroups": [
+    {
+      "kind": "book-index",
+      "title": "Book index",
+      "notebooks": [
+        {
+          "title": "Nonparametric Inference on Manifolds: visualization-first course",
+          "kind": "book-index",
+          "kindLabel": "Book index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/00-book-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "part-index",
+      "title": "Part Index",
+      "notebooks": [
+        {
+          "title": "Foundations, examples, and Frechet inference",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/00-part-index.ipynb"
+        },
+        {
+          "title": "Landmark, Kendall, Stiefel, affine, and projective shape spaces",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/00-part-index.ipynb"
+        },
+        {
+          "title": "Nonparametric Bayes methods on manifolds",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/00-part-index.ipynb"
+        },
+        {
+          "title": "Differentiable, Riemannian, Dirichlet, and parametric background",
+          "kind": "part-index",
+          "kindLabel": "Part Index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/00-part-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "unit-index",
+      "title": "Unit index",
+      "notebooks": [
+        {
+          "title": "01. Introduction",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/00-index.ipynb"
+        },
+        {
+          "title": "02. Examples",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/00-index.ipynb"
+        },
+        {
+          "title": "03. Location and spread on metric spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/00-index.ipynb"
+        },
+        {
+          "title": "04. Extrinsic analysis on manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/00-index.ipynb"
+        },
+        {
+          "title": "05. Intrinsic analysis on manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/00-index.ipynb"
+        },
+        {
+          "title": "06. Landmark-based shape spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/00-index.ipynb"
+        },
+        {
+          "title": "07. Kendall similarity shape spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/00-index.ipynb"
+        },
+        {
+          "title": "08. The planar shape space Sigma_k2",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/00-index.ipynb"
+        },
+        {
+          "title": "09. Reflection similarity shape spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/00-index.ipynb"
+        },
+        {
+          "title": "10. Stiefel manifolds V_k,m",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "11. Affine shape spaces A Sigma_km",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/00-index.ipynb"
+        },
+        {
+          "title": "12. Real projective spaces and projective shape spaces",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/00-index.ipynb"
+        },
+        {
+          "title": "13. Nonparametric Bayes inference on manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/00-index.ipynb"
+        },
+        {
+          "title": "14. Nonparametric Bayes regression, classification, and testing",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/00-index.ipynb"
+        },
+        {
+          "title": "A. Differentiable manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "B. Riemannian manifolds",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/00-index.ipynb"
+        },
+        {
+          "title": "C. Dirichlet processes",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/00-index.ipynb"
+        },
+        {
+          "title": "D. Parametric models on S_d and Sigma_k2",
+          "kind": "unit-index",
+          "kindLabel": "Unit index",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/00-index.ipynb"
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "title": "Lessons",
+      "notebooks": [
+        {
+          "title": "01. Introduction",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-01-introduction/01-introduction.ipynb"
+        },
+        {
+          "title": "02. Examples",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-02-examples/02-examples.ipynb"
+        },
+        {
+          "title": "03. Location and spread on metric spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-03-location-and-spread/03-location-and-spread.ipynb"
+        },
+        {
+          "title": "04. Extrinsic analysis on manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-04-extrinsic-analysis/04-extrinsic-analysis.ipynb"
+        },
+        {
+          "title": "05. Intrinsic analysis on manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-01-foundations-and-examples/chapter-05-intrinsic-analysis/05-intrinsic-analysis.ipynb"
+        },
+        {
+          "title": "06. Landmark-based shape spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-06-landmark-shape-spaces/06-landmark-shape-spaces.ipynb"
+        },
+        {
+          "title": "07. Kendall similarity shape spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-07-kendall-similarity-shapes/07-kendall-similarity-shapes.ipynb"
+        },
+        {
+          "title": "08. The planar shape space Sigma_k2",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-08-planar-shape-space/08-planar-shape-space.ipynb"
+        },
+        {
+          "title": "09. Reflection similarity shape spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-09-reflection-shape-spaces/09-reflection-shape-spaces.ipynb"
+        },
+        {
+          "title": "10. Stiefel manifolds V_k,m",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-10-stiefel-manifolds/10-stiefel-manifolds.ipynb"
+        },
+        {
+          "title": "11. Affine shape spaces A Sigma_km",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-11-affine-shape-spaces/11-affine-shape-spaces.ipynb"
+        },
+        {
+          "title": "12. Real projective spaces and projective shape spaces",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-02-shape-spaces/chapter-12-projective-shape-spaces/12-projective-shape-spaces.ipynb"
+        },
+        {
+          "title": "13. Nonparametric Bayes inference on manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-13-bayes-inference/13-bayes-inference.ipynb"
+        },
+        {
+          "title": "14. Nonparametric Bayes regression, classification, and testing",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-03-bayes-on-manifolds/chapter-14-bayes-regression-classification-testing/14-bayes-regression-classification-testing.ipynb"
+        },
+        {
+          "title": "A. Differentiable manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-a-differentiable-manifolds/appendix-a-differentiable-manifolds.ipynb"
+        },
+        {
+          "title": "B. Riemannian manifolds",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-b-riemannian-manifolds/appendix-b-riemannian-manifolds.ipynb"
+        },
+        {
+          "title": "C. Dirichlet processes",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-c-dirichlet-processes/appendix-c-dirichlet-processes.ipynb"
+        },
+        {
+          "title": "D. Parametric models on S_d and Sigma_k2",
+          "kind": "lesson",
+          "kindLabel": "Lessons",
+          "path": "Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb",
+          "colabUrl": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb",
+          "githubUrl": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb",
+          "downloadUrl": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Nonparametric-Inference-on-Manifolds-with-Applications-to-Shape-Spaces/part-04-appendices/appendix-d-parametric-models/appendix-d-parametric-models.ipynb"
+        }
+      ]
+    }
+  ],
+  "relatedCourses": [
+    {
+      "slug": "optimal-transport-old-and-new",
+      "courseDir": "Optimal-Transport-Old-and-New",
+      "title": "Optimal Transport: Old and New",
+      "descriptionPreview": "Standalone visualization-first notebook course with original prose, generated diagrams, executable transport examples, and validation checks. The local PDF is used only as a source map.",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "optimal-transport",
+        "wasserstein-geometry"
+      ],
+      "notebookCount": 70,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Optimal-Transport-Old-and-New/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "directional-statistics",
+      "courseDir": "Directional-Statistics",
+      "title": "Directional Statistics",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "shape-analysis",
+        "spherical-data",
+        "statistics"
+      ],
+      "notebookCount": 41,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Directional-Statistics/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Directional-Statistics/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "information-geometry-and-its-applications",
+      "courseDir": "Information-Geometry-and-Its-Applications",
+      "title": "Information Geometry and Its Applications",
+      "descriptionPreview": "This is a standalone visualization-first notebook course with original prose, executable examples, generated diagrams, interactive artifacts, and sanity checks. The local PDF is used only for source orientation and is n...",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "information-geometry",
+        "optimization",
+        "statistics"
+      ],
+      "notebookCount": 32,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Information-Geometry-and-Its-Applications/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    },
+    {
+      "slug": "statistics-on-special-manifolds",
+      "courseDir": "Statistics-on-Special-Manifolds",
+      "title": "Statistics on Special Manifolds",
+      "descriptionPreview": "",
+      "track": "geometry-data-statistics-ml",
+      "trackTitle": "Geometry for data, statistics, and machine learning",
+      "difficulty": "undergraduate-to-graduate",
+      "difficultyLabel": "Undergraduate To Graduate",
+      "runtimeProfile": "ml_geometry",
+      "runtimeTitle": "ML Geometry",
+      "estimatedHours": null,
+      "tags": [
+        "manifolds",
+        "statistics"
+      ],
+      "notebookCount": 29,
+      "links": {
+        "colab": "https://colab.research.google.com/github/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "github": "https://github.com/Rah-Rah-Mitra/Geometry/blob/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "download": "https://raw.githubusercontent.com/Rah-Rah-Mitra/Geometry/main/Statistics-on-Special-Manifolds/00-book-index.ipynb",
+        "jupyterlite": null,
+        "binder": null
+      },
+      "availability": {
+        "colab": true,
+        "github": true,
+        "download": true,
+        "jupyterlite": false,
+        "binder": false
+      }
+    }
+  ]
+}
