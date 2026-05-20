@@ -101,3 +101,121 @@ export interface CourseDetail extends CourseSummary {
   notebookGroups: NotebookGroup[];
   relatedCourses: CourseSummary[];
 }
+
+export interface RoadmapOption {
+  slug: string;
+  title: string;
+}
+
+export interface RoadmapFamily extends RoadmapOption {
+  description: string;
+  order: number;
+  color: string;
+}
+
+export interface RoadmapConcept {
+  slug: string;
+  title: string;
+  familySlug: string;
+  familyTitle: string;
+  level: string;
+  summary: string;
+  goals: string[];
+  prerequisites: string[];
+  unlocks: string[];
+  modes: string[];
+  backgrounds: string[];
+  userIntents: string[];
+  matchCount: number;
+  sampleNodeIds: string[];
+}
+
+export interface RoadmapEdge {
+  id: string;
+  source: string;
+  target: string;
+  type: string;
+}
+
+export interface RoadmapData {
+  schemaVersion: number;
+  generatedAt: string;
+  repository: CatalogData["repository"];
+  summary: {
+    familyCount: number;
+    conceptCount: number;
+    chapterCount: number;
+    matchCount: number;
+  };
+  levels: RoadmapOption[];
+  goals: RoadmapOption[];
+  modes: RoadmapOption[];
+  backgrounds: RoadmapOption[];
+  runtimeProfiles: RoadmapOption[];
+  families: RoadmapFamily[];
+  concepts: RoadmapConcept[];
+  edges: RoadmapEdge[];
+}
+
+export type MindmapNodeType = "atlas" | "track" | "course" | "part" | "unit";
+
+export interface MindmapAvailability {
+  colab: boolean;
+  github: boolean;
+  download: boolean;
+  jupyterlite: string | null;
+  binder: string | null;
+}
+
+export interface MindmapNode {
+  id: string;
+  type: MindmapNodeType;
+  title: string;
+  subtitle?: string;
+  track?: string;
+  trackTitle?: string;
+  courseSlug?: string;
+  courseTitle?: string;
+  difficulty?: string;
+  difficultyLabel?: string;
+  runtimeProfile?: string;
+  runtimeTitle?: string;
+  path?: string;
+  lessonPath?: string;
+  unitKind?: string;
+  conceptSlugs?: string[];
+  familySlugs?: string[];
+  primaryConceptSlug?: string | null;
+  primaryFamilySlug?: string | null;
+  level?: string;
+  color?: string | null;
+  availability?: MindmapAvailability;
+  links?: CourseLinks & { course?: string };
+  x: number;
+  y: number;
+  depth: number;
+  order?: number;
+  count?: number;
+}
+
+export interface MindmapEdge {
+  id: string;
+  source: string;
+  target: string;
+  type: string;
+}
+
+export interface MindmapData {
+  schemaVersion: number;
+  generatedAt: string;
+  repository: CatalogData["repository"];
+  summary: {
+    nodeCount: number;
+    edgeCount: number;
+    trackCount: number;
+    courseCount: number;
+    chapterCount: number;
+  };
+  nodes: MindmapNode[];
+  edges: MindmapEdge[];
+}

@@ -2,7 +2,7 @@
 
 Vercel-ready static portal for the Geometry course atlas. The app consumes the committed
 `data/course-manifest.json` snapshot and prepares smaller static JSON files for catalog search,
-track pages, and course detail pages.
+track pages, course detail pages, and the chapter-level roadmap.
 
 ## Pages
 
@@ -10,6 +10,7 @@ track pages, and course detail pages.
 - `/start` local progress and bookmarks
 - `/courses` searchable, filterable course catalog
 - `/courses/[slug]` static course detail pages
+- `/roadmap` interactive concept roadmap and full chapter-level atlas mindmap
 - `/tracks/[slug]` static track pages
 - `/runtime` runtime profile and launch target reference
 - `/contribute` portal contribution notes
@@ -27,6 +28,8 @@ This generates:
 
 - `src/data/generated/catalog.json` for client search and filtering
 - `src/data/generated/courses/*.json` for per-course static pages
+- `src/data/generated/roadmap.json` for the concept-level learning roadmap
+- `src/data/generated/mindmap.json` for the chapter-level atlas graph
 - `src/data/generated/tracks.json`
 - `src/data/generated/runtime-profiles.json`
 

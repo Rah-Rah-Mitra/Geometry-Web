@@ -3,11 +3,15 @@ import path from "node:path";
 import { cache } from "react";
 
 import catalogJson from "@/data/generated/catalog.json";
+import mindmapJson from "@/data/generated/mindmap.json";
+import roadmapJson from "@/data/generated/roadmap.json";
 import runtimeProfilesJson from "@/data/generated/runtime-profiles.json";
 import tracksJson from "@/data/generated/tracks.json";
-import type { CatalogData, CourseDetail, RuntimeProfile, TrackSummary } from "@/types/data";
+import type { CatalogData, CourseDetail, MindmapData, RoadmapData, RuntimeProfile, TrackSummary } from "@/types/data";
 
 const catalog = catalogJson as CatalogData;
+const roadmap = roadmapJson as RoadmapData;
+const mindmap = mindmapJson as MindmapData;
 const tracks = tracksJson as TrackSummary[];
 const runtimeProfiles = runtimeProfilesJson as RuntimeProfile[];
 const generatedCoursesRoot = path.join(process.cwd(), "src", "data", "generated", "courses");
@@ -38,6 +42,14 @@ export function getCoursesByTrack(slug: string) {
 
 export function getRuntimeProfiles() {
   return runtimeProfiles;
+}
+
+export function getRoadmap() {
+  return roadmap;
+}
+
+export function getMindmap() {
+  return mindmap;
 }
 
 export const getCourseDetail = cache((slug: string): CourseDetail | null => {

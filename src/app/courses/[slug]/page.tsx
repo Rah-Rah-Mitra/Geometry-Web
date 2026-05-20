@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { BookOpen, Clock3, GraduationCap, Layers3 } from "lucide-react";
+import { Suspense } from "react";
 
+import { CourseChapterHighlighter } from "@/components/course-chapter-highlighter";
 import { CourseCard } from "@/components/course-card";
 import { LaunchButtons } from "@/components/launch-buttons";
 import { CourseProgressActions } from "@/components/progress-actions";
@@ -43,6 +45,10 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
   return (
     <div className="mx-auto w-full max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <Suspense fallback={null}>
+        <CourseChapterHighlighter />
+      </Suspense>
+
       <section className="rounded-lg border border-line bg-surface p-5 shadow-sm">
         <div className="grid gap-7 lg:grid-cols-[1fr_360px]">
           <div>
@@ -148,7 +154,10 @@ function MetadataTile({
 
 function NotebookRow({ notebook }: { notebook: NotebookSummary }) {
   return (
-    <div className="grid gap-3 px-4 py-3 md:grid-cols-[1fr_auto] md:items-center">
+    <div
+      data-notebook-path={notebook.path}
+      className="grid scroll-mt-28 gap-3 px-4 py-3 transition md:grid-cols-[1fr_auto] md:items-center"
+    >
       <div className="min-w-0">
         <h4 className="truncate text-sm font-semibold text-ink">{notebook.title}</h4>
         <p className="mt-1 truncate font-mono text-xs text-muted">{notebook.path}</p>

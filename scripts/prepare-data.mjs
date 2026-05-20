@@ -1,6 +1,8 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
+import { buildRoadmapData } from "./roadmap-data.mjs";
+
 const root = process.cwd();
 const manifestPath = path.join(root, "data", "course-manifest.json");
 const generatedRoot = path.join(root, "src", "data", "generated");
@@ -86,6 +88,11 @@ const normalizeLinks = (links = {}) => ({
 
 const uniqueSorted = (values) => [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b));
 
+const writeJson = (filePath, value) => {
+  const json = `${JSON.stringify(value, null, 2)}\n`.replace(/\n/g, "\r\n");
+  writeFileSync(filePath, json);
+};
+
 const courses = manifest.courses.map((course) => {
   const slug = slugify(course.course_dir);
   const track = course.track ?? "unassigned";
@@ -155,6 +162,16 @@ const runtimeRecords = Object.entries(manifest.runtime_profiles ?? {}).map(([slu
   courseCount: courses.filter((course) => course.runtimeProfile === slug).length,
 }));
 
+const generatedAt = [
+  "manifest",
+  manifest.schema_version ?? 1,
+  manifest.summary?.course_count ?? courses.length,
+  manifest.summary?.notebook_count ?? courses.reduce((total, course) => total + course.notebookCount, 0),
+  repository.owner,
+  repository.name,
+  repository.branch,
+].join(":");
+
 const toCatalogCourse = (course) => ({
   slug: course.slug,
   courseDir: course.courseDir,
@@ -177,7 +194,7 @@ const catalogCourses = courses.map(toCatalogCourse).sort((a, b) => a.title.local
 
 const catalog = {
   schemaVersion: 1,
-  generatedAt: new Date().toISOString(),
+  generatedAt,
   repository,
   sourceManifest: "data/course-manifest.json",
   summary: manifest.summary ?? {
@@ -203,9 +220,22 @@ const catalog = {
   courses: catalogCourses,
 };
 
-writeFileSync(path.join(generatedRoot, "catalog.json"), `${JSON.stringify(catalog, null, 2)}\n`);
-writeFileSync(path.join(generatedRoot, "tracks.json"), `${JSON.stringify(trackRecords, null, 2)}\n`);
-writeFileSync(path.join(generatedRoot, "runtime-profiles.json"), `${JSON.stringify(runtimeRecords, null, 2)}\n`);
+writeJson(path.join(generatedRoot, "catalog.json"), catalog);
+writeJson(path.join(generatedRoot, "tracks.json"), trackRecords);
+writeJson(path.join(generatedRoot, "runtime-profiles.json"), runtimeRecords);
+
+const { roadmap, mindmap } = buildRoadmapData({
+  manifest,
+  courses,
+  trackRecords,
+  runtimeRecords,
+  repository,
+  generatedAt,
+  notebookDownloadUrl,
+});
+
+writeJson(path.join(generatedRoot, "roadmap.json"), roadmap);
+writeJson(path.join(generatedRoot, "mindmap.json"), mindmap);
 
 for (const course of courses) {
   const relatedCourses = courses
@@ -243,7 +273,7 @@ for (const course of courses) {
     relatedCourses,
   };
 
-  writeFileSync(path.join(generatedCoursesRoot, `${course.slug}.json`), `${JSON.stringify(detail, null, 2)}\n`);
+  writeJson(path.join(generatedCoursesRoot, `${course.slug}.json`), detail);
 }
 
 console.log(

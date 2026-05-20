@@ -1,9 +1,10 @@
-import { BookOpen, Compass, GitPullRequest, Map, PlayCircle } from "lucide-react";
+import { BookOpen, Compass, GitPullRequest, Map, Network, PlayCircle } from "lucide-react";
 import Link from "next/link";
 
 const navItems = [
   { href: "/start", label: "Start", icon: PlayCircle },
   { href: "/courses", label: "Courses", icon: BookOpen },
+  { href: "/roadmap", label: "Roadmap", icon: Network },
   { href: "/runtime", label: "Runtime", icon: Compass },
   { href: "/contribute", label: "Contribute", icon: GitPullRequest },
 ];
